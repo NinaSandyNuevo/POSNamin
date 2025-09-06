@@ -71,7 +71,7 @@
             // pictureBox1
             // 
             pictureBox1.BackColor = Color.Transparent;
-            pictureBox1.BackgroundImage = EventDriven.Sales.Properties.Resources._1757084262468_523d115f_48ac_4edb_bc57_1890c8462332_1_removebg_preview;
+            pictureBox1.BackgroundImage = EventDriven.Sales.App.Properties.Resources._1757084262468_523d115f_48ac_4edb_bc57_1890c8462332_1_removebg_preview;
             pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
             pictureBox1.Location = new Point(1177, 12);
             pictureBox1.Name = "pictureBox1";
@@ -83,7 +83,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackgroundImage = EventDriven.Sales.Properties.Resources.Screenshot_2025_09_04_125209;
+            BackgroundImage = EventDriven.Sales.App.Properties.Resources.Screenshot_2025_09_04_125209;
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1285, 652);
             Controls.Add(pictureBox1);
