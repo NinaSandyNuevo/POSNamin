@@ -1,4 +1,5 @@
-﻿using System;
+﻿using POS_UI;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -18,7 +19,9 @@ namespace POS
         }
         private void btnlogout_Click(object sender, EventArgs e)
         {
-            Application.Exit();
+            Login login = new Login();
+            login.Show();
+            this.Hide();
         }
     }
 }
