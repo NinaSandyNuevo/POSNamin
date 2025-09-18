@@ -6,6 +6,5 @@ namespace EventDriven.Project.BusinessModel.Repository
 {
     public class UserRepository
     {
-    
     }
 }
