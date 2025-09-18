@@ -1,26 +1,34 @@
-using EventDriven.Project.BusinessModel.Controller;
+﻿using EventDriven.Project.BusinessModel.Controller;
 using EventDriven.Project.Model;
+using POS;
 using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace POS
+namespace POS_UI
 {
-    public partial class Form1 : Form
+    public partial class Login : Form
     {
         private UserController userController;
 
-        public Form1()
+        public Login()
         {
             InitializeComponent();
             userController = new UserController();
         }
 
-        private void btnlogin_Click_1(object sender, EventArgs e)
+        private void btnLogin_Click(object sender, EventArgs e)
         {
             try
             {
-                string username = txtusername.Text.Trim();
-                string password = txtpassword.Text.Trim();
+                string username = txtUsername.Texts.Trim();
+                string password = txtPassword.Texts.Trim();
                 bool isAdminChecked = cbAdmin.Checked;
 
                 UserModel user = userController.Login(username, password);
@@ -45,7 +53,7 @@ namespace POS
                     {
                         Admin adminForm = new Admin();
                         adminForm.Show();
-                       this.Hide();
+                        this.Hide();
                     }
                     else
                     {
@@ -65,11 +73,6 @@ namespace POS
             {
                 MessageBox.Show($"An error occurred: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-        }
-
-        private void btnExit_Click_1(object sender, EventArgs e)
-        {
-            Application.Exit();
         }
     }
 }

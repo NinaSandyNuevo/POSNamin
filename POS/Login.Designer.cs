@@ -1,14 +1,14 @@
-﻿namespace POS
+﻿namespace POS_UI
 {
-    partial class Form1
+    partial class Login
     {
         /// <summary>
-        ///  Required designer variable.
+        /// Required designer variable.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
 
         /// <summary>
-        ///  Clean up any resources being used.
+        /// Clean up any resources being used.
         /// </summary>
         /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
@@ -23,174 +23,307 @@
         #region Windows Form Designer generated code
 
         /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent()
         {
-            btnExit = new Button();
-            btnlogin = new Button();
-            cbAdmin = new CheckBox();
-            txtpassword = new TextBox();
-            label3 = new Label();
-            txtusername = new TextBox();
-            label2 = new Label();
-            label1 = new Label();
-            pictureBox1 = new PictureBox();
+            SATAUiFramework.BorderRadius borderRadius3 = new SATAUiFramework.BorderRadius();
+            SATAUiFramework.BorderRadius borderRadius4 = new SATAUiFramework.BorderRadius();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Login));
+            sataEllipseControl1 = new SATAUiFramework.Controls.SATAEllipseControl();
             panel1 = new Panel();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            sataPanel2 = new SATAUiFramework.SATAPanel();
+            label6 = new Label();
+            sataPanel1 = new SATAUiFramework.SATAPanel();
+            label2 = new Label();
+            btnLogin = new FrameworkTest.SATAButton();
+            label3 = new Label();
+            label5 = new Label();
+            label4 = new Label();
+            label1 = new Label();
+            txtPassword = new SATATextBox();
+            txtUsername = new SATATextBox();
+            pictureBox1 = new PictureBox();
+            cbAdmin = new CheckBox();
             panel1.SuspendLayout();
+            sataPanel2.SuspendLayout();
+            sataPanel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
-            // btnExit
+            // sataEllipseControl1
             // 
-            btnExit.BackColor = Color.FromArgb(255, 224, 192);
-            btnExit.Location = new Point(12, 611);
-            btnExit.Name = "btnExit";
-            btnExit.Size = new Size(112, 29);
-            btnExit.TabIndex = 7;
-            btnExit.Text = "Exit";
-            btnExit.UseVisualStyleBackColor = false;
-            btnExit.Click += btnExit_Click_1;
+            sataEllipseControl1.CornerRadius = 25;
+            sataEllipseControl1.TargetControl = this;
             // 
-            // btnlogin
+            // panel1
             // 
-            btnlogin.BackColor = Color.OldLace;
-            btnlogin.Location = new Point(178, 252);
-            btnlogin.Name = "btnlogin";
-            btnlogin.RightToLeft = RightToLeft.No;
-            btnlogin.Size = new Size(217, 29);
-            btnlogin.TabIndex = 3;
-            btnlogin.Text = "login";
-            btnlogin.UseVisualStyleBackColor = false;
-            btnlogin.Click += btnlogin_Click_1;
+            panel1.Controls.Add(sataPanel2);
+            panel1.Dock = DockStyle.Fill;
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1440, 796);
+            panel1.TabIndex = 15;
             // 
-            // cbAdmin
+            // sataPanel2
             // 
-            cbAdmin.AutoSize = true;
-            cbAdmin.BackColor = Color.Transparent;
-            cbAdmin.Location = new Point(178, 222);
-            cbAdmin.Name = "cbAdmin";
-            cbAdmin.RightToLeft = RightToLeft.No;
-            cbAdmin.Size = new Size(75, 24);
-            cbAdmin.TabIndex = 4;
-            cbAdmin.Text = "Admin";
-            cbAdmin.UseVisualStyleBackColor = false;
+            sataPanel2.BackColor2 = Color.White;
+            sataPanel2.BorderColor = Color.Black;
+            borderRadius3.BottomLeft = 10;
+            borderRadius3.BottomRight = 10;
+            borderRadius3.TopLeft = 10;
+            borderRadius3.TopRight = 10;
+            sataPanel2.BorderRadius = borderRadius3;
+            sataPanel2.BorderThickness = 0;
+            sataPanel2.Controls.Add(label6);
+            sataPanel2.Controls.Add(sataPanel1);
+            sataPanel2.Controls.Add(pictureBox1);
+            sataPanel2.Dock = DockStyle.Fill;
+            sataPanel2.Location = new Point(0, 0);
+            sataPanel2.Name = "sataPanel2";
+            sataPanel2.Size = new Size(1440, 796);
+            sataPanel2.TabIndex = 2;
             // 
-            // txtpassword
+            // label6
             // 
-            txtpassword.Font = new Font("Verdana", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtpassword.Location = new Point(178, 179);
-            txtpassword.Name = "txtpassword";
-            txtpassword.RightToLeft = RightToLeft.No;
-            txtpassword.Size = new Size(217, 32);
-            txtpassword.TabIndex = 2;
+            label6.AutoSize = true;
+            label6.BackColor = Color.FromArgb(119, 71, 47);
+            label6.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
+            label6.ForeColor = Color.White;
+            label6.Location = new Point(70, 37);
+            label6.Name = "label6";
+            label6.Size = new Size(130, 32);
+            label6.TabIndex = 0;
+            label6.Text = "Pourmates";
             // 
-            // label3
+            // sataPanel1
             // 
-            label3.AutoSize = true;
-            label3.BackColor = Color.Transparent;
-            label3.Font = new Font("Verdana", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label3.Location = new Point(178, 156);
-            label3.Name = "label3";
-            label3.RightToLeft = RightToLeft.No;
-            label3.Size = new Size(89, 20);
-            label3.TabIndex = 6;
-            label3.Text = "Password";
-            // 
-            // txtusername
-            // 
-            txtusername.Font = new Font("Verdana", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtusername.ForeColor = SystemColors.WindowText;
-            txtusername.Location = new Point(178, 118);
-            txtusername.Name = "txtusername";
-            txtusername.RightToLeft = RightToLeft.No;
-            txtusername.Size = new Size(217, 32);
-            txtusername.TabIndex = 1;
+            sataPanel1.BackColor = Color.White;
+            sataPanel1.BackColor2 = Color.White;
+            sataPanel1.BorderColor = Color.Black;
+            borderRadius4.BottomLeft = 10;
+            borderRadius4.BottomRight = 10;
+            borderRadius4.TopLeft = 10;
+            borderRadius4.TopRight = 10;
+            sataPanel1.BorderRadius = borderRadius4;
+            sataPanel1.BorderThickness = 0;
+            sataPanel1.Controls.Add(cbAdmin);
+            sataPanel1.Controls.Add(label2);
+            sataPanel1.Controls.Add(btnLogin);
+            sataPanel1.Controls.Add(label3);
+            sataPanel1.Controls.Add(label5);
+            sataPanel1.Controls.Add(label4);
+            sataPanel1.Controls.Add(label1);
+            sataPanel1.Controls.Add(txtPassword);
+            sataPanel1.Controls.Add(txtUsername);
+            sataPanel1.Location = new Point(769, 139);
+            sataPanel1.Name = "sataPanel1";
+            sataPanel1.Size = new Size(635, 494);
+            sataPanel1.TabIndex = 3;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
-            label2.Font = new Font("Verdana", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label2.Location = new Point(178, 95);
+            label2.Font = new Font("Segoe UI Semibold", 40F, FontStyle.Bold);
+            label2.Location = new Point(67, 3);
             label2.Name = "label2";
-            label2.RightToLeft = RightToLeft.No;
-            label2.Size = new Size(95, 20);
-            label2.TabIndex = 5;
-            label2.Text = "Username";
+            label2.Size = new Size(502, 89);
+            label2.TabIndex = 0;
+            label2.Text = "Welcome Back!";
+            // 
+            // btnLogin
+            // 
+            btnLogin.ButtonText = "Login";
+            btnLogin.CheckedBackground = Color.FromArgb(119, 71, 47);
+            btnLogin.CheckedForeColor = Color.White;
+            btnLogin.CheckedImageTint = Color.White;
+            btnLogin.CheckedOutline = Color.Transparent;
+            btnLogin.CustomDialogResult = DialogResult.None;
+            btnLogin.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLogin.HoverBackground = Color.FromArgb(119, 71, 47);
+            btnLogin.HoverForeColor = Color.White;
+            btnLogin.HoverImage = null;
+            btnLogin.HoverImageTint = Color.White;
+            btnLogin.HoverOutline = Color.Empty;
+            btnLogin.Image = null;
+            btnLogin.ImageAutoCenter = true;
+            btnLogin.ImageExpand = new Point(0, 0);
+            btnLogin.ImageOffset = new Point(0, 0);
+            btnLogin.ImageTint = Color.White;
+            btnLogin.IsToggleButton = false;
+            btnLogin.IsToggled = false;
+            btnLogin.Location = new Point(91, 379);
+            btnLogin.Margin = new Padding(6, 4, 6, 4);
+            btnLogin.Name = "btnLogin";
+            btnLogin.NormalBackground = Color.FromArgb(136, 88, 61);
+            btnLogin.NormalForeColor = Color.White;
+            btnLogin.NormalOutline = Color.Empty;
+            btnLogin.OutlineThickness = 2F;
+            btnLogin.PressedBackground = Color.FromArgb(119, 71, 47);
+            btnLogin.PressedForeColor = Color.White;
+            btnLogin.PressedImageTint = Color.White;
+            btnLogin.PressedOutline = Color.Empty;
+            btnLogin.Rounding = new Padding(5);
+            btnLogin.Size = new Size(452, 47);
+            btnLogin.TabIndex = 14;
+            btnLogin.TextAutoCenter = true;
+            btnLogin.TextOffset = new Point(0, 0);
+            btnLogin.Click += btnLogin_Click;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 12F);
+            label3.ForeColor = Color.Gray;
+            label3.Location = new Point(96, 84);
+            label3.Name = "label3";
+            label3.Size = new Size(450, 28);
+            label3.TabIndex = 0;
+            label3.Text = "Please enter your username and password to login";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
+            label5.ForeColor = Color.LightGray;
+            label5.Location = new Point(86, 114);
+            label5.Name = "label5";
+            label5.Size = new Size(464, 32);
+            label5.TabIndex = 0;
+            label5.Text = "_____________________________________________";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
+            label4.ForeColor = Color.DimGray;
+            label4.Location = new Point(83, 158);
+            label4.Name = "label4";
+            label4.Size = new Size(124, 32);
+            label4.TabIndex = 0;
+            label4.Text = "Username";
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.BackColor = Color.Transparent;
-            label1.Font = new Font("Verdana", 19.8000011F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(197, 33);
+            label1.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
+            label1.ForeColor = Color.DimGray;
+            label1.Location = new Point(86, 250);
             label1.Name = "label1";
-            label1.RightToLeft = RightToLeft.No;
-            label1.Size = new Size(184, 41);
+            label1.Size = new Size(115, 32);
             label1.TabIndex = 0;
-            label1.Text = "Welcome!";
-            label1.TextAlign = ContentAlignment.MiddleCenter;
+            label1.Text = "Password";
+            // 
+            // txtPassword
+            // 
+            txtPassword.BackColor = Color.White;
+            txtPassword.BackgroundImageLayout = ImageLayout.Zoom;
+            txtPassword.BorderColor = Color.Gainsboro;
+            txtPassword.BorderFocusColor = Color.FromArgb(119, 71, 47);
+            txtPassword.BorderRadius = 4;
+            txtPassword.BorderSize = 1;
+            txtPassword.Font = new Font("Segoe UI", 13F);
+            txtPassword.ForeColor = Color.FromArgb(38, 49, 64);
+            txtPassword.Icon = (Image)resources.GetObject("txtPassword.Icon");
+            txtPassword.IconSize = new Size(20, 20);
+            txtPassword.Location = new Point(91, 286);
+            txtPassword.Margin = new Padding(5);
+            txtPassword.Multiline = false;
+            txtPassword.Name = "txtPassword";
+            txtPassword.PasswordChar = true;
+            txtPassword.PlaceholderColor = Color.Silver;
+            txtPassword.PlaceholderText = "Enter your password";
+            txtPassword.Size = new Size(452, 48);
+            txtPassword.TabIndex = 11;
+            txtPassword.Texts = "";
+            txtPassword.UnderlinedStyle = false;
+            // 
+            // txtUsername
+            // 
+            txtUsername.BackColor = Color.White;
+            txtUsername.BackgroundImageLayout = ImageLayout.Zoom;
+            txtUsername.BorderColor = Color.Gainsboro;
+            txtUsername.BorderFocusColor = Color.FromArgb(119, 71, 47);
+            txtUsername.BorderRadius = 4;
+            txtUsername.BorderSize = 1;
+            txtUsername.Font = new Font("Segoe UI", 13F);
+            txtUsername.ForeColor = Color.FromArgb(38, 49, 64);
+            txtUsername.Icon = (Image)resources.GetObject("txtUsername.Icon");
+            txtUsername.IconSize = new Size(20, 20);
+            txtUsername.Location = new Point(91, 194);
+            txtUsername.Multiline = false;
+            txtUsername.Name = "txtUsername";
+            txtUsername.PasswordChar = false;
+            txtUsername.PlaceholderColor = Color.Silver;
+            txtUsername.PlaceholderText = "Enter your username";
+            txtUsername.Size = new Size(452, 48);
+            txtUsername.TabIndex = 10;
+            txtUsername.Texts = "";
+            txtUsername.UnderlinedStyle = false;
             // 
             // pictureBox1
             // 
-            pictureBox1.BackColor = Color.Transparent;
-            pictureBox1.BackgroundImage = EventDriven.Sales.App.Properties.Resources._1757084262468_523d115f_48ac_4edb_bc57_1890c8462332_1_removebg_preview;
-            pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
-            pictureBox1.Location = new Point(12, 12);
+            pictureBox1.Dock = DockStyle.Left;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(0, 0);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(96, 66);
-            pictureBox1.TabIndex = 8;
+            pictureBox1.Size = new Size(734, 796);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
-            // panel1
+            // cbAdmin
             // 
-            panel1.BackgroundImage = EventDriven.Sales.App.Properties.Resources.Cute_brown_border_with_coffee_beans_shadow_background___Free_Photo;
-            panel1.BackgroundImageLayout = ImageLayout.Stretch;
-            panel1.Controls.Add(label1);
-            panel1.Controls.Add(btnlogin);
-            panel1.Controls.Add(label2);
-            panel1.Controls.Add(txtusername);
-            panel1.Controls.Add(cbAdmin);
-            panel1.Controls.Add(label3);
-            panel1.Controls.Add(txtpassword);
-            panel1.Location = new Point(340, 159);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(574, 329);
-            panel1.TabIndex = 9;
+            cbAdmin.AutoSize = true;
+            cbAdmin.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            cbAdmin.ForeColor = Color.DimGray;
+            cbAdmin.Location = new Point(99, 344);
+            cbAdmin.Name = "cbAdmin";
+            cbAdmin.Size = new Size(90, 27);
+            cbAdmin.TabIndex = 15;
+            cbAdmin.Text = "Admin?";
+            cbAdmin.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(255, 192, 128);
-            BackgroundImage = EventDriven.Sales.App.Properties.Resources.Screenshot_2025_09_04_125209;
-            BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(1285, 652);
+            AutoScaleMode = AutoScaleMode.None;
+            BackColor = Color.White;
+            ClientSize = new Size(1440, 796);
             Controls.Add(panel1);
-            Controls.Add(pictureBox1);
-            Controls.Add(btnExit);
-            DoubleBuffered = true;
+            Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             FormBorderStyle = FormBorderStyle.None;
             Name = "Form1";
-            Text = "Login";
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Form1";
             panel1.ResumeLayout(false);
-            panel1.PerformLayout();
+            sataPanel2.ResumeLayout(false);
+            sataPanel2.PerformLayout();
+            sataPanel1.ResumeLayout(false);
+            sataPanel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
+
         }
 
         #endregion
-        private Button btnExit;
-        private Button btnlogin;
+
+        private SATAUiFramework.Controls.SATAEllipseControl sataEllipseControl1;
+        private System.Windows.Forms.Panel panel1;
+        private SATAUiFramework.SATAPanel sataPanel2;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private SATAUiFramework.SATAPanel sataPanel1;
+        private FrameworkTest.SATAButton btnLogin;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label2;
+        private SATATextBox txtPassword;
+        private SATATextBox txtUsername;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label5;
+        private Label label6;
         private CheckBox cbAdmin;
-        private TextBox txtpassword;
-        private Label label3;
-        private TextBox txtusername;
-        private Label label2;
-        private Label label1;
-        private PictureBox pictureBox1;
-        private Panel panel1;
     }
 }
+
