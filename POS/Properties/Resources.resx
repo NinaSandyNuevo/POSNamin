@@ -118,19 +118,73 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="Cute brown border with coffee beans shadow background _ Free Photo" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Cute brown border with coffee beans shadow background _ Free Photo.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="person_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\person_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="8708507360_126884695634066_1754195563154" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\8708507360_126884695634066_1754195563154.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Untitled design" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Untitled design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Gemini_Generated_Image_e04t46e04t46e04t" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Gemini_Generated_Image_e04t46e04t46e04t.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Screenshot 2025-09-04 125209" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Screenshot 2025-09-04 125209.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 (2)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 (2).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="exit_to_app_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\exit_to_app_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="home_app_logo_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\home_app_logo_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="8708507360_126884695634066_1754195563154" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\8708507360_126884695634066_1754195563154.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="home_60dp_FFFFFF_FILL0_wght500_GRAD0_opsz48" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\home_60dp_FFFFFF_FILL0_wght500_GRAD0_opsz48.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="search_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\search_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="1757084262468-523d115f-48ac-4edb-bc57-1890c8462332_1-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\1757084262468-523d115f-48ac-4edb-bc57-1890c8462332_1-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="coffee_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\coffee_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Cute brown border with coffee beans shadow background _ Free Photo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Cute brown border with coffee beans shadow background _ Free Photo.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Brown Green Cute Duck Simple Project Presentation 1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Brown Green Cute Duck Simple Project Presentation 1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="report_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\report_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="inventory_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\inventory_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Untitled design" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Untitled design.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="arrow_cool_down_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\arrow_cool_down_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="home_80dp_FFFFFF_FILL0_wght500_GRAD0_opsz48" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\home_80dp_FFFFFF_FILL0_wght500_GRAD0_opsz48.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="point_of_sale_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\point_of_sale_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="real_estate_agent_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\real_estate_agent_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Brown Green Cute Duck Simple Project Presentation " type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Brown Green Cute Duck Simple Project Presentation .png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="search_30dp_B08968_FILL0_wght300_GRAD200_opsz24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\search_30dp_B08968_FILL0_wght300_GRAD200_opsz24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>
