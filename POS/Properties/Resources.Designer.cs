@@ -83,6 +83,46 @@ namespace EventDriven.Sales.App.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap arrow_cool_down_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("arrow_cool_down_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Brown_Green_Cute_Duck_Simple_Project_Presentation_ {
+            get {
+                object obj = ResourceManager.GetObject("Brown Green Cute Duck Simple Project Presentation ", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Brown_Green_Cute_Duck_Simple_Project_Presentation_1 {
+            get {
+                object obj = ResourceManager.GetObject("Brown Green Cute Duck Simple Project Presentation 1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap coffee_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("coffee_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Cute_brown_border_with_coffee_beans_shadow_background___Free_Photo {
             get {
                 object obj = ResourceManager.GetObject("Cute brown border with coffee beans shadow background _ Free Photo", resourceCulture);
@@ -93,9 +133,149 @@ namespace EventDriven.Sales.App.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap exit_to_app_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("exit_to_app_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24__1_ {
+            get {
+                object obj = ResourceManager.GetObject("finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24__2_ {
+            get {
+                object obj = ResourceManager.GetObject("finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 (2)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_e04t46e04t46e04t {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_e04t46e04t46e04t", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap home_60dp_FFFFFF_FILL0_wght500_GRAD0_opsz48 {
+            get {
+                object obj = ResourceManager.GetObject("home_60dp_FFFFFF_FILL0_wght500_GRAD0_opsz48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap home_80dp_FFFFFF_FILL0_wght500_GRAD0_opsz48 {
+            get {
+                object obj = ResourceManager.GetObject("home_80dp_FFFFFF_FILL0_wght500_GRAD0_opsz48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap home_app_logo_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("home_app_logo_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap inventory_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("inventory_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap person_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("person_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap point_of_sale_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("point_of_sale_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap real_estate_agent_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("real_estate_agent_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap report_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("report_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Screenshot_2025_09_04_125209 {
             get {
                 object obj = ResourceManager.GetObject("Screenshot 2025-09-04 125209", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap search_30dp_B08968_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("search_30dp_B08968_FILL0_wght300_GRAD200_opsz24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap search_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
+            get {
+                object obj = ResourceManager.GetObject("search_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
