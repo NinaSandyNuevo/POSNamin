@@ -6,7 +6,7 @@ namespace EventDriven.Project.BusinessModel.Repository
 {
     public class UserRepository
     {
-        private string CONNECTIONSTRING = "Server=DESKTOP-VKRMBR2\\SQLEXPRESS;Initial Catalog=EventDriven;Trusted_Connection=True;TrustServerCertificate=True;";
+        private string CONNECTIONSTRING = "Server=DESKTOP-VKRMBR2\\SQLEXPRESS;Initial Catalog=SalesDatabase;Trusted_Connection=True;TrustServerCertificate=True;";
 
         public UserModel ValidateUser(string username, string password)
         {

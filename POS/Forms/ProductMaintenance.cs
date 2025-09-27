@@ -1,4 +1,5 @@
-﻿using System;
+﻿using POS_UI;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -22,6 +23,13 @@ namespace EventDriven.Sales.App.Forms
             Dashboard dashboard = new Dashboard();
             Hide();
             dashboard.Show();
+        }
+
+        private void sataButton6_Click(object sender, EventArgs e)
+        {
+            Login login = new Login();
+            login.Show();
+            login.Hide();
         }
     }
 }

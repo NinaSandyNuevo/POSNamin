@@ -117,8 +117,9 @@
             panel1.Controls.Add(pictureBox2);
             panel1.Dock = DockStyle.Left;
             panel1.Location = new Point(0, 0);
+            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(252, 796);
+            panel1.Size = new Size(288, 1061);
             panel1.TabIndex = 0;
             // 
             // sataButton6
@@ -129,7 +130,7 @@
             sataButton6.CheckedImageTint = Color.White;
             sataButton6.CheckedOutline = Color.Transparent;
             sataButton6.CustomDialogResult = DialogResult.None;
-            sataButton6.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton6.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton6.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton6.HoverForeColor = Color.White;
             sataButton6.HoverImage = null;
@@ -142,23 +143,24 @@
             sataButton6.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton6.IsToggleButton = false;
             sataButton6.IsToggled = false;
-            sataButton6.Location = new Point(0, 734);
-            sataButton6.Margin = new Padding(8, 5, 8, 5);
+            sataButton6.Location = new Point(0, 979);
+            sataButton6.Margin = new Padding(9, 7, 9, 7);
             sataButton6.Name = "sataButton6";
             sataButton6.NormalBackground = Color.FromArgb(119, 71, 47);
             sataButton6.NormalForeColor = Color.FromArgb(237, 224, 212);
             sataButton6.NormalOutline = Color.Empty;
             sataButton6.OutlineThickness = 2F;
-            sataButton6.Padding = new Padding(28);
+            sataButton6.Padding = new Padding(32, 37, 32, 37);
             sataButton6.PressedBackground = Color.FromArgb(119, 71, 47);
             sataButton6.PressedForeColor = Color.White;
             sataButton6.PressedImageTint = Color.White;
             sataButton6.PressedOutline = Color.Empty;
             sataButton6.Rounding = new Padding(5);
-            sataButton6.Size = new Size(252, 48);
+            sataButton6.Size = new Size(288, 64);
             sataButton6.TabIndex = 15;
             sataButton6.TextAutoCenter = false;
             sataButton6.TextOffset = new Point(0, 0);
+            sataButton6.Click += sataButton6_Click;
             // 
             // sataButton5
             // 
@@ -168,7 +170,7 @@
             sataButton5.CheckedImageTint = Color.White;
             sataButton5.CheckedOutline = Color.Transparent;
             sataButton5.CustomDialogResult = DialogResult.None;
-            sataButton5.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton5.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton5.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton5.HoverForeColor = Color.White;
             sataButton5.HoverImage = null;
@@ -181,20 +183,20 @@
             sataButton5.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton5.IsToggleButton = false;
             sataButton5.IsToggled = false;
-            sataButton5.Location = new Point(0, 445);
-            sataButton5.Margin = new Padding(8, 5, 8, 5);
+            sataButton5.Location = new Point(0, 593);
+            sataButton5.Margin = new Padding(9, 7, 9, 7);
             sataButton5.Name = "sataButton5";
             sataButton5.NormalBackground = Color.FromArgb(119, 71, 47);
             sataButton5.NormalForeColor = Color.FromArgb(237, 224, 212);
             sataButton5.NormalOutline = Color.Empty;
             sataButton5.OutlineThickness = 2F;
-            sataButton5.Padding = new Padding(28);
+            sataButton5.Padding = new Padding(32, 37, 32, 37);
             sataButton5.PressedBackground = Color.FromArgb(119, 71, 47);
             sataButton5.PressedForeColor = Color.White;
             sataButton5.PressedImageTint = Color.White;
             sataButton5.PressedOutline = Color.Empty;
             sataButton5.Rounding = new Padding(5);
-            sataButton5.Size = new Size(252, 48);
+            sataButton5.Size = new Size(288, 64);
             sataButton5.TabIndex = 15;
             sataButton5.TextAutoCenter = false;
             sataButton5.TextOffset = new Point(0, 0);
@@ -207,7 +209,7 @@
             sataButton4.CheckedImageTint = Color.White;
             sataButton4.CheckedOutline = Color.Transparent;
             sataButton4.CustomDialogResult = DialogResult.None;
-            sataButton4.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton4.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton4.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton4.HoverForeColor = Color.White;
             sataButton4.HoverImage = null;
@@ -220,20 +222,20 @@
             sataButton4.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton4.IsToggleButton = false;
             sataButton4.IsToggled = false;
-            sataButton4.Location = new Point(0, 387);
-            sataButton4.Margin = new Padding(8, 5, 8, 5);
+            sataButton4.Location = new Point(0, 516);
+            sataButton4.Margin = new Padding(9, 7, 9, 7);
             sataButton4.Name = "sataButton4";
             sataButton4.NormalBackground = Color.FromArgb(119, 71, 47);
             sataButton4.NormalForeColor = Color.FromArgb(237, 224, 212);
             sataButton4.NormalOutline = Color.Empty;
             sataButton4.OutlineThickness = 2F;
-            sataButton4.Padding = new Padding(28);
+            sataButton4.Padding = new Padding(32, 37, 32, 37);
             sataButton4.PressedBackground = Color.FromArgb(119, 71, 47);
             sataButton4.PressedForeColor = Color.White;
             sataButton4.PressedImageTint = Color.White;
             sataButton4.PressedOutline = Color.Empty;
             sataButton4.Rounding = new Padding(5);
-            sataButton4.Size = new Size(252, 48);
+            sataButton4.Size = new Size(288, 64);
             sataButton4.TabIndex = 15;
             sataButton4.TextAutoCenter = false;
             sataButton4.TextOffset = new Point(0, 0);
@@ -246,7 +248,7 @@
             sataButton3.CheckedImageTint = Color.White;
             sataButton3.CheckedOutline = Color.Transparent;
             sataButton3.CustomDialogResult = DialogResult.None;
-            sataButton3.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton3.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton3.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton3.HoverForeColor = Color.White;
             sataButton3.HoverImage = null;
@@ -259,20 +261,20 @@
             sataButton3.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton3.IsToggleButton = false;
             sataButton3.IsToggled = false;
-            sataButton3.Location = new Point(0, 329);
-            sataButton3.Margin = new Padding(8, 5, 8, 5);
+            sataButton3.Location = new Point(0, 439);
+            sataButton3.Margin = new Padding(9, 7, 9, 7);
             sataButton3.Name = "sataButton3";
             sataButton3.NormalBackground = Color.FromArgb(119, 71, 47);
             sataButton3.NormalForeColor = Color.FromArgb(237, 224, 212);
             sataButton3.NormalOutline = Color.Empty;
             sataButton3.OutlineThickness = 2F;
-            sataButton3.Padding = new Padding(28);
+            sataButton3.Padding = new Padding(32, 37, 32, 37);
             sataButton3.PressedBackground = Color.FromArgb(119, 71, 47);
             sataButton3.PressedForeColor = Color.White;
             sataButton3.PressedImageTint = Color.White;
             sataButton3.PressedOutline = Color.Empty;
             sataButton3.Rounding = new Padding(5);
-            sataButton3.Size = new Size(252, 48);
+            sataButton3.Size = new Size(288, 64);
             sataButton3.TabIndex = 15;
             sataButton3.TextAutoCenter = false;
             sataButton3.TextOffset = new Point(0, 0);
@@ -285,7 +287,7 @@
             sataButton2.CheckedImageTint = Color.White;
             sataButton2.CheckedOutline = Color.Transparent;
             sataButton2.CustomDialogResult = DialogResult.None;
-            sataButton2.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton2.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton2.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton2.HoverForeColor = Color.White;
             sataButton2.HoverImage = null;
@@ -298,20 +300,20 @@
             sataButton2.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton2.IsToggleButton = false;
             sataButton2.IsToggled = false;
-            sataButton2.Location = new Point(0, 271);
-            sataButton2.Margin = new Padding(8, 5, 8, 5);
+            sataButton2.Location = new Point(0, 361);
+            sataButton2.Margin = new Padding(9, 7, 9, 7);
             sataButton2.Name = "sataButton2";
             sataButton2.NormalBackground = Color.FromArgb(119, 71, 47);
             sataButton2.NormalForeColor = Color.FromArgb(237, 224, 212);
             sataButton2.NormalOutline = Color.Empty;
             sataButton2.OutlineThickness = 2F;
-            sataButton2.Padding = new Padding(28);
+            sataButton2.Padding = new Padding(32, 37, 32, 37);
             sataButton2.PressedBackground = Color.FromArgb(119, 71, 47);
             sataButton2.PressedForeColor = Color.White;
             sataButton2.PressedImageTint = Color.White;
             sataButton2.PressedOutline = Color.Empty;
             sataButton2.Rounding = new Padding(5);
-            sataButton2.Size = new Size(252, 48);
+            sataButton2.Size = new Size(288, 64);
             sataButton2.TabIndex = 15;
             sataButton2.TextAutoCenter = false;
             sataButton2.TextOffset = new Point(0, 0);
@@ -324,7 +326,7 @@
             sataButton1.CheckedImageTint = Color.White;
             sataButton1.CheckedOutline = Color.Transparent;
             sataButton1.CustomDialogResult = DialogResult.None;
-            sataButton1.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton1.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton1.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton1.HoverForeColor = Color.White;
             sataButton1.HoverImage = null;
@@ -337,20 +339,20 @@
             sataButton1.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton1.IsToggleButton = false;
             sataButton1.IsToggled = false;
-            sataButton1.Location = new Point(0, 213);
-            sataButton1.Margin = new Padding(8, 5, 8, 5);
+            sataButton1.Location = new Point(0, 284);
+            sataButton1.Margin = new Padding(9, 7, 9, 7);
             sataButton1.Name = "sataButton1";
             sataButton1.NormalBackground = Color.FromArgb(119, 71, 47);
             sataButton1.NormalForeColor = Color.FromArgb(237, 224, 212);
             sataButton1.NormalOutline = Color.Empty;
             sataButton1.OutlineThickness = 2F;
-            sataButton1.Padding = new Padding(28);
+            sataButton1.Padding = new Padding(32, 37, 32, 37);
             sataButton1.PressedBackground = Color.FromArgb(119, 71, 47);
             sataButton1.PressedForeColor = Color.White;
             sataButton1.PressedImageTint = Color.White;
             sataButton1.PressedOutline = Color.Empty;
             sataButton1.Rounding = new Padding(5);
-            sataButton1.Size = new Size(252, 48);
+            sataButton1.Size = new Size(288, 64);
             sataButton1.TabIndex = 15;
             sataButton1.TextAutoCenter = false;
             sataButton1.TextOffset = new Point(0, 0);
@@ -364,7 +366,7 @@
             btnLogin.CheckedImageTint = Color.White;
             btnLogin.CheckedOutline = Color.Transparent;
             btnLogin.CustomDialogResult = DialogResult.None;
-            btnLogin.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLogin.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLogin.HoverBackground = Color.FromArgb(127, 85, 57);
             btnLogin.HoverForeColor = Color.White;
             btnLogin.HoverImage = null;
@@ -377,20 +379,20 @@
             btnLogin.ImageTint = Color.FromArgb(237, 224, 212);
             btnLogin.IsToggleButton = false;
             btnLogin.IsToggled = false;
-            btnLogin.Location = new Point(0, 155);
-            btnLogin.Margin = new Padding(8, 5, 8, 5);
+            btnLogin.Location = new Point(0, 207);
+            btnLogin.Margin = new Padding(9, 7, 9, 7);
             btnLogin.Name = "btnLogin";
             btnLogin.NormalBackground = Color.FromArgb(119, 71, 47);
             btnLogin.NormalForeColor = Color.FromArgb(237, 224, 212);
             btnLogin.NormalOutline = Color.Empty;
             btnLogin.OutlineThickness = 2F;
-            btnLogin.Padding = new Padding(28);
+            btnLogin.Padding = new Padding(32, 37, 32, 37);
             btnLogin.PressedBackground = Color.FromArgb(119, 71, 47);
             btnLogin.PressedForeColor = Color.White;
             btnLogin.PressedImageTint = Color.White;
             btnLogin.PressedOutline = Color.Empty;
             btnLogin.Rounding = new Padding(5);
-            btnLogin.Size = new Size(252, 48);
+            btnLogin.Size = new Size(288, 64);
             btnLogin.TabIndex = 15;
             btnLogin.TextAutoCenter = false;
             btnLogin.TextOffset = new Point(0, 0);
@@ -401,9 +403,9 @@
             label6.BackColor = Color.FromArgb(119, 71, 47);
             label6.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
             label6.ForeColor = Color.WhiteSmoke;
-            label6.Location = new Point(135, 34);
+            label6.Location = new Point(154, 45);
             label6.Name = "label6";
-            label6.Size = new Size(64, 32);
+            label6.Size = new Size(82, 41);
             label6.TabIndex = 5;
             label6.Text = "Pour\r\n";
             // 
@@ -413,9 +415,9 @@
             label7.BackColor = Color.FromArgb(119, 71, 47);
             label7.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
             label7.ForeColor = Color.WhiteSmoke;
-            label7.Location = new Point(135, 56);
+            label7.Location = new Point(154, 75);
             label7.Name = "label7";
-            label7.Size = new Size(71, 32);
+            label7.Size = new Size(89, 41);
             label7.TabIndex = 6;
             label7.Text = "Mate";
             // 
@@ -423,9 +425,10 @@
             // 
             pictureBox2.BackColor = Color.FromArgb(119, 71, 47);
             pictureBox2.Image = Properties.Resources.Brown_Green_Cute_Duck_Simple_Project_Presentation_1;
-            pictureBox2.Location = new Point(0, -16);
+            pictureBox2.Location = new Point(0, -21);
+            pictureBox2.Margin = new Padding(3, 4, 3, 4);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(163, 144);
+            pictureBox2.Size = new Size(186, 192);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 7;
             pictureBox2.TabStop = false;
@@ -437,9 +440,10 @@
             panel2.Controls.Add(label2);
             panel2.Controls.Add(pictureBox5);
             panel2.Dock = DockStyle.Top;
-            panel2.Location = new Point(252, 0);
+            panel2.Location = new Point(288, 0);
+            panel2.Margin = new Padding(3, 4, 3, 4);
             panel2.Name = "panel2";
-            panel2.Size = new Size(1188, 88);
+            panel2.Size = new Size(1358, 117);
             panel2.TabIndex = 1;
             // 
             // label10
@@ -448,9 +452,9 @@
             label10.BackColor = Color.Transparent;
             label10.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
             label10.ForeColor = Color.WhiteSmoke;
-            label10.Location = new Point(1065, 30);
+            label10.Location = new Point(1217, 40);
             label10.Name = "label10";
-            label10.Size = new Size(69, 25);
+            label10.Size = new Size(85, 32);
             label10.TabIndex = 2;
             label10.Text = "Admin";
             // 
@@ -460,9 +464,9 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI Semibold", 22F, FontStyle.Bold);
             label2.ForeColor = Color.WhiteSmoke;
-            label2.Location = new Point(10, 23);
+            label2.Location = new Point(11, 31);
             label2.Name = "label2";
-            label2.Size = new Size(167, 41);
+            label2.Size = new Size(205, 50);
             label2.TabIndex = 2;
             label2.Text = "Dashboard";
             // 
@@ -470,9 +474,10 @@
             // 
             pictureBox5.BackColor = Color.FromArgb(119, 78, 47);
             pictureBox5.Image = Properties.Resources.person_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
-            pictureBox5.Location = new Point(1014, 23);
+            pictureBox5.Location = new Point(1159, 31);
+            pictureBox5.Margin = new Padding(3, 4, 3, 4);
             pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(58, 41);
+            pictureBox5.Size = new Size(66, 55);
             pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox5.TabIndex = 7;
             pictureBox5.TabStop = false;
@@ -483,9 +488,10 @@
             panel3.Controls.Add(panel5);
             panel3.Controls.Add(panel4);
             panel3.Dock = DockStyle.Top;
-            panel3.Location = new Point(252, 88);
+            panel3.Location = new Point(288, 117);
+            panel3.Margin = new Padding(3, 4, 3, 4);
             panel3.Name = "panel3";
-            panel3.Size = new Size(1188, 217);
+            panel3.Size = new Size(1358, 289);
             panel3.TabIndex = 2;
             // 
             // panel6
@@ -494,9 +500,10 @@
             panel6.Controls.Add(panel9);
             panel6.Controls.Add(label9);
             panel6.Controls.Add(label8);
-            panel6.Location = new Point(794, 40);
+            panel6.Location = new Point(907, 53);
+            panel6.Margin = new Padding(3, 4, 3, 4);
             panel6.Name = "panel6";
-            panel6.Size = new Size(324, 140);
+            panel6.Size = new Size(370, 187);
             panel6.TabIndex = 0;
             // 
             // panel9
@@ -504,18 +511,20 @@
             panel9.BackColor = Color.FromArgb(119, 71, 47);
             panel9.Controls.Add(pictureBox4);
             panel9.Dock = DockStyle.Right;
-            panel9.Location = new Point(206, 0);
+            panel9.Location = new Point(235, 0);
+            panel9.Margin = new Padding(3, 4, 3, 4);
             panel9.Name = "panel9";
-            panel9.Size = new Size(118, 140);
+            panel9.Size = new Size(135, 187);
             panel9.TabIndex = 3;
             // 
             // pictureBox4
             // 
             pictureBox4.BackColor = Color.FromArgb(119, 71, 47);
             pictureBox4.Image = Properties.Resources.finance_mode_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24__2_;
-            pictureBox4.Location = new Point(-31, -4);
+            pictureBox4.Location = new Point(-35, -5);
+            pictureBox4.Margin = new Padding(3, 4, 3, 4);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(181, 144);
+            pictureBox4.Size = new Size(207, 192);
             pictureBox4.SizeMode = PictureBoxSizeMode.CenterImage;
             pictureBox4.TabIndex = 7;
             pictureBox4.TabStop = false;
@@ -526,9 +535,9 @@
             label9.BackColor = Color.Transparent;
             label9.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
             label9.ForeColor = Color.FromArgb(119, 71, 47);
-            label9.Location = new Point(20, 68);
+            label9.Location = new Point(23, 91);
             label9.Name = "label9";
-            label9.Size = new Size(45, 54);
+            label9.Size = new Size(57, 67);
             label9.TabIndex = 2;
             label9.Text = "0";
             // 
@@ -538,9 +547,9 @@
             label8.BackColor = Color.Transparent;
             label8.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
             label8.ForeColor = Color.FromArgb(119, 71, 47);
-            label8.Location = new Point(20, 27);
+            label8.Location = new Point(23, 36);
             label8.Name = "label8";
-            label8.Size = new Size(145, 32);
+            label8.Size = new Size(183, 41);
             label8.TabIndex = 2;
             label8.Text = "Today's Sale";
             // 
@@ -550,9 +559,10 @@
             panel5.Controls.Add(panel8);
             panel5.Controls.Add(label5);
             panel5.Controls.Add(label4);
-            panel5.Location = new Point(434, 40);
+            panel5.Location = new Point(496, 53);
+            panel5.Margin = new Padding(3, 4, 3, 4);
             panel5.Name = "panel5";
-            panel5.Size = new Size(324, 140);
+            panel5.Size = new Size(370, 187);
             panel5.TabIndex = 0;
             // 
             // panel8
@@ -560,18 +570,20 @@
             panel8.BackColor = Color.FromArgb(119, 71, 47);
             panel8.Controls.Add(pictureBox3);
             panel8.Dock = DockStyle.Right;
-            panel8.Location = new Point(206, 0);
+            panel8.Location = new Point(235, 0);
+            panel8.Margin = new Padding(3, 4, 3, 4);
             panel8.Name = "panel8";
-            panel8.Size = new Size(118, 140);
+            panel8.Size = new Size(135, 187);
             panel8.TabIndex = 3;
             // 
             // pictureBox3
             // 
             pictureBox3.BackColor = Color.FromArgb(119, 71, 47);
             pictureBox3.Image = Properties.Resources.arrow_cool_down_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
-            pictureBox3.Location = new Point(-33, -4);
+            pictureBox3.Location = new Point(-38, -5);
+            pictureBox3.Margin = new Padding(3, 4, 3, 4);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(181, 144);
+            pictureBox3.Size = new Size(207, 192);
             pictureBox3.SizeMode = PictureBoxSizeMode.CenterImage;
             pictureBox3.TabIndex = 7;
             pictureBox3.TabStop = false;
@@ -582,9 +594,9 @@
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
             label5.ForeColor = Color.FromArgb(119, 71, 47);
-            label5.Location = new Point(17, 68);
+            label5.Location = new Point(19, 91);
             label5.Name = "label5";
-            label5.Size = new Size(45, 54);
+            label5.Size = new Size(57, 67);
             label5.TabIndex = 2;
             label5.Text = "0";
             // 
@@ -594,9 +606,9 @@
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
             label4.ForeColor = Color.FromArgb(119, 71, 47);
-            label4.Location = new Point(17, 27);
+            label4.Location = new Point(19, 36);
             label4.Name = "label4";
-            label4.Size = new Size(124, 32);
+            label4.Size = new Size(156, 41);
             label4.TabIndex = 2;
             label4.Text = "Low Stock";
             // 
@@ -606,9 +618,10 @@
             panel4.Controls.Add(label3);
             panel4.Controls.Add(panel7);
             panel4.Controls.Add(label1);
-            panel4.Location = new Point(74, 40);
+            panel4.Location = new Point(85, 53);
+            panel4.Margin = new Padding(3, 4, 3, 4);
             panel4.Name = "panel4";
-            panel4.Size = new Size(324, 140);
+            panel4.Size = new Size(370, 187);
             panel4.TabIndex = 0;
             // 
             // label3
@@ -617,9 +630,9 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
             label3.ForeColor = Color.FromArgb(119, 71, 47);
-            label3.Location = new Point(13, 68);
+            label3.Location = new Point(15, 91);
             label3.Name = "label3";
-            label3.Size = new Size(45, 54);
+            label3.Size = new Size(57, 67);
             label3.TabIndex = 2;
             label3.Text = "0";
             // 
@@ -628,18 +641,20 @@
             panel7.BackColor = Color.FromArgb(119, 71, 47);
             panel7.Controls.Add(pictureBox1);
             panel7.Dock = DockStyle.Right;
-            panel7.Location = new Point(206, 0);
+            panel7.Location = new Point(235, 0);
+            panel7.Margin = new Padding(3, 4, 3, 4);
             panel7.Name = "panel7";
-            panel7.Size = new Size(118, 140);
+            panel7.Size = new Size(135, 187);
             panel7.TabIndex = 0;
             // 
             // pictureBox1
             // 
             pictureBox1.BackColor = Color.FromArgb(119, 71, 47);
             pictureBox1.Image = Properties.Resources.inventory_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
-            pictureBox1.Location = new Point(-33, -4);
+            pictureBox1.Location = new Point(-38, -5);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(181, 144);
+            pictureBox1.Size = new Size(207, 192);
             pictureBox1.SizeMode = PictureBoxSizeMode.CenterImage;
             pictureBox1.TabIndex = 7;
             pictureBox1.TabStop = false;
@@ -650,9 +665,9 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
             label1.ForeColor = Color.FromArgb(119, 71, 47);
-            label1.Location = new Point(13, 27);
+            label1.Location = new Point(15, 36);
             label1.Name = "label1";
-            label1.Size = new Size(179, 32);
+            label1.Size = new Size(225, 41);
             label1.TabIndex = 2;
             label1.Text = "Total Inventory";
             // 
@@ -682,7 +697,8 @@
             dataGridViewCellStyle8.WrapMode = DataGridViewTriState.False;
             dataGridView1.DefaultCellStyle = dataGridViewCellStyle8;
             dataGridView1.GridColor = Color.FromArgb(237, 224, 212);
-            dataGridView1.Location = new Point(326, 311);
+            dataGridView1.Location = new Point(373, 415);
+            dataGridView1.Margin = new Padding(3, 4, 3, 4);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.ReadOnly = true;
             dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
@@ -698,18 +714,20 @@
             dataGridView1.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             dataGridView1.RowTemplate.Height = 35;
             dataGridView1.ScrollBars = ScrollBars.Vertical;
-            dataGridView1.Size = new Size(324, 458);
+            dataGridView1.Size = new Size(370, 611);
             dataGridView1.TabIndex = 3;
             // 
             // Column1
             // 
             Column1.HeaderText = "Product Name";
+            Column1.MinimumWidth = 6;
             Column1.Name = "Column1";
             Column1.ReadOnly = true;
             // 
             // Column2
             // 
             Column2.HeaderText = "Quantity";
+            Column2.MinimumWidth = 6;
             Column2.Name = "Column2";
             Column2.ReadOnly = true;
             // 
@@ -739,7 +757,8 @@
             dataGridViewCellStyle5.WrapMode = DataGridViewTriState.False;
             dataGridView2.DefaultCellStyle = dataGridViewCellStyle5;
             dataGridView2.GridColor = Color.FromArgb(237, 224, 212);
-            dataGridView2.Location = new Point(686, 311);
+            dataGridView2.Location = new Point(784, 415);
+            dataGridView2.Margin = new Padding(3, 4, 3, 4);
             dataGridView2.Name = "dataGridView2";
             dataGridView2.ReadOnly = true;
             dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
@@ -755,18 +774,20 @@
             dataGridView2.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             dataGridView2.RowTemplate.Height = 35;
             dataGridView2.ScrollBars = ScrollBars.Vertical;
-            dataGridView2.Size = new Size(324, 458);
+            dataGridView2.Size = new Size(370, 611);
             dataGridView2.TabIndex = 4;
             // 
             // dataGridViewTextBoxColumn1
             // 
             dataGridViewTextBoxColumn1.HeaderText = "Product Name";
+            dataGridViewTextBoxColumn1.MinimumWidth = 6;
             dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
             dataGridViewTextBoxColumn1.ReadOnly = true;
             // 
             // dataGridViewTextBoxColumn2
             // 
             dataGridViewTextBoxColumn2.HeaderText = "Quantity";
+            dataGridViewTextBoxColumn2.MinimumWidth = 6;
             dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
             dataGridViewTextBoxColumn2.ReadOnly = true;
             // 
@@ -796,7 +817,8 @@
             dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
             dataGridView3.DefaultCellStyle = dataGridViewCellStyle2;
             dataGridView3.GridColor = Color.FromArgb(237, 224, 212);
-            dataGridView3.Location = new Point(1046, 311);
+            dataGridView3.Location = new Point(1195, 415);
+            dataGridView3.Margin = new Padding(3, 4, 3, 4);
             dataGridView3.Name = "dataGridView3";
             dataGridView3.ReadOnly = true;
             dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
@@ -812,27 +834,29 @@
             dataGridView3.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             dataGridView3.RowTemplate.Height = 35;
             dataGridView3.ScrollBars = ScrollBars.Vertical;
-            dataGridView3.Size = new Size(324, 458);
+            dataGridView3.Size = new Size(370, 611);
             dataGridView3.TabIndex = 5;
             // 
             // dataGridViewTextBoxColumn3
             // 
             dataGridViewTextBoxColumn3.HeaderText = "Product Name";
+            dataGridViewTextBoxColumn3.MinimumWidth = 6;
             dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
             dataGridViewTextBoxColumn3.ReadOnly = true;
             // 
             // dataGridViewTextBoxColumn4
             // 
             dataGridViewTextBoxColumn4.HeaderText = "Quantity";
+            dataGridViewTextBoxColumn4.MinimumWidth = 6;
             dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
             dataGridViewTextBoxColumn4.ReadOnly = true;
             // 
             // Dashboard
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(237, 224, 212);
-            ClientSize = new Size(1440, 796);
+            ClientSize = new Size(1646, 1061);
             Controls.Add(dataGridView3);
             Controls.Add(dataGridView2);
             Controls.Add(dataGridView1);
@@ -840,6 +864,7 @@
             Controls.Add(panel2);
             Controls.Add(panel1);
             FormBorderStyle = FormBorderStyle.None;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "Dashboard";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Dashboard";

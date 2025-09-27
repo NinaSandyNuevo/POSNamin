@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace EventDriven.Project.BusinessModel.Repository
 {
-    internal class ProductRepositor
+    internal class ProductRepository
     {
     }
 }
