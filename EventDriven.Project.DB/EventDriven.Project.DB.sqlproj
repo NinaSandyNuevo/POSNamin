@@ -58,10 +58,20 @@
   <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
   <ItemGroup>
     <Folder Include="Properties" />
-    <Folder Include="dbo\" />
-    <Folder Include="dbo\Tables\" />
+    <Folder Include="Scripts" />
+    <Folder Include="Tables" />
+    <Folder Include="StoredProcedure" />
   </ItemGroup>
   <ItemGroup>
-    <Build Include="dbo\Tables\Users.sql" />
+    <Build Include="Tables\User.sql" />
+    <Build Include="Tables\Product.sql" />
+    <Build Include="Tables\ProductDetails.sql" />
+    <Build Include="StoredProcedure\GetProductById.sql" />
+    <Build Include="StoredProcedure\AddProduct.sql" />
+    <Build Include="StoredProcedure\DeleteProduct.sql" />
+    <Build Include="StoredProcedure\UpdateProduct.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <PostDeploy Include="Scripts\Script.PostDeployment1.sql" />
   </ItemGroup>
 </Project>
