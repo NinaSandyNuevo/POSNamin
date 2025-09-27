@@ -757,7 +757,7 @@
             Name = "ProductMaintenance";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "ProductMaintenance";
-            Load += ProductMaintenance_Load;
+           
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
