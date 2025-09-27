@@ -1,4 +1,4 @@
-﻿INSERT INTO [dbo].[Users] (
+﻿INSERT INTO [dbo].[User] (
 Username,
 Password,
 Role)
@@ -8,6 +8,7 @@ VALUES ('Nina', 'Nuevo', 'Admin'),
     ('Jose', 'Mannuel', 'Cashier');
 
     -- 50 Records --
+SET IDENTITY_INSERT Product ON;  
 INSERT INTO [dbo].[Product] (ProductId, ProductName, Quantity, Amount)
 VALUES
 (1, 'Kopi Arabica', 10, 150.00),
