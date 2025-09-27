@@ -96,7 +96,7 @@
             sataButton6.CheckedImageTint = Color.White;
             sataButton6.CheckedOutline = Color.Transparent;
             sataButton6.CustomDialogResult = DialogResult.None;
-            sataButton6.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton6.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton6.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton6.HoverForeColor = Color.White;
             sataButton6.HoverImage = null;
@@ -126,6 +126,7 @@
             sataButton6.TabIndex = 15;
             sataButton6.TextAutoCenter = false;
             sataButton6.TextOffset = new Point(0, 0);
+            sataButton6.Click += sataButton6_Click;
             // 
             // sataButton5
             // 
@@ -135,7 +136,7 @@
             sataButton5.CheckedImageTint = Color.White;
             sataButton5.CheckedOutline = Color.Transparent;
             sataButton5.CustomDialogResult = DialogResult.None;
-            sataButton5.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton5.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton5.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton5.HoverForeColor = Color.White;
             sataButton5.HoverImage = null;
@@ -174,7 +175,7 @@
             sataButton4.CheckedImageTint = Color.White;
             sataButton4.CheckedOutline = Color.Transparent;
             sataButton4.CustomDialogResult = DialogResult.None;
-            sataButton4.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton4.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton4.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton4.HoverForeColor = Color.White;
             sataButton4.HoverImage = null;
@@ -213,7 +214,7 @@
             sataButton3.CheckedImageTint = Color.White;
             sataButton3.CheckedOutline = Color.Transparent;
             sataButton3.CustomDialogResult = DialogResult.None;
-            sataButton3.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton3.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton3.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton3.HoverForeColor = Color.White;
             sataButton3.HoverImage = null;
@@ -252,7 +253,7 @@
             sataButton2.CheckedImageTint = Color.White;
             sataButton2.CheckedOutline = Color.Transparent;
             sataButton2.CustomDialogResult = DialogResult.None;
-            sataButton2.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton2.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton2.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton2.HoverForeColor = Color.White;
             sataButton2.HoverImage = null;
@@ -291,7 +292,7 @@
             sataButton1.CheckedImageTint = Color.White;
             sataButton1.CheckedOutline = Color.Transparent;
             sataButton1.CustomDialogResult = DialogResult.None;
-            sataButton1.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton1.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             sataButton1.HoverBackground = Color.FromArgb(127, 85, 57);
             sataButton1.HoverForeColor = Color.White;
             sataButton1.HoverImage = null;
@@ -330,7 +331,7 @@
             btnLogin.CheckedImageTint = Color.White;
             btnLogin.CheckedOutline = Color.Transparent;
             btnLogin.CustomDialogResult = DialogResult.None;
-            btnLogin.Font = new Font("Gotham Office", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLogin.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLogin.HoverBackground = Color.FromArgb(127, 85, 57);
             btnLogin.HoverForeColor = Color.White;
             btnLogin.HoverImage = null;
@@ -370,7 +371,7 @@
             label6.ForeColor = Color.WhiteSmoke;
             label6.Location = new Point(135, 34);
             label6.Name = "label6";
-            label6.Size = new Size(64, 32);
+            label6.Size = new Size(82, 41);
             label6.TabIndex = 5;
             label6.Text = "Pour\r\n";
             // 
@@ -382,7 +383,7 @@
             label7.ForeColor = Color.WhiteSmoke;
             label7.Location = new Point(135, 56);
             label7.Name = "label7";
-            label7.Size = new Size(71, 32);
+            label7.Size = new Size(89, 41);
             label7.TabIndex = 6;
             label7.Text = "Mate";
             // 
@@ -417,7 +418,7 @@
             label10.ForeColor = Color.WhiteSmoke;
             label10.Location = new Point(1065, 30);
             label10.Name = "label10";
-            label10.Size = new Size(69, 25);
+            label10.Size = new Size(85, 32);
             label10.TabIndex = 2;
             label10.Text = "Admin";
             // 
@@ -429,7 +430,7 @@
             label2.ForeColor = Color.WhiteSmoke;
             label2.Location = new Point(10, 23);
             label2.Name = "label2";
-            label2.Size = new Size(313, 41);
+            label2.Size = new Size(382, 50);
             label2.TabIndex = 2;
             label2.Text = "Product Maintenance";
             // 
@@ -462,7 +463,7 @@
             txtUsername.PasswordChar = false;
             txtUsername.PlaceholderColor = Color.Silver;
             txtUsername.PlaceholderText = "Search your product name";
-            txtUsername.Size = new Size(526, 43);
+            txtUsername.Size = new Size(526, 48);
             txtUsername.TabIndex = 11;
             txtUsername.Texts = "";
             txtUsername.UnderlinedStyle = false;
@@ -587,6 +588,7 @@
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Location = new Point(286, 213);
             dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(526, 508);
             dataGridView1.TabIndex = 16;
             // 
@@ -608,7 +610,7 @@
             sataTextBox1.PasswordChar = false;
             sataTextBox1.PlaceholderColor = Color.Silver;
             sataTextBox1.PlaceholderText = "Enter product id";
-            sataTextBox1.Size = new Size(486, 43);
+            sataTextBox1.Size = new Size(486, 48);
             sataTextBox1.TabIndex = 17;
             sataTextBox1.Texts = "";
             sataTextBox1.UnderlinedStyle = false;
@@ -631,7 +633,7 @@
             sataTextBox2.PasswordChar = false;
             sataTextBox2.PlaceholderColor = Color.Silver;
             sataTextBox2.PlaceholderText = "Enter product name";
-            sataTextBox2.Size = new Size(486, 43);
+            sataTextBox2.Size = new Size(486, 48);
             sataTextBox2.TabIndex = 17;
             sataTextBox2.Texts = "";
             sataTextBox2.UnderlinedStyle = false;
@@ -654,7 +656,7 @@
             sataTextBox3.PasswordChar = false;
             sataTextBox3.PlaceholderColor = Color.Silver;
             sataTextBox3.PlaceholderText = "Enter product quantity";
-            sataTextBox3.Size = new Size(486, 43);
+            sataTextBox3.Size = new Size(486, 48);
             sataTextBox3.TabIndex = 17;
             sataTextBox3.Texts = "";
             sataTextBox3.UnderlinedStyle = false;
@@ -677,7 +679,7 @@
             sataTextBox4.PasswordChar = false;
             sataTextBox4.PlaceholderColor = Color.Silver;
             sataTextBox4.PlaceholderText = "Enter product amount";
-            sataTextBox4.Size = new Size(486, 43);
+            sataTextBox4.Size = new Size(486, 48);
             sataTextBox4.TabIndex = 17;
             sataTextBox4.Texts = "";
             sataTextBox4.UnderlinedStyle = false;
@@ -690,7 +692,7 @@
             label1.ForeColor = Color.FromArgb(119, 78, 47);
             label1.Location = new Point(895, 243);
             label1.Name = "label1";
-            label1.Size = new Size(104, 25);
+            label1.Size = new Size(130, 32);
             label1.TabIndex = 2;
             label1.Text = "Product ID";
             // 
@@ -702,7 +704,7 @@
             label3.ForeColor = Color.FromArgb(119, 78, 47);
             label3.Location = new Point(894, 340);
             label3.Name = "label3";
-            label3.Size = new Size(136, 25);
+            label3.Size = new Size(171, 32);
             label3.TabIndex = 2;
             label3.Text = "Product Name";
             // 
@@ -714,7 +716,7 @@
             label4.ForeColor = Color.FromArgb(119, 78, 47);
             label4.Location = new Point(894, 436);
             label4.Name = "label4";
-            label4.Size = new Size(159, 25);
+            label4.Size = new Size(201, 32);
             label4.TabIndex = 2;
             label4.Text = "Product Quantity";
             // 
@@ -726,7 +728,7 @@
             label5.ForeColor = Color.FromArgb(119, 78, 47);
             label5.Location = new Point(896, 531);
             label5.Name = "label5";
-            label5.Size = new Size(82, 25);
+            label5.Size = new Size(102, 32);
             label5.TabIndex = 2;
             label5.Text = "Amount";
             // 

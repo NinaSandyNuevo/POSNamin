@@ -1,5 +1,6 @@
 ﻿using EventDriven.Project.BusinessModel.Controller;
 using EventDriven.Project.Model;
+using EventDriven.Sales.App.Forms;
 using POS;
 using System;
 using System.Collections.Generic;
@@ -51,8 +52,8 @@ namespace POS_UI
 
                     if (user.Role == "Admin")
                     {
-                        Admin adminForm = new Admin();
-                        adminForm.Show();
+                        Dashboard dashboard = new Dashboard();
+                        dashboard.Show();
                         this.Hide();
                     }
                     else
