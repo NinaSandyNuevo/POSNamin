@@ -24,6 +24,11 @@ namespace EventDriven.Project.BusinessModel.Controller
             productRepository.UpdateProduct(model);
         }
 
+        public void Delete(int productId)
+        {
+            if (productId <= 0) throw new Exception("Invalid product Id");
+            productRepository.DeleteProduct(productId);
+        }
 
 
         public List<ProductDetailModel> GetAllProducts()
