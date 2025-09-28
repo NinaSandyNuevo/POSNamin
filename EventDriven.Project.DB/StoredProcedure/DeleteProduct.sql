@@ -4,10 +4,6 @@ AS
 BEGIN
     SET NOCOUNT ON;
 
-    DELETE FROM [dbo].[ProductDetails]
-    WHERE ProductId = @ProductId;
-
     DELETE FROM [dbo].[Product]
     WHERE ProductId = @ProductId;
 END;
-
