@@ -42,7 +42,20 @@ namespace EventDriven.Project.BusinessModel.Repository
             }
         }
 
-        // DELETE
+        public void DeleteProduct(int productId)
+        {
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand("DeleteProduct", conn)
+                {
+                    CommandType = CommandType.StoredProcedure
+                };
+                cmd.Parameters.AddWithValue("@ProductId", productId);
+
+                conn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
 
         public List<ProductDetailModel> GetAll()
         {
