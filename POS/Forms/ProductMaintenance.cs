@@ -1,130 +1,215 @@
-﻿using POS_UI;
-using System;
-using System.Data;
-using System.Windows.Forms;
-using EventDriven.Project.BusinessModel.Controller;
+﻿using EventDriven.Project.BusinessModel.Controller;
 using EventDriven.Project.Model;
+using POS_UI;
 
 namespace EventDriven.Sales.App.Forms
 {
     public partial class ProductMaintenance : Form
     {
+        private bool isAdd = true;
+        private List<ProductDetailModel> productList = new List<ProductDetailModel>();
+        private readonly ProductController productController;
+
         public ProductMaintenance()
         {
             InitializeComponent();
-           
-            this.Load += ProductMaintenance_Load;
+            productController = new ProductController();
         }
 
-        private void btnLogin_Click(object sender, EventArgs e)
+        private void ProductMaintenance_Load_1(object sender, EventArgs e)
         {
-            Dashboard dashboard = new Dashboard();
-            Hide();
-            dashboard.Show();
-        }
-
-        private void sataButton6_Click(object sender, EventArgs e)
-        {
-            Login login = new Login();
-            login.Show();
-            Hide();
-        }
-
-        private void ProductMaintenance_Load(object sender, EventArgs e)
-        {
-            LoadTop50Products();
+            InitialState();
             dgridProducts.AutoGenerateColumns = true;
+            dgridProducts.CellClick += dgridProducts_CellClick;
         }
 
-        private void sataButton9_Click(object sender, EventArgs e)
+        private void InitialState()
+        {
+            LoadData();
+            EnableControls(false);
+
+            if (dgridProducts.Rows.Count > 0)
+            {
+                dgridProducts.Rows[0].Selected = true;
+                DisplaySelectedProduct(0);
+            }
+        }
+
+        private void LoadData()
+        {
+            productList = productController.GetAllProducts();
+            dgridProducts.DataSource = null;
+            dgridProducts.DataSource = productList;
+            ExpandColumns(dgridProducts, true);
+        }
+
+        public void ExpandColumns(DataGridView source, bool sizable = true)
+        {
+            foreach (DataGridViewColumn col in source.Columns)
+            {
+                col.AutoSizeMode = DataGridViewAutoSizeColumnMode.AllCells;
+            }
+
+            if (!sizable) return;
+
+            for (int i = 0; i < source.Columns.Count; i++)
+            {
+                int colWidth = source.Columns[i].Width;
+                source.Columns[i].AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+                source.Columns[i].Width = colWidth;
+            }
+        }
+
+        private void EnableControls(bool enabled)
+        {
+            sataButton7.Enabled = btnUpdate.Enabled = btnDelete.Enabled = btnRefresh.Enabled = !enabled;
+            btnSave.Enabled = btnCancel.Enabled = enabled;
+
+            // FIX: Use actual group container, e.g., grpProduct
+            foreach (Control control in dgridProducts.Controls)
+            {
+                if (control is TextBox textBox)
+                    textBox.ReadOnly = !enabled;
+                else if (control is ComboBox comboBox)
+                    comboBox.Enabled = enabled;
+                else if (control is DateTimePicker dtp)
+                    dtp.Enabled = enabled;
+            }
+        }
+
+        private void ClearFields()
+        {
+            txtProductID.Texts = "0";
+            txtProductName.Texts = "";
+            txtQuantity.Texts = "";
+            txtAmount.Texts = "0.00";
+        }
+
+        private void sataButton7_Click(object sender, EventArgs e)
+        {
+            ClearFields();
+            dgridProducts.ClearSelection();
+            EnableControls(true);
+            isAdd = true;
+        }
+
+        private void btnUpdate_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(txtProductID.Texts))
+            {
+                MessageBox.Show("Please select a product to update.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            EnableControls(true);
+            isAdd = false;
+        }
+
+        private void btnSave_Click(object sender, EventArgs e)
         {
             try
             {
-                string productName = txtProductName.Texts.Trim();
-                if (string.IsNullOrWhiteSpace(productName))
+                // Validate
+                string name = txtProductName.Texts.Trim();
+                if (string.IsNullOrEmpty(name))
                 {
                     MessageBox.Show("Product Name cannot be empty.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    txtProductName.Focus();
                     return;
                 }
 
-                if (!int.TryParse(txtQuantity.Texts.Trim(), out int quantity))
+                if (!int.TryParse(txtQuantity.Texts.Trim(), out int quantity) || quantity < 0)
                 {
-                    MessageBox.Show("Please enter a valid Quantity (numbers only).", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    txtQuantity.Focus();
+                    MessageBox.Show("Invalid quantity.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
 
-                string amountText = txtAmount.Texts.Replace("₱", "").Replace(",", "").Trim();
-                if (!decimal.TryParse(amountText, out decimal amount))
+                if (!decimal.TryParse(txtAmount.Texts.Trim(), out decimal amount) || amount < 0)
                 {
-                    MessageBox.Show("Please enter a valid Amount (numbers only).", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    txtAmount.Focus();
+                    MessageBox.Show("Invalid amount.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
 
-                
                 var product = new ProductDetailModel
                 {
-                    ProductName = productName,
+                    ProductName = name,
                     Quantity = quantity,
                     Amount = amount
                 };
 
-                
-                var controller = new ProductController();
-                int newProductId = controller.AddProductReturnId(product); 
-
-                
-                DataTable dt = (DataTable)dgridProducts.DataSource;
-                if (dt == null)
+                if (isAdd)
                 {
-                    dt = new DataTable();
-                    dt.Columns.Add("ProductId", typeof(int));
-                    dt.Columns.Add("ProductName", typeof(string));
-                    dt.Columns.Add("Quantity", typeof(int));
-                    dt.Columns.Add("Amount", typeof(decimal));
+                    productController.Add(product);
+                    MessageBox.Show("Product added successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                else
+                {
+                    product.ProductId = Convert.ToInt32(txtProductID.Texts);
+                    productController.Update(product);
+                    MessageBox.Show("Product updated successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
 
-                DataRow newRow = dt.NewRow();
-                newRow["ProductId"] = newProductId;
-                newRow["ProductName"] = productName;
-                newRow["Quantity"] = quantity;
-                newRow["Amount"] = amount;
-
-                dt.Rows.Add(newRow);
-
-                dgridProducts.DataSource = dt; 
-                dgridProducts.Refresh();
-
-                MessageBox.Show("Product added successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                ClearProductFields();
+                InitialState();
             }
             catch (Exception ex)
             {
                 MessageBox.Show("Error: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-        private void ClearProductFields()
+
+        private void btnDelete_Click(object sender, EventArgs e)
         {
-            txtProductID.Texts = "";
-            txtProductName.Texts = "";
-            txtQuantity.Texts = "";
-            txtAmount.Texts = "";
+            if (string.IsNullOrEmpty(txtProductID.Texts))
+            {
+                MessageBox.Show("Please select a product to delete.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            DialogResult dr = MessageBox.Show("Are you sure you want to delete this product?", "Warning",
+                                              MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+
+            if (dr == DialogResult.Yes)
+            {
+                int productId = Convert.ToInt32(txtProductID.Texts);
+                productController.Delete(productId);
+                LoadData();
+                ClearFields();
+                MessageBox.Show("Product deleted successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
         }
 
-        private void LoadTop50Products()
+        private void btnCancel_Click(object sender, EventArgs e)
         {
-            try
+            InitialState();
+        }
+
+        private void btnRefresh_Click(object sender, EventArgs e)
+        {
+            InitialState();
+        }
+
+        private void dgridProducts_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            DisplaySelectedProduct(e.RowIndex);
+        }
+
+        private void DisplaySelectedProduct(int index)
+        {
+            if (index >= 0 && index < productList.Count)
             {
-                var controller = new ProductController();
-                DataTable dt = controller.GetTop50Products();
-                dgridProducts.DataSource = dt;
+                var product = productList[index];
+                txtProductID.Texts = product.ProductId.ToString();
+                txtProductName.Texts = product.ProductName;
+                txtQuantity.Texts = product.Quantity.ToString();
+                txtAmount.Texts = product.Amount.ToString("F2");
             }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error loading products: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
+        }
+
+        private void sataButton6_Click(object sender, EventArgs e)
+        {
+            Login login = new Login();
+            login.Show();
+            this.Hide();
+
         }
     }
 }
