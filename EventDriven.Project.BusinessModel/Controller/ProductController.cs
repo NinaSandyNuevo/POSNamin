@@ -12,7 +12,11 @@ namespace EventDriven.Project.BusinessModel.Controller
             productRepository = new ProductRepository();
         }
 
-
+        public void Add(ProductDetailModel model)
+        {
+            if (model == null) throw new Exception("Missing parameter: model");
+            productRepository.AddProduct(model);
+        }
 
         public void Update(ProductDetailModel model)
         {
