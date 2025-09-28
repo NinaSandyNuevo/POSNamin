@@ -1,33 +1,30 @@
-﻿using System.Data;
-using EventDriven.Project.BusinessModel.Repository;
+﻿using EventDriven.Project.BusinessModel.Repository;
 using EventDriven.Project.Model;
 
 namespace EventDriven.Project.BusinessModel.Controller
 {
     public class ProductController
     {
-        private ProductRepository productRepository;
+        private readonly ProductRepository productRepository;
 
         public ProductController()
         {
             productRepository = new ProductRepository();
         }
 
-        
-        public void AddProduct(ProductDetailModel product)
+
+
+        public void Update(ProductDetailModel model)
         {
-            productRepository.AddProductReturnId(product); 
+            if (model == null) throw new Exception("Missing parameter: model");
+            productRepository.UpdateProduct(model);
         }
 
-        
-        public int AddProductReturnId(ProductDetailModel product)
-        {
-            return productRepository.AddProductReturnId(product);
-        }
 
-        public DataTable GetTop50Products()
+
+        public List<ProductDetailModel> GetAllProducts()
         {
-            return productRepository.GetTop50Products();
+            return productRepository.GetAll();
         }
     }
 }
