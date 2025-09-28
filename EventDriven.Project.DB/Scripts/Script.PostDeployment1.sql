@@ -1,4 +1,4 @@
-﻿INSERT INTO [dbo].[User] (
+﻿INSERT INTO [dbo].[Users] (
 Username,
 Password,
 Role)
