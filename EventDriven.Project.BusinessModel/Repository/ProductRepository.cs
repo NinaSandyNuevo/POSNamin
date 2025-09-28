@@ -8,9 +8,22 @@ namespace EventDriven.Project.BusinessModel.Repository
     {
         private readonly string connectionString = "Server=DESKTOP-VKRMBR2\\SQLEXPRESS;Initial Catalog=SalesDatabase;Trusted_Connection=True;TrustServerCertificate=True;";
 
-        // ADD
+        public void AddProduct(ProductDetailModel product)
+        {
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand("AddProduct", conn)
+                {
+                    CommandType = CommandType.StoredProcedure
+                };
+                cmd.Parameters.AddWithValue("@ProductName", product.ProductName);
+                cmd.Parameters.AddWithValue("@Quantity", product.Quantity);
+                cmd.Parameters.AddWithValue("@Amount", product.Amount);
 
-        // UPDATE
+                conn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
         public void UpdateProduct(ProductDetailModel product)
         {
             using (SqlConnection conn = new SqlConnection(connectionString))
