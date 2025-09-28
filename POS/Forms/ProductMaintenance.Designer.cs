@@ -47,7 +47,6 @@
             txtUsername = new SATATextBox();
             btnUpdate = new FrameworkTest.SATAButton();
             btnDelete = new FrameworkTest.SATAButton();
-            btnAdd = new FrameworkTest.SATAButton();
             dgridProducts = new DataGridView();
             txtProductID = new SATATextBox();
             txtProductName = new SATATextBox();
@@ -57,6 +56,10 @@
             label3 = new Label();
             label4 = new Label();
             label5 = new Label();
+            btnRefresh = new FrameworkTest.SATAButton();
+            btnSave = new FrameworkTest.SATAButton();
+            btnCancel = new FrameworkTest.SATAButton();
+            sataButton7 = new FrameworkTest.SATAButton();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             panel2.SuspendLayout();
@@ -361,7 +364,6 @@
             btnLogin.TabIndex = 15;
             btnLogin.TextAutoCenter = false;
             btnLogin.TextOffset = new Point(0, 0);
-            btnLogin.Click += btnLogin_Click;
             // 
             // label6
             // 
@@ -489,7 +491,7 @@
             btnUpdate.ImageTint = Color.White;
             btnUpdate.IsToggleButton = false;
             btnUpdate.IsToggled = false;
-            btnUpdate.Location = new Point(900, 130);
+            btnUpdate.Location = new Point(900, 95);
             btnUpdate.Margin = new Padding(6, 4, 6, 4);
             btnUpdate.Name = "btnUpdate";
             btnUpdate.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -505,6 +507,7 @@
             btnUpdate.TabIndex = 15;
             btnUpdate.TextAutoCenter = true;
             btnUpdate.TextOffset = new Point(0, 0);
+            btnUpdate.Click += btnUpdate_Click;
             // 
             // btnDelete
             // 
@@ -527,7 +530,7 @@
             btnDelete.ImageTint = Color.White;
             btnDelete.IsToggleButton = false;
             btnDelete.IsToggled = false;
-            btnDelete.Location = new Point(1149, 130);
+            btnDelete.Location = new Point(1149, 95);
             btnDelete.Margin = new Padding(6, 4, 6, 4);
             btnDelete.Name = "btnDelete";
             btnDelete.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -543,45 +546,7 @@
             btnDelete.TabIndex = 15;
             btnDelete.TextAutoCenter = true;
             btnDelete.TextOffset = new Point(0, 0);
-            // 
-            // btnAdd
-            // 
-            btnAdd.ButtonText = "Add New";
-            btnAdd.CheckedBackground = Color.FromArgb(119, 71, 47);
-            btnAdd.CheckedForeColor = Color.White;
-            btnAdd.CheckedImageTint = Color.White;
-            btnAdd.CheckedOutline = Color.Transparent;
-            btnAdd.CustomDialogResult = DialogResult.None;
-            btnAdd.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnAdd.HoverBackground = Color.FromArgb(119, 71, 47);
-            btnAdd.HoverForeColor = Color.White;
-            btnAdd.HoverImage = null;
-            btnAdd.HoverImageTint = Color.White;
-            btnAdd.HoverOutline = Color.Empty;
-            btnAdd.Image = null;
-            btnAdd.ImageAutoCenter = true;
-            btnAdd.ImageExpand = new Point(0, 0);
-            btnAdd.ImageOffset = new Point(0, 0);
-            btnAdd.ImageTint = Color.White;
-            btnAdd.IsToggleButton = false;
-            btnAdd.IsToggled = false;
-            btnAdd.Location = new Point(900, 674);
-            btnAdd.Margin = new Padding(6, 4, 6, 4);
-            btnAdd.Name = "btnAdd";
-            btnAdd.NormalBackground = Color.FromArgb(136, 88, 61);
-            btnAdd.NormalForeColor = Color.White;
-            btnAdd.NormalOutline = Color.Empty;
-            btnAdd.OutlineThickness = 2F;
-            btnAdd.PressedBackground = Color.FromArgb(119, 71, 47);
-            btnAdd.PressedForeColor = Color.White;
-            btnAdd.PressedImageTint = Color.White;
-            btnAdd.PressedOutline = Color.Empty;
-            btnAdd.Rounding = new Padding(5);
-            btnAdd.Size = new Size(486, 47);
-            btnAdd.TabIndex = 15;
-            btnAdd.TextAutoCenter = true;
-            btnAdd.TextOffset = new Point(0, 0);
-            btnAdd.Click += sataButton9_Click;
+            btnDelete.Click += btnDelete_Click;
             // 
             // dgridProducts
             // 
@@ -733,11 +698,171 @@
             label5.TabIndex = 2;
             label5.Text = "Amount";
             // 
+            // btnRefresh
+            // 
+            btnRefresh.ButtonText = "Refresh";
+            btnRefresh.CheckedBackground = Color.FromArgb(119, 71, 47);
+            btnRefresh.CheckedForeColor = Color.White;
+            btnRefresh.CheckedImageTint = Color.White;
+            btnRefresh.CheckedOutline = Color.Transparent;
+            btnRefresh.CustomDialogResult = DialogResult.None;
+            btnRefresh.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRefresh.HoverBackground = Color.FromArgb(119, 71, 47);
+            btnRefresh.HoverForeColor = Color.White;
+            btnRefresh.HoverImage = null;
+            btnRefresh.HoverImageTint = Color.White;
+            btnRefresh.HoverOutline = Color.Empty;
+            btnRefresh.Image = null;
+            btnRefresh.ImageAutoCenter = true;
+            btnRefresh.ImageExpand = new Point(0, 0);
+            btnRefresh.ImageOffset = new Point(0, 0);
+            btnRefresh.ImageTint = Color.White;
+            btnRefresh.IsToggleButton = false;
+            btnRefresh.IsToggled = false;
+            btnRefresh.Location = new Point(1149, 156);
+            btnRefresh.Margin = new Padding(6, 4, 6, 4);
+            btnRefresh.Name = "btnRefresh";
+            btnRefresh.NormalBackground = Color.FromArgb(136, 88, 61);
+            btnRefresh.NormalForeColor = Color.White;
+            btnRefresh.NormalOutline = Color.Empty;
+            btnRefresh.OutlineThickness = 2F;
+            btnRefresh.PressedBackground = Color.FromArgb(119, 71, 47);
+            btnRefresh.PressedForeColor = Color.White;
+            btnRefresh.PressedImageTint = Color.White;
+            btnRefresh.PressedOutline = Color.Empty;
+            btnRefresh.Rounding = new Padding(5);
+            btnRefresh.Size = new Size(237, 47);
+            btnRefresh.TabIndex = 19;
+            btnRefresh.TextAutoCenter = true;
+            btnRefresh.TextOffset = new Point(0, 0);
+            btnRefresh.Click += btnRefresh_Click;
+            // 
+            // btnSave
+            // 
+            btnSave.ButtonText = "Save";
+            btnSave.CheckedBackground = Color.FromArgb(119, 71, 47);
+            btnSave.CheckedForeColor = Color.White;
+            btnSave.CheckedImageTint = Color.White;
+            btnSave.CheckedOutline = Color.Transparent;
+            btnSave.CustomDialogResult = DialogResult.None;
+            btnSave.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSave.HoverBackground = Color.FromArgb(119, 71, 47);
+            btnSave.HoverForeColor = Color.White;
+            btnSave.HoverImage = null;
+            btnSave.HoverImageTint = Color.White;
+            btnSave.HoverOutline = Color.Empty;
+            btnSave.Image = null;
+            btnSave.ImageAutoCenter = true;
+            btnSave.ImageExpand = new Point(0, 0);
+            btnSave.ImageOffset = new Point(0, 0);
+            btnSave.ImageTint = Color.White;
+            btnSave.IsToggleButton = false;
+            btnSave.IsToggled = false;
+            btnSave.Location = new Point(900, 653);
+            btnSave.Margin = new Padding(6, 4, 6, 4);
+            btnSave.Name = "btnSave";
+            btnSave.NormalBackground = Color.FromArgb(136, 88, 61);
+            btnSave.NormalForeColor = Color.White;
+            btnSave.NormalOutline = Color.Empty;
+            btnSave.OutlineThickness = 2F;
+            btnSave.PressedBackground = Color.FromArgb(119, 71, 47);
+            btnSave.PressedForeColor = Color.White;
+            btnSave.PressedImageTint = Color.White;
+            btnSave.PressedOutline = Color.Empty;
+            btnSave.Rounding = new Padding(5);
+            btnSave.Size = new Size(237, 47);
+            btnSave.TabIndex = 20;
+            btnSave.TextAutoCenter = true;
+            btnSave.TextOffset = new Point(0, 0);
+            btnSave.Click += btnSave_Click;
+            // 
+            // btnCancel
+            // 
+            btnCancel.ButtonText = "Cancel";
+            btnCancel.CheckedBackground = Color.FromArgb(119, 71, 47);
+            btnCancel.CheckedForeColor = Color.White;
+            btnCancel.CheckedImageTint = Color.White;
+            btnCancel.CheckedOutline = Color.Transparent;
+            btnCancel.CustomDialogResult = DialogResult.None;
+            btnCancel.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnCancel.HoverBackground = Color.FromArgb(119, 71, 47);
+            btnCancel.HoverForeColor = Color.White;
+            btnCancel.HoverImage = null;
+            btnCancel.HoverImageTint = Color.White;
+            btnCancel.HoverOutline = Color.Empty;
+            btnCancel.Image = null;
+            btnCancel.ImageAutoCenter = true;
+            btnCancel.ImageExpand = new Point(0, 0);
+            btnCancel.ImageOffset = new Point(0, 0);
+            btnCancel.ImageTint = Color.White;
+            btnCancel.IsToggleButton = false;
+            btnCancel.IsToggled = false;
+            btnCancel.Location = new Point(1165, 653);
+            btnCancel.Margin = new Padding(6, 4, 6, 4);
+            btnCancel.Name = "btnCancel";
+            btnCancel.NormalBackground = Color.FromArgb(136, 88, 61);
+            btnCancel.NormalForeColor = Color.White;
+            btnCancel.NormalOutline = Color.Empty;
+            btnCancel.OutlineThickness = 2F;
+            btnCancel.PressedBackground = Color.FromArgb(119, 71, 47);
+            btnCancel.PressedForeColor = Color.White;
+            btnCancel.PressedImageTint = Color.White;
+            btnCancel.PressedOutline = Color.Empty;
+            btnCancel.Rounding = new Padding(5);
+            btnCancel.Size = new Size(237, 47);
+            btnCancel.TabIndex = 21;
+            btnCancel.TextAutoCenter = true;
+            btnCancel.TextOffset = new Point(0, 0);
+            btnCancel.Click += btnCancel_Click;
+            // 
+            // sataButton7
+            // 
+            sataButton7.ButtonText = "Add";
+            sataButton7.CheckedBackground = Color.FromArgb(119, 71, 47);
+            sataButton7.CheckedForeColor = Color.White;
+            sataButton7.CheckedImageTint = Color.White;
+            sataButton7.CheckedOutline = Color.Transparent;
+            sataButton7.CustomDialogResult = DialogResult.None;
+            sataButton7.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            sataButton7.HoverBackground = Color.FromArgb(119, 71, 47);
+            sataButton7.HoverForeColor = Color.White;
+            sataButton7.HoverImage = null;
+            sataButton7.HoverImageTint = Color.White;
+            sataButton7.HoverOutline = Color.Empty;
+            sataButton7.Image = null;
+            sataButton7.ImageAutoCenter = true;
+            sataButton7.ImageExpand = new Point(0, 0);
+            sataButton7.ImageOffset = new Point(0, 0);
+            sataButton7.ImageTint = Color.White;
+            sataButton7.IsToggleButton = false;
+            sataButton7.IsToggled = false;
+            sataButton7.Location = new Point(900, 155);
+            sataButton7.Margin = new Padding(6, 4, 6, 4);
+            sataButton7.Name = "sataButton7";
+            sataButton7.NormalBackground = Color.FromArgb(136, 88, 61);
+            sataButton7.NormalForeColor = Color.White;
+            sataButton7.NormalOutline = Color.Empty;
+            sataButton7.OutlineThickness = 2F;
+            sataButton7.PressedBackground = Color.FromArgb(119, 71, 47);
+            sataButton7.PressedForeColor = Color.White;
+            sataButton7.PressedImageTint = Color.White;
+            sataButton7.PressedOutline = Color.Empty;
+            sataButton7.Rounding = new Padding(5);
+            sataButton7.Size = new Size(237, 47);
+            sataButton7.TabIndex = 22;
+            sataButton7.TextAutoCenter = true;
+            sataButton7.TextOffset = new Point(0, 0);
+            sataButton7.Click += sataButton7_Click;
+            // 
             // ProductMaintenance
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.FromArgb(237, 224, 212);
             ClientSize = new Size(1440, 796);
+            Controls.Add(sataButton7);
+            Controls.Add(btnCancel);
+            Controls.Add(btnSave);
+            Controls.Add(btnRefresh);
             Controls.Add(txtAmount);
             Controls.Add(label5);
             Controls.Add(label4);
@@ -747,7 +872,6 @@
             Controls.Add(txtProductName);
             Controls.Add(txtProductID);
             Controls.Add(dgridProducts);
-            Controls.Add(btnAdd);
             Controls.Add(btnDelete);
             Controls.Add(btnUpdate);
             Controls.Add(txtUsername);
@@ -757,7 +881,7 @@
             Name = "ProductMaintenance";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "ProductMaintenance";
-           
+            Load += ProductMaintenance_Load_1;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
@@ -801,5 +925,9 @@
         private SATATextBox txtQuantity;
         private SATATextBox txtProductName;
         private DataGridView dgridProducts;
+        private FrameworkTest.SATAButton btnRefresh;
+        private FrameworkTest.SATAButton btnCancel;
+        private FrameworkTest.SATAButton btnSave;
+        private FrameworkTest.SATAButton sataButton7;
     }
 }

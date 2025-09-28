@@ -21,15 +21,15 @@ namespace EventDriven.Sales.App.Forms
         private void sataButton1_Click(object sender, EventArgs e)
         {
             ProductMaintenance product = new ProductMaintenance();
-            Hide();
+            this.Hide();
             product.Show();
         }
 
         private void sataButton6_Click(object sender, EventArgs e)
         {
             Login login = new Login();
-            login.Show();
-            login.Hide();
+            this.Show();
+            this.Hide();
         }
     }
 }
