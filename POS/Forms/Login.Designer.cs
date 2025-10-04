@@ -48,6 +48,7 @@
             txtUsername = new SATATextBox();
             pictureBox1 = new PictureBox();
             sataEllipseControl1 = new SATAUiFramework.Controls.SATAEllipseControl();
+            Exit = new Label();
             panel1.SuspendLayout();
             sataPanel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -74,6 +75,7 @@
             borderRadius1.TopRight = 10;
             sataPanel2.BorderRadius = borderRadius1;
             sataPanel2.BorderThickness = 0;
+            sataPanel2.Controls.Add(Exit);
             sataPanel2.Controls.Add(label6);
             sataPanel2.Controls.Add(label7);
             sataPanel2.Controls.Add(pictureBox2);
@@ -93,7 +95,7 @@
             label6.ForeColor = Color.White;
             label6.Location = new Point(84, 26);
             label6.Name = "label6";
-            label6.Size = new Size(51, 25);
+            label6.Size = new Size(64, 32);
             label6.TabIndex = 0;
             label6.Text = "Pour\r\n";
             // 
@@ -105,7 +107,7 @@
             label7.ForeColor = Color.White;
             label7.Location = new Point(84, 43);
             label7.Name = "label7";
-            label7.Size = new Size(57, 25);
+            label7.Size = new Size(71, 32);
             label7.TabIndex = 0;
             label7.Text = "Mate";
             // 
@@ -152,7 +154,7 @@
             cbAdmin.ForeColor = Color.DimGray;
             cbAdmin.Location = new Point(99, 344);
             cbAdmin.Name = "cbAdmin";
-            cbAdmin.Size = new Size(75, 23);
+            cbAdmin.Size = new Size(90, 27);
             cbAdmin.TabIndex = 15;
             cbAdmin.Text = "Admin?";
             cbAdmin.UseVisualStyleBackColor = true;
@@ -162,9 +164,9 @@
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI Semibold", 40F, FontStyle.Bold);
-            label2.Location = new Point(127, 17);
+            label2.Location = new Point(91, 9);
             label2.Name = "label2";
-            label2.Size = new Size(403, 72);
+            label2.Size = new Size(502, 89);
             label2.TabIndex = 0;
             label2.Text = "Welcome Back!";
             // 
@@ -212,9 +214,9 @@
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 12F);
             label3.ForeColor = Color.Gray;
-            label3.Location = new Point(156, 98);
+            label3.Location = new Point(111, 98);
             label3.Name = "label3";
-            label3.Size = new Size(361, 21);
+            label3.Size = new Size(450, 28);
             label3.TabIndex = 0;
             label3.Text = "Please enter your username and password to login";
             // 
@@ -225,7 +227,7 @@
             label5.ForeColor = Color.LightGray;
             label5.Location = new Point(86, 114);
             label5.Name = "label5";
-            label5.Size = new Size(460, 25);
+            label5.Size = new Size(574, 32);
             label5.TabIndex = 0;
             label5.Text = "________________________________________________________";
             // 
@@ -236,7 +238,7 @@
             label4.ForeColor = Color.DimGray;
             label4.Location = new Point(83, 158);
             label4.Name = "label4";
-            label4.Size = new Size(98, 25);
+            label4.Size = new Size(124, 32);
             label4.TabIndex = 0;
             label4.Text = "Username";
             // 
@@ -247,7 +249,7 @@
             label1.ForeColor = Color.DimGray;
             label1.Location = new Point(86, 250);
             label1.Name = "label1";
-            label1.Size = new Size(91, 25);
+            label1.Size = new Size(115, 32);
             label1.TabIndex = 0;
             label1.Text = "Password";
             // 
@@ -270,7 +272,7 @@
             txtPassword.PasswordChar = true;
             txtPassword.PlaceholderColor = Color.Silver;
             txtPassword.PlaceholderText = "Enter your password";
-            txtPassword.Size = new Size(452, 43);
+            txtPassword.Size = new Size(452, 48);
             txtPassword.TabIndex = 11;
             txtPassword.Texts = "";
             txtPassword.UnderlinedStyle = false;
@@ -293,7 +295,7 @@
             txtUsername.PasswordChar = false;
             txtUsername.PlaceholderColor = Color.Silver;
             txtUsername.PlaceholderText = "Enter your username";
-            txtUsername.Size = new Size(452, 43);
+            txtUsername.Size = new Size(452, 48);
             txtUsername.TabIndex = 10;
             txtUsername.Texts = "";
             txtUsername.UnderlinedStyle = false;
@@ -313,6 +315,18 @@
             // 
             sataEllipseControl1.CornerRadius = 25;
             sataEllipseControl1.TargetControl = this;
+            // 
+            // Exit
+            // 
+            Exit.AutoSize = true;
+            Exit.Font = new Font("Segoe UI", 12F);
+            Exit.ForeColor = Color.Gray;
+            Exit.Location = new Point(740, 759);
+            Exit.Name = "Exit";
+            Exit.Size = new Size(43, 28);
+            Exit.TabIndex = 16;
+            Exit.Text = "Exit";
+            Exit.Click += Exit_Click;
             // 
             // Login
             // 
@@ -354,6 +368,7 @@
         private PictureBox pictureBox2;
         private Label label7;
         private SATAUiFramework.Controls.SATAEllipseControl sataEllipseControl1;
+        private Label Exit;
     }
 }
 

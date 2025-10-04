@@ -35,5 +35,15 @@ namespace EventDriven.Project.BusinessModel.Controller
         {
             return productRepository.GetAll();
         }
+
+        public int GetTotalInventory()
+        {
+            return productRepository.GetTotalInventory();
+        }
+
+        public List<ProductDetailModel> GetLowStockProducts(int threshold = 10)
+        {
+            return productRepository.GetLowStockProducts(threshold);
+        }
     }
 }

@@ -50,51 +50,48 @@
             label7 = new Label();
             pictureBox2 = new PictureBox();
             panel2 = new Panel();
+            label3 = new Label();
             label10 = new Label();
             label2 = new Label();
+            pictureBox6 = new PictureBox();
             pictureBox5 = new PictureBox();
-            panel3 = new Panel();
+            dgridTotalInventory = new DataGridView();
+            dgridLowStock = new DataGridView();
+            dataGridView3 = new DataGridView();
+            panel4 = new Panel();
+            lblTotalIventory = new Label();
+            panel7 = new Panel();
+            pictureBox1 = new PictureBox();
+            label1 = new Label();
             panel6 = new Panel();
             panel9 = new Panel();
             pictureBox4 = new PictureBox();
             label9 = new Label();
             label8 = new Label();
+            panel3 = new Panel();
             panel5 = new Panel();
             panel8 = new Panel();
             pictureBox3 = new PictureBox();
-            label5 = new Label();
+            lblLowStock = new Label();
             label4 = new Label();
-            panel4 = new Panel();
-            label3 = new Label();
-            panel7 = new Panel();
-            pictureBox1 = new PictureBox();
-            label1 = new Label();
-            dataGridView1 = new DataGridView();
-            Column1 = new DataGridViewTextBoxColumn();
-            Column2 = new DataGridViewTextBoxColumn();
-            dataGridView2 = new DataGridView();
-            dataGridViewTextBoxColumn1 = new DataGridViewTextBoxColumn();
-            dataGridViewTextBoxColumn2 = new DataGridViewTextBoxColumn();
-            dataGridView3 = new DataGridView();
-            dataGridViewTextBoxColumn3 = new DataGridViewTextBoxColumn();
-            dataGridViewTextBoxColumn4 = new DataGridViewTextBoxColumn();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
-            panel3.SuspendLayout();
-            panel6.SuspendLayout();
-            panel9.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
-            panel5.SuspendLayout();
-            panel8.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgridTotalInventory).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgridLowStock).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView3).BeginInit();
             panel4.SuspendLayout();
             panel7.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView3).BeginInit();
+            panel6.SuspendLayout();
+            panel9.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            panel3.SuspendLayout();
+            panel5.SuspendLayout();
+            panel8.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             SuspendLayout();
             // 
             // sataEllipseControl1
@@ -119,7 +116,7 @@
             panel1.Location = new Point(0, 0);
             panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(288, 1061);
+            panel1.Size = new Size(288, 796);
             panel1.TabIndex = 0;
             // 
             // sataButton6
@@ -143,7 +140,7 @@
             sataButton6.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton6.IsToggleButton = false;
             sataButton6.IsToggled = false;
-            sataButton6.Location = new Point(0, 979);
+            sataButton6.Location = new Point(0, 734);
             sataButton6.Margin = new Padding(9, 7, 9, 7);
             sataButton6.Name = "sataButton6";
             sataButton6.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -183,7 +180,7 @@
             sataButton5.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton5.IsToggleButton = false;
             sataButton5.IsToggled = false;
-            sataButton5.Location = new Point(0, 593);
+            sataButton5.Location = new Point(0, 445);
             sataButton5.Margin = new Padding(9, 7, 9, 7);
             sataButton5.Name = "sataButton5";
             sataButton5.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -222,7 +219,7 @@
             sataButton4.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton4.IsToggleButton = false;
             sataButton4.IsToggled = false;
-            sataButton4.Location = new Point(0, 516);
+            sataButton4.Location = new Point(0, 387);
             sataButton4.Margin = new Padding(9, 7, 9, 7);
             sataButton4.Name = "sataButton4";
             sataButton4.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -261,7 +258,7 @@
             sataButton3.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton3.IsToggleButton = false;
             sataButton3.IsToggled = false;
-            sataButton3.Location = new Point(0, 439);
+            sataButton3.Location = new Point(0, 329);
             sataButton3.Margin = new Padding(9, 7, 9, 7);
             sataButton3.Name = "sataButton3";
             sataButton3.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -300,7 +297,7 @@
             sataButton2.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton2.IsToggleButton = false;
             sataButton2.IsToggled = false;
-            sataButton2.Location = new Point(0, 361);
+            sataButton2.Location = new Point(0, 271);
             sataButton2.Margin = new Padding(9, 7, 9, 7);
             sataButton2.Name = "sataButton2";
             sataButton2.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -339,7 +336,7 @@
             sataButton1.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton1.IsToggleButton = false;
             sataButton1.IsToggled = false;
-            sataButton1.Location = new Point(0, 284);
+            sataButton1.Location = new Point(0, 213);
             sataButton1.Margin = new Padding(9, 7, 9, 7);
             sataButton1.Name = "sataButton1";
             sataButton1.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -379,7 +376,7 @@
             btnLogin.ImageTint = Color.FromArgb(237, 224, 212);
             btnLogin.IsToggleButton = false;
             btnLogin.IsToggled = false;
-            btnLogin.Location = new Point(0, 207);
+            btnLogin.Location = new Point(0, 155);
             btnLogin.Margin = new Padding(9, 7, 9, 7);
             btnLogin.Name = "btnLogin";
             btnLogin.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -403,7 +400,7 @@
             label6.BackColor = Color.FromArgb(119, 71, 47);
             label6.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
             label6.ForeColor = Color.WhiteSmoke;
-            label6.Location = new Point(154, 45);
+            label6.Location = new Point(135, 34);
             label6.Name = "label6";
             label6.Size = new Size(82, 41);
             label6.TabIndex = 5;
@@ -415,7 +412,7 @@
             label7.BackColor = Color.FromArgb(119, 71, 47);
             label7.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
             label7.ForeColor = Color.WhiteSmoke;
-            label7.Location = new Point(154, 75);
+            label7.Location = new Point(135, 56);
             label7.Name = "label7";
             label7.Size = new Size(89, 41);
             label7.TabIndex = 6;
@@ -425,10 +422,10 @@
             // 
             pictureBox2.BackColor = Color.FromArgb(119, 71, 47);
             pictureBox2.Image = Properties.Resources.Brown_Green_Cute_Duck_Simple_Project_Presentation_1;
-            pictureBox2.Location = new Point(0, -21);
+            pictureBox2.Location = new Point(0, -16);
             pictureBox2.Margin = new Padding(3, 4, 3, 4);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(186, 192);
+            pictureBox2.Size = new Size(163, 144);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 7;
             pictureBox2.TabStop = false;
@@ -436,15 +433,29 @@
             // panel2
             // 
             panel2.BackColor = Color.FromArgb(119, 78, 47);
+            panel2.Controls.Add(label3);
             panel2.Controls.Add(label10);
             panel2.Controls.Add(label2);
+            panel2.Controls.Add(pictureBox6);
             panel2.Controls.Add(pictureBox5);
             panel2.Dock = DockStyle.Top;
             panel2.Location = new Point(288, 0);
             panel2.Margin = new Padding(3, 4, 3, 4);
             panel2.Name = "panel2";
-            panel2.Size = new Size(1358, 117);
+            panel2.Size = new Size(1152, 88);
             panel2.TabIndex = 1;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
+            label3.ForeColor = Color.WhiteSmoke;
+            label3.Location = new Point(1065, 30);
+            label3.Name = "label3";
+            label3.Size = new Size(85, 32);
+            label3.TabIndex = 8;
+            label3.Text = "Admin";
             // 
             // label10
             // 
@@ -464,11 +475,22 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI Semibold", 22F, FontStyle.Bold);
             label2.ForeColor = Color.WhiteSmoke;
-            label2.Location = new Point(11, 31);
+            label2.Location = new Point(10, 23);
             label2.Name = "label2";
             label2.Size = new Size(205, 50);
             label2.TabIndex = 2;
             label2.Text = "Dashboard";
+            // 
+            // pictureBox6
+            // 
+            pictureBox6.BackColor = Color.FromArgb(119, 78, 47);
+            pictureBox6.Image = Properties.Resources.person_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
+            pictureBox6.Location = new Point(1014, 23);
+            pictureBox6.Name = "pictureBox6";
+            pictureBox6.Size = new Size(58, 41);
+            pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox6.TabIndex = 10;
+            pictureBox6.TabStop = false;
             // 
             // pictureBox5
             // 
@@ -482,17 +504,201 @@
             pictureBox5.TabIndex = 7;
             pictureBox5.TabStop = false;
             // 
-            // panel3
+            // dgridTotalInventory
             // 
-            panel3.Controls.Add(panel6);
-            panel3.Controls.Add(panel5);
-            panel3.Controls.Add(panel4);
-            panel3.Dock = DockStyle.Top;
-            panel3.Location = new Point(288, 117);
-            panel3.Margin = new Padding(3, 4, 3, 4);
-            panel3.Name = "panel3";
-            panel3.Size = new Size(1358, 289);
-            panel3.TabIndex = 2;
+            dgridTotalInventory.AllowUserToDeleteRows = false;
+            dgridTotalInventory.AllowUserToResizeRows = false;
+            dgridTotalInventory.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgridTotalInventory.BackgroundColor = Color.FromArgb(237, 224, 212);
+            dgridTotalInventory.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle7.BackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle7.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle7.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle7.SelectionBackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle7.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle7.WrapMode = DataGridViewTriState.True;
+            dgridTotalInventory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle7;
+            dgridTotalInventory.ColumnHeadersHeight = 35;
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = Color.FromArgb(221, 184, 146);
+            dataGridViewCellStyle8.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle8.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(221, 184, 146);
+            dataGridViewCellStyle8.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.False;
+            dgridTotalInventory.DefaultCellStyle = dataGridViewCellStyle8;
+            dgridTotalInventory.GridColor = Color.White;
+            dgridTotalInventory.Location = new Point(298, 371);
+            dgridTotalInventory.Margin = new Padding(3, 4, 3, 4);
+            dgridTotalInventory.Name = "dgridTotalInventory";
+            dgridTotalInventory.ReadOnly = true;
+            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle9.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle9.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle9.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.True;
+            dgridTotalInventory.RowHeadersDefaultCellStyle = dataGridViewCellStyle9;
+            dgridTotalInventory.RowHeadersVisible = false;
+            dgridTotalInventory.RowHeadersWidth = 45;
+            dgridTotalInventory.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dgridTotalInventory.RowTemplate.Height = 35;
+            dgridTotalInventory.ScrollBars = ScrollBars.Vertical;
+            dgridTotalInventory.Size = new Size(369, 611);
+            dgridTotalInventory.TabIndex = 3;
+            dgridTotalInventory.CellContentClick += dgridTotalInventory_CellContentClick;
+            // 
+            // dgridLowStock
+            // 
+            dgridLowStock.AllowUserToDeleteRows = false;
+            dgridLowStock.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgridLowStock.BackgroundColor = Color.FromArgb(237, 224, 212);
+            dgridLowStock.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle4.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle4.SelectionBackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle4.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
+            dgridLowStock.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dgridLowStock.ColumnHeadersHeight = 35;
+            dgridLowStock.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = Color.FromArgb(221, 184, 146);
+            dataGridViewCellStyle5.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle5.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle5.SelectionBackColor = Color.FromArgb(221, 184, 146);
+            dataGridViewCellStyle5.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.False;
+            dgridLowStock.DefaultCellStyle = dataGridViewCellStyle5;
+            dgridLowStock.GridColor = Color.White;
+            dgridLowStock.Location = new Point(673, 371);
+            dgridLowStock.Margin = new Padding(3, 4, 3, 4);
+            dgridLowStock.Name = "dgridLowStock";
+            dgridLowStock.ReadOnly = true;
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle6.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle6.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.True;
+            dgridLowStock.RowHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dgridLowStock.RowHeadersVisible = false;
+            dgridLowStock.RowHeadersWidth = 45;
+            dgridLowStock.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dgridLowStock.RowTemplate.Height = 35;
+            dgridLowStock.ScrollBars = ScrollBars.Vertical;
+            dgridLowStock.Size = new Size(376, 611);
+            dgridLowStock.TabIndex = 4;
+            dgridLowStock.CellContentClick += dgridLowStock_CellContentClick;
+            // 
+            // dataGridView3
+            // 
+            dataGridView3.AllowUserToDeleteRows = false;
+            dataGridView3.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridView3.BackgroundColor = Color.FromArgb(237, 224, 212);
+            dataGridView3.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dataGridView3.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridView3.ColumnHeadersHeight = 35;
+            dataGridView3.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(221, 184, 146);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(221, 184, 146);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dataGridView3.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridView3.GridColor = Color.White;
+            dataGridView3.Location = new Point(1058, 371);
+            dataGridView3.Margin = new Padding(3, 4, 3, 4);
+            dataGridView3.Name = "dataGridView3";
+            dataGridView3.ReadOnly = true;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle3.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle3.ForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(237, 224, 212);
+            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(119, 71, 47);
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dataGridView3.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridView3.RowHeadersVisible = false;
+            dataGridView3.RowHeadersWidth = 45;
+            dataGridView3.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dataGridView3.RowTemplate.Height = 35;
+            dataGridView3.ScrollBars = ScrollBars.Vertical;
+            dataGridView3.Size = new Size(370, 611);
+            dataGridView3.TabIndex = 5;
+            // 
+            // panel4
+            // 
+            panel4.BackColor = Color.WhiteSmoke;
+            panel4.Controls.Add(lblTotalIventory);
+            panel4.Controls.Add(panel7);
+            panel4.Controls.Add(label1);
+            panel4.Location = new Point(3, 36);
+            panel4.Margin = new Padding(3, 4, 3, 4);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(370, 187);
+            panel4.TabIndex = 0;
+            // 
+            // lblTotalIventory
+            // 
+            lblTotalIventory.AutoSize = true;
+            lblTotalIventory.BackColor = Color.Transparent;
+            lblTotalIventory.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
+            lblTotalIventory.ForeColor = Color.FromArgb(119, 71, 47);
+            lblTotalIventory.Location = new Point(15, 91);
+            lblTotalIventory.Name = "lblTotalIventory";
+            lblTotalIventory.Size = new Size(57, 67);
+            lblTotalIventory.TabIndex = 2;
+            lblTotalIventory.Text = "0";
+            // 
+            // panel7
+            // 
+            panel7.BackColor = Color.FromArgb(119, 71, 47);
+            panel7.Controls.Add(pictureBox1);
+            panel7.Dock = DockStyle.Right;
+            panel7.Location = new Point(235, 0);
+            panel7.Margin = new Padding(3, 4, 3, 4);
+            panel7.Name = "panel7";
+            panel7.Size = new Size(135, 187);
+            panel7.TabIndex = 0;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.FromArgb(119, 71, 47);
+            pictureBox1.Image = Properties.Resources.inventory_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
+            pictureBox1.Location = new Point(-38, -5);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(207, 192);
+            pictureBox1.SizeMode = PictureBoxSizeMode.CenterImage;
+            pictureBox1.TabIndex = 7;
+            pictureBox1.TabStop = false;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
+            label1.ForeColor = Color.FromArgb(119, 71, 47);
+            label1.Location = new Point(15, 36);
+            label1.Name = "label1";
+            label1.Size = new Size(225, 41);
+            label1.TabIndex = 2;
+            label1.Text = "Total Inventory";
             // 
             // panel6
             // 
@@ -500,7 +706,7 @@
             panel6.Controls.Add(panel9);
             panel6.Controls.Add(label9);
             panel6.Controls.Add(label8);
-            panel6.Location = new Point(907, 53);
+            panel6.Location = new Point(764, 36);
             panel6.Margin = new Padding(3, 4, 3, 4);
             panel6.Name = "panel6";
             panel6.Size = new Size(370, 187);
@@ -553,16 +759,28 @@
             label8.TabIndex = 2;
             label8.Text = "Today's Sale";
             // 
+            // panel3
+            // 
+            panel3.Controls.Add(panel6);
+            panel3.Controls.Add(panel5);
+            panel3.Controls.Add(panel4);
+            panel3.Location = new Point(294, 96);
+            panel3.Margin = new Padding(3, 4, 3, 4);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(1320, 267);
+            panel3.TabIndex = 2;
+            panel3.Paint += panel3_Paint;
+            // 
             // panel5
             // 
             panel5.BackColor = Color.WhiteSmoke;
             panel5.Controls.Add(panel8);
-            panel5.Controls.Add(label5);
+            panel5.Controls.Add(lblLowStock);
             panel5.Controls.Add(label4);
-            panel5.Location = new Point(496, 53);
+            panel5.Location = new Point(379, 36);
             panel5.Margin = new Padding(3, 4, 3, 4);
             panel5.Name = "panel5";
-            panel5.Size = new Size(370, 187);
+            panel5.Size = new Size(376, 187);
             panel5.TabIndex = 0;
             // 
             // panel8
@@ -570,7 +788,7 @@
             panel8.BackColor = Color.FromArgb(119, 71, 47);
             panel8.Controls.Add(pictureBox3);
             panel8.Dock = DockStyle.Right;
-            panel8.Location = new Point(235, 0);
+            panel8.Location = new Point(241, 0);
             panel8.Margin = new Padding(3, 4, 3, 4);
             panel8.Name = "panel8";
             panel8.Size = new Size(135, 187);
@@ -588,17 +806,17 @@
             pictureBox3.TabIndex = 7;
             pictureBox3.TabStop = false;
             // 
-            // label5
+            // lblLowStock
             // 
-            label5.AutoSize = true;
-            label5.BackColor = Color.Transparent;
-            label5.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
-            label5.ForeColor = Color.FromArgb(119, 71, 47);
-            label5.Location = new Point(19, 91);
-            label5.Name = "label5";
-            label5.Size = new Size(57, 67);
-            label5.TabIndex = 2;
-            label5.Text = "0";
+            lblLowStock.AutoSize = true;
+            lblLowStock.BackColor = Color.Transparent;
+            lblLowStock.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
+            lblLowStock.ForeColor = Color.FromArgb(119, 71, 47);
+            lblLowStock.Location = new Point(19, 91);
+            lblLowStock.Name = "lblLowStock";
+            lblLowStock.Size = new Size(57, 67);
+            lblLowStock.TabIndex = 2;
+            lblLowStock.Text = "0";
             // 
             // label4
             // 
@@ -612,254 +830,15 @@
             label4.TabIndex = 2;
             label4.Text = "Low Stock";
             // 
-            // panel4
-            // 
-            panel4.BackColor = Color.WhiteSmoke;
-            panel4.Controls.Add(label3);
-            panel4.Controls.Add(panel7);
-            panel4.Controls.Add(label1);
-            panel4.Location = new Point(85, 53);
-            panel4.Margin = new Padding(3, 4, 3, 4);
-            panel4.Name = "panel4";
-            panel4.Size = new Size(370, 187);
-            panel4.TabIndex = 0;
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.BackColor = Color.Transparent;
-            label3.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
-            label3.ForeColor = Color.FromArgb(119, 71, 47);
-            label3.Location = new Point(15, 91);
-            label3.Name = "label3";
-            label3.Size = new Size(57, 67);
-            label3.TabIndex = 2;
-            label3.Text = "0";
-            // 
-            // panel7
-            // 
-            panel7.BackColor = Color.FromArgb(119, 71, 47);
-            panel7.Controls.Add(pictureBox1);
-            panel7.Dock = DockStyle.Right;
-            panel7.Location = new Point(235, 0);
-            panel7.Margin = new Padding(3, 4, 3, 4);
-            panel7.Name = "panel7";
-            panel7.Size = new Size(135, 187);
-            panel7.TabIndex = 0;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.FromArgb(119, 71, 47);
-            pictureBox1.Image = Properties.Resources.inventory_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
-            pictureBox1.Location = new Point(-38, -5);
-            pictureBox1.Margin = new Padding(3, 4, 3, 4);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(207, 192);
-            pictureBox1.SizeMode = PictureBoxSizeMode.CenterImage;
-            pictureBox1.TabIndex = 7;
-            pictureBox1.TabStop = false;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.BackColor = Color.Transparent;
-            label1.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
-            label1.ForeColor = Color.FromArgb(119, 71, 47);
-            label1.Location = new Point(15, 36);
-            label1.Name = "label1";
-            label1.Size = new Size(225, 41);
-            label1.TabIndex = 2;
-            label1.Text = "Total Inventory";
-            // 
-            // dataGridView1
-            // 
-            dataGridView1.AllowUserToDeleteRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView1.BackgroundColor = Color.FromArgb(237, 224, 212);
-            dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle7.BackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle7.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle7.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle7.SelectionBackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle7.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle7.WrapMode = DataGridViewTriState.True;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle7;
-            dataGridView1.ColumnHeadersHeight = 35;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1, Column2 });
-            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle8.BackColor = Color.FromArgb(221, 184, 146);
-            dataGridViewCellStyle8.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle8.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(221, 184, 146);
-            dataGridViewCellStyle8.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.False;
-            dataGridView1.DefaultCellStyle = dataGridViewCellStyle8;
-            dataGridView1.GridColor = Color.FromArgb(237, 224, 212);
-            dataGridView1.Location = new Point(373, 415);
-            dataGridView1.Margin = new Padding(3, 4, 3, 4);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle9.BackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle9.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle9.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle9.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.True;
-            dataGridView1.RowHeadersDefaultCellStyle = dataGridViewCellStyle9;
-            dataGridView1.RowHeadersVisible = false;
-            dataGridView1.RowHeadersWidth = 45;
-            dataGridView1.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            dataGridView1.RowTemplate.Height = 35;
-            dataGridView1.ScrollBars = ScrollBars.Vertical;
-            dataGridView1.Size = new Size(370, 611);
-            dataGridView1.TabIndex = 3;
-            // 
-            // Column1
-            // 
-            Column1.HeaderText = "Product Name";
-            Column1.MinimumWidth = 6;
-            Column1.Name = "Column1";
-            Column1.ReadOnly = true;
-            // 
-            // Column2
-            // 
-            Column2.HeaderText = "Quantity";
-            Column2.MinimumWidth = 6;
-            Column2.Name = "Column2";
-            Column2.ReadOnly = true;
-            // 
-            // dataGridView2
-            // 
-            dataGridView2.AllowUserToDeleteRows = false;
-            dataGridView2.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView2.BackgroundColor = Color.FromArgb(237, 224, 212);
-            dataGridView2.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle4.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle4.SelectionBackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle4.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
-            dataGridView2.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
-            dataGridView2.ColumnHeadersHeight = 35;
-            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2 });
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = Color.FromArgb(221, 184, 146);
-            dataGridViewCellStyle5.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle5.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle5.SelectionBackColor = Color.FromArgb(221, 184, 146);
-            dataGridViewCellStyle5.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.False;
-            dataGridView2.DefaultCellStyle = dataGridViewCellStyle5;
-            dataGridView2.GridColor = Color.FromArgb(237, 224, 212);
-            dataGridView2.Location = new Point(784, 415);
-            dataGridView2.Margin = new Padding(3, 4, 3, 4);
-            dataGridView2.Name = "dataGridView2";
-            dataGridView2.ReadOnly = true;
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle6.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle6.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.True;
-            dataGridView2.RowHeadersDefaultCellStyle = dataGridViewCellStyle6;
-            dataGridView2.RowHeadersVisible = false;
-            dataGridView2.RowHeadersWidth = 45;
-            dataGridView2.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            dataGridView2.RowTemplate.Height = 35;
-            dataGridView2.ScrollBars = ScrollBars.Vertical;
-            dataGridView2.Size = new Size(370, 611);
-            dataGridView2.TabIndex = 4;
-            // 
-            // dataGridViewTextBoxColumn1
-            // 
-            dataGridViewTextBoxColumn1.HeaderText = "Product Name";
-            dataGridViewTextBoxColumn1.MinimumWidth = 6;
-            dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
-            dataGridViewTextBoxColumn1.ReadOnly = true;
-            // 
-            // dataGridViewTextBoxColumn2
-            // 
-            dataGridViewTextBoxColumn2.HeaderText = "Quantity";
-            dataGridViewTextBoxColumn2.MinimumWidth = 6;
-            dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
-            dataGridViewTextBoxColumn2.ReadOnly = true;
-            // 
-            // dataGridView3
-            // 
-            dataGridView3.AllowUserToDeleteRows = false;
-            dataGridView3.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridView3.BackgroundColor = Color.FromArgb(237, 224, 212);
-            dataGridView3.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle1.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
-            dataGridView3.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            dataGridView3.ColumnHeadersHeight = 35;
-            dataGridView3.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridView3.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(221, 184, 146);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle2.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(221, 184, 146);
-            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
-            dataGridView3.DefaultCellStyle = dataGridViewCellStyle2;
-            dataGridView3.GridColor = Color.FromArgb(237, 224, 212);
-            dataGridView3.Location = new Point(1195, 415);
-            dataGridView3.Margin = new Padding(3, 4, 3, 4);
-            dataGridView3.Name = "dataGridView3";
-            dataGridView3.ReadOnly = true;
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle3.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle3.ForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(237, 224, 212);
-            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(119, 71, 47);
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
-            dataGridView3.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
-            dataGridView3.RowHeadersVisible = false;
-            dataGridView3.RowHeadersWidth = 45;
-            dataGridView3.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            dataGridView3.RowTemplate.Height = 35;
-            dataGridView3.ScrollBars = ScrollBars.Vertical;
-            dataGridView3.Size = new Size(370, 611);
-            dataGridView3.TabIndex = 5;
-            // 
-            // dataGridViewTextBoxColumn3
-            // 
-            dataGridViewTextBoxColumn3.HeaderText = "Product Name";
-            dataGridViewTextBoxColumn3.MinimumWidth = 6;
-            dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
-            dataGridViewTextBoxColumn3.ReadOnly = true;
-            // 
-            // dataGridViewTextBoxColumn4
-            // 
-            dataGridViewTextBoxColumn4.HeaderText = "Quantity";
-            dataGridViewTextBoxColumn4.MinimumWidth = 6;
-            dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
-            dataGridViewTextBoxColumn4.ReadOnly = true;
-            // 
             // Dashboard
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(237, 224, 212);
-            ClientSize = new Size(1646, 1061);
+            ClientSize = new Size(1440, 796);
             Controls.Add(dataGridView3);
-            Controls.Add(dataGridView2);
-            Controls.Add(dataGridView1);
+            Controls.Add(dgridLowStock);
+            Controls.Add(dgridTotalInventory);
             Controls.Add(panel3);
             Controls.Add(panel2);
             Controls.Add(panel1);
@@ -868,28 +847,30 @@
             Name = "Dashboard";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Dashboard";
+            Load += Dashboard_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
-            panel3.ResumeLayout(false);
-            panel6.ResumeLayout(false);
-            panel6.PerformLayout();
-            panel9.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
-            panel5.ResumeLayout(false);
-            panel5.PerformLayout();
-            panel8.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgridTotalInventory).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgridLowStock).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView3).EndInit();
             panel4.ResumeLayout(false);
             panel4.PerformLayout();
             panel7.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView3).EndInit();
+            panel6.ResumeLayout(false);
+            panel6.PerformLayout();
+            panel9.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
+            panel3.ResumeLayout(false);
+            panel5.ResumeLayout(false);
+            panel5.PerformLayout();
+            panel8.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ResumeLayout(false);
         }
 
@@ -909,32 +890,34 @@
         private FrameworkTest.SATAButton sataButton1;
         private Panel panel2;
         private Label label2;
-        private Panel panel3;
-        private Panel panel6;
-        private Panel panel5;
-        private Panel panel4;
-        private Panel panel9;
-        private Label label9;
-        private Label label8;
-        private Panel panel8;
-        private Label label5;
-        private Label label4;
-        private Label label3;
-        private Panel panel7;
-        private Label label1;
-        private PictureBox pictureBox1;
-        private PictureBox pictureBox4;
-        private PictureBox pictureBox3;
-        private DataGridView dataGridView1;
+        private DataGridView dgridTotalInventory;
         private DataGridViewTextBoxColumn Column1;
         private DataGridViewTextBoxColumn Column2;
         private DataGridView dataGridView3;
         private DataGridViewTextBoxColumn dataGridViewTextBoxColumn3;
         private DataGridViewTextBoxColumn dataGridViewTextBoxColumn4;
-        private DataGridView dataGridView2;
+        private DataGridView dgridLowStock;
         private DataGridViewTextBoxColumn dataGridViewTextBoxColumn1;
         private DataGridViewTextBoxColumn dataGridViewTextBoxColumn2;
         private PictureBox pictureBox5;
         private Label label10;
+        public Panel panel3;
+        private Panel panel6;
+        private Panel panel9;
+        private PictureBox pictureBox4;
+        private Label label9;
+        private Label label8;
+        private Panel panel4;
+        private Label lblTotalIventory;
+        private Panel panel7;
+        private PictureBox pictureBox1;
+        private Label label1;
+        private Panel panel5;
+        private Panel panel8;
+        private PictureBox pictureBox3;
+        private Label lblLowStock;
+        private Label label4;
+        private Label label3;
+        private PictureBox pictureBox6;
     }
 }
