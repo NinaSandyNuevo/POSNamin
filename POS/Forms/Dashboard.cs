@@ -29,21 +29,12 @@ namespace EventDriven.Sales.App.Forms
             login.Show();
             this.Hide();
         }
-
-        private void panel3_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
         private void LoadDashboardData()
         {
             try
             {
-                int totalInventory = productController.GetTotalInventory();
+                var totalInventory = productController.GetTotalInventory();
                 lblTotalIventory.Text = totalInventory.ToString();
-
-                var allProducts = productController.GetAllProducts();
-                dgridTotalInventory.DataSource = allProducts;
 
                 var lowStock = productController.GetLowStockProducts(10);
                 dgridLowStock.DataSource = lowStock;
@@ -54,21 +45,6 @@ namespace EventDriven.Sales.App.Forms
             {
                 MessageBox.Show("Error loading dashboard: " + ex.Message);
             }
-        }
-
-        private void Dashboard_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dgridTotalInventory_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
-        }
-
-        private void dgridLowStock_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
         }
     }
 }
