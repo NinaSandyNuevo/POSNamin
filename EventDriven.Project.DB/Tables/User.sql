@@ -1,6 +1,7 @@
 ﻿CREATE TABLE [dbo].[Users]
-(   
-    [Username] NVARCHAR(30) NOT NULL UNIQUE,
-    [Password] NVARCHAR(255) NOT NULL,         
-    [Role] NVARCHAR(20) NOT NULL DEFAULT 'User' 
-)
+(
+    [Username] VARCHAR(50) NOT NULL,
+    [Password] VARCHAR(50) NOT NULL,
+    [Role] VARCHAR(50) NOT NULL
+);
+GO
