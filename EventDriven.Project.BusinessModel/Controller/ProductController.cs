@@ -1,5 +1,7 @@
 ﻿using EventDriven.Project.BusinessModel.Repository;
 using EventDriven.Project.Model;
+using System;
+using System.Collections.Generic;
 
 namespace EventDriven.Project.BusinessModel.Controller
 {
@@ -24,12 +26,11 @@ namespace EventDriven.Project.BusinessModel.Controller
             productRepository.UpdateProduct(model);
         }
 
-        public void Delete(int productId)
+        public void Delete(string productId)
         {
-            if (productId <= 0) throw new Exception("Invalid product Id");
+            if (string.IsNullOrEmpty(productId)) throw new Exception("Invalid product Id");
             productRepository.DeleteProduct(productId);
         }
-
 
         public List<ProductDetailModel> GetAllProducts()
         {
@@ -45,5 +46,13 @@ namespace EventDriven.Project.BusinessModel.Controller
         {
             return productRepository.GetLowStockProducts(threshold);
         }
+        public List<ProductDetailModel> SearchProducts(string keyword)
+        {
+            if (string.IsNullOrWhiteSpace(keyword))
+                return productRepository.GetAll();
+
+            return productRepository.SearchProducts(keyword);
+        }
+
     }
 }
