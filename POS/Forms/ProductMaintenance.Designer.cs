@@ -28,13 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             sataEllipseControl1 = new SATAUiFramework.Controls.SATAEllipseControl();
             panel1 = new Panel();
             sataButton6 = new FrameworkTest.SATAButton();
             sataButton5 = new FrameworkTest.SATAButton();
             sataButton4 = new FrameworkTest.SATAButton();
             sataButton3 = new FrameworkTest.SATAButton();
-            sataButton2 = new FrameworkTest.SATAButton();
             sataButton1 = new FrameworkTest.SATAButton();
             btnLogin = new FrameworkTest.SATAButton();
             label6 = new Label();
@@ -44,7 +45,7 @@
             label10 = new Label();
             label2 = new Label();
             pictureBox5 = new PictureBox();
-            txtUsername = new SATATextBox();
+            txtSearch = new SATATextBox();
             btnUpdate = new FrameworkTest.SATAButton();
             btnDelete = new FrameworkTest.SATAButton();
             dgridProducts = new DataGridView();
@@ -60,11 +61,18 @@
             btnSave = new FrameworkTest.SATAButton();
             btnCancel = new FrameworkTest.SATAButton();
             sataButton7 = new FrameworkTest.SATAButton();
+            txtSupplier = new SATATextBox();
+            label8 = new Label();
+            label9 = new Label();
+            txtCategory = new SATATextBox();
+            grpProduct = new GroupBox();
+            btnSearch = new FrameworkTest.SATAButton();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dgridProducts).BeginInit();
+            grpProduct.SuspendLayout();
             SuspendLayout();
             // 
             // sataEllipseControl1
@@ -79,7 +87,6 @@
             panel1.Controls.Add(sataButton5);
             panel1.Controls.Add(sataButton4);
             panel1.Controls.Add(sataButton3);
-            panel1.Controls.Add(sataButton2);
             panel1.Controls.Add(sataButton1);
             panel1.Controls.Add(btnLogin);
             panel1.Controls.Add(label6);
@@ -152,7 +159,7 @@
             sataButton5.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton5.IsToggleButton = false;
             sataButton5.IsToggled = false;
-            sataButton5.Location = new Point(0, 445);
+            sataButton5.Location = new Point(-12, 387);
             sataButton5.Margin = new Padding(8, 5, 8, 5);
             sataButton5.Name = "sataButton5";
             sataButton5.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -191,7 +198,7 @@
             sataButton4.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton4.IsToggleButton = false;
             sataButton4.IsToggled = false;
-            sataButton4.Location = new Point(0, 387);
+            sataButton4.Location = new Point(-12, 329);
             sataButton4.Margin = new Padding(8, 5, 8, 5);
             sataButton4.Name = "sataButton4";
             sataButton4.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -230,7 +237,7 @@
             sataButton3.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton3.IsToggleButton = false;
             sataButton3.IsToggled = false;
-            sataButton3.Location = new Point(0, 329);
+            sataButton3.Location = new Point(-12, 271);
             sataButton3.Margin = new Padding(8, 5, 8, 5);
             sataButton3.Name = "sataButton3";
             sataButton3.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -247,45 +254,6 @@
             sataButton3.TabIndex = 15;
             sataButton3.TextAutoCenter = false;
             sataButton3.TextOffset = new Point(0, 0);
-            // 
-            // sataButton2
-            // 
-            sataButton2.ButtonText = "Point of Sale";
-            sataButton2.CheckedBackground = Color.FromArgb(119, 71, 47);
-            sataButton2.CheckedForeColor = Color.White;
-            sataButton2.CheckedImageTint = Color.White;
-            sataButton2.CheckedOutline = Color.Transparent;
-            sataButton2.CustomDialogResult = DialogResult.None;
-            sataButton2.Font = new Font("Microsoft Sans Serif", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            sataButton2.HoverBackground = Color.FromArgb(127, 85, 57);
-            sataButton2.HoverForeColor = Color.White;
-            sataButton2.HoverImage = null;
-            sataButton2.HoverImageTint = Color.White;
-            sataButton2.HoverOutline = Color.Empty;
-            sataButton2.Image = Properties.Resources.point_of_sale_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
-            sataButton2.ImageAutoCenter = false;
-            sataButton2.ImageExpand = new Point(0, 0);
-            sataButton2.ImageOffset = new Point(0, 0);
-            sataButton2.ImageTint = Color.FromArgb(237, 224, 212);
-            sataButton2.IsToggleButton = false;
-            sataButton2.IsToggled = false;
-            sataButton2.Location = new Point(0, 271);
-            sataButton2.Margin = new Padding(8, 5, 8, 5);
-            sataButton2.Name = "sataButton2";
-            sataButton2.NormalBackground = Color.FromArgb(119, 71, 47);
-            sataButton2.NormalForeColor = Color.FromArgb(237, 224, 212);
-            sataButton2.NormalOutline = Color.Empty;
-            sataButton2.OutlineThickness = 2F;
-            sataButton2.Padding = new Padding(28);
-            sataButton2.PressedBackground = Color.FromArgb(119, 71, 47);
-            sataButton2.PressedForeColor = Color.White;
-            sataButton2.PressedImageTint = Color.White;
-            sataButton2.PressedOutline = Color.Empty;
-            sataButton2.Rounding = new Padding(5);
-            sataButton2.Size = new Size(252, 48);
-            sataButton2.TabIndex = 15;
-            sataButton2.TextAutoCenter = false;
-            sataButton2.TextOffset = new Point(0, 0);
             // 
             // sataButton1
             // 
@@ -308,7 +276,7 @@
             sataButton1.ImageTint = Color.FromArgb(237, 224, 212);
             sataButton1.IsToggleButton = false;
             sataButton1.IsToggled = false;
-            sataButton1.Location = new Point(0, 213);
+            sataButton1.Location = new Point(-12, 213);
             sataButton1.Margin = new Padding(8, 5, 8, 5);
             sataButton1.Name = "sataButton1";
             sataButton1.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -347,7 +315,7 @@
             btnLogin.ImageTint = Color.FromArgb(237, 224, 212);
             btnLogin.IsToggleButton = false;
             btnLogin.IsToggled = false;
-            btnLogin.Location = new Point(0, 155);
+            btnLogin.Location = new Point(-12, 155);
             btnLogin.Margin = new Padding(8, 5, 8, 5);
             btnLogin.Name = "btnLogin";
             btnLogin.NormalBackground = Color.FromArgb(119, 71, 47);
@@ -364,6 +332,7 @@
             btnLogin.TabIndex = 15;
             btnLogin.TextAutoCenter = false;
             btnLogin.TextOffset = new Point(0, 0);
+            btnLogin.Click += btnLogin_Click;
             // 
             // label6
             // 
@@ -447,28 +416,28 @@
             pictureBox5.TabIndex = 7;
             pictureBox5.TabStop = false;
             // 
-            // txtUsername
+            // txtSearch
             // 
-            txtUsername.BackColor = Color.White;
-            txtUsername.BackgroundImageLayout = ImageLayout.Zoom;
-            txtUsername.BorderColor = Color.Gainsboro;
-            txtUsername.BorderFocusColor = Color.FromArgb(119, 71, 47);
-            txtUsername.BorderRadius = 4;
-            txtUsername.BorderSize = 1;
-            txtUsername.Font = new Font("Segoe UI", 13F);
-            txtUsername.ForeColor = Color.FromArgb(38, 49, 64);
-            txtUsername.Icon = Properties.Resources.search_30dp_B08968_FILL0_wght300_GRAD200_opsz24;
-            txtUsername.IconSize = new Size(20, 20);
-            txtUsername.Location = new Point(286, 130);
-            txtUsername.Multiline = false;
-            txtUsername.Name = "txtUsername";
-            txtUsername.PasswordChar = false;
-            txtUsername.PlaceholderColor = Color.Silver;
-            txtUsername.PlaceholderText = "Search your product name";
-            txtUsername.Size = new Size(526, 48);
-            txtUsername.TabIndex = 11;
-            txtUsername.Texts = "";
-            txtUsername.UnderlinedStyle = false;
+            txtSearch.BackColor = Color.White;
+            txtSearch.BackgroundImageLayout = ImageLayout.Zoom;
+            txtSearch.BorderColor = Color.Gainsboro;
+            txtSearch.BorderFocusColor = Color.FromArgb(119, 71, 47);
+            txtSearch.BorderRadius = 4;
+            txtSearch.BorderSize = 1;
+            txtSearch.Font = new Font("Segoe UI", 13F);
+            txtSearch.ForeColor = Color.FromArgb(38, 49, 64);
+            txtSearch.Icon = Properties.Resources.search_30dp_B08968_FILL0_wght300_GRAD200_opsz24;
+            txtSearch.IconSize = new Size(20, 20);
+            txtSearch.Location = new Point(337, 127);
+            txtSearch.Multiline = false;
+            txtSearch.Name = "txtSearch";
+            txtSearch.PasswordChar = false;
+            txtSearch.PlaceholderColor = Color.Silver;
+            txtSearch.PlaceholderText = "Search your product name";
+            txtSearch.Size = new Size(307, 48);
+            txtSearch.TabIndex = 11;
+            txtSearch.Texts = "";
+            txtSearch.UnderlinedStyle = false;
             // 
             // btnUpdate
             // 
@@ -491,7 +460,7 @@
             btnUpdate.ImageTint = Color.White;
             btnUpdate.IsToggleButton = false;
             btnUpdate.IsToggled = false;
-            btnUpdate.Location = new Point(900, 95);
+            btnUpdate.Location = new Point(1176, 128);
             btnUpdate.Margin = new Padding(6, 4, 6, 4);
             btnUpdate.Name = "btnUpdate";
             btnUpdate.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -503,7 +472,7 @@
             btnUpdate.PressedImageTint = Color.White;
             btnUpdate.PressedOutline = Color.Empty;
             btnUpdate.Rounding = new Padding(5);
-            btnUpdate.Size = new Size(237, 47);
+            btnUpdate.Size = new Size(128, 47);
             btnUpdate.TabIndex = 15;
             btnUpdate.TextAutoCenter = true;
             btnUpdate.TextOffset = new Point(0, 0);
@@ -530,7 +499,7 @@
             btnDelete.ImageTint = Color.White;
             btnDelete.IsToggleButton = false;
             btnDelete.IsToggled = false;
-            btnDelete.Location = new Point(1149, 95);
+            btnDelete.Location = new Point(1009, 127);
             btnDelete.Margin = new Padding(6, 4, 6, 4);
             btnDelete.Name = "btnDelete";
             btnDelete.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -542,7 +511,7 @@
             btnDelete.PressedImageTint = Color.White;
             btnDelete.PressedOutline = Color.Empty;
             btnDelete.Rounding = new Padding(5);
-            btnDelete.Size = new Size(237, 47);
+            btnDelete.Size = new Size(128, 47);
             btnDelete.TabIndex = 15;
             btnDelete.TextAutoCenter = true;
             btnDelete.TextOffset = new Point(0, 0);
@@ -550,12 +519,35 @@
             // 
             // dgridProducts
             // 
+            dgridProducts.AllowUserToAddRows = false;
+            dgridProducts.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgridProducts.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgridProducts.BackgroundColor = Color.FromArgb(237, 224, 212);
+            dgridProducts.BorderStyle = BorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.BackColor = SystemColors.Control;
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle1.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dgridProducts.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgridProducts.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgridProducts.Location = new Point(286, 213);
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle2.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgridProducts.DefaultCellStyle = dataGridViewCellStyle2;
+            dgridProducts.Location = new Point(341, 462);
             dgridProducts.Name = "dgridProducts";
+            dgridProducts.ReadOnly = true;
+            dgridProducts.RowHeadersVisible = false;
             dgridProducts.RowHeadersWidth = 51;
-            dgridProducts.Size = new Size(526, 508);
+            dgridProducts.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgridProducts.Size = new Size(963, 390);
             dgridProducts.TabIndex = 16;
             // 
             // txtProductID
@@ -570,13 +562,13 @@
             txtProductID.ForeColor = Color.FromArgb(38, 49, 64);
             txtProductID.Icon = null;
             txtProductID.IconSize = new Size(20, 20);
-            txtProductID.Location = new Point(900, 276);
+            txtProductID.Location = new Point(40, 31);
             txtProductID.Multiline = false;
             txtProductID.Name = "txtProductID";
             txtProductID.PasswordChar = false;
             txtProductID.PlaceholderColor = Color.Silver;
-            txtProductID.PlaceholderText = "Enter product id";
-            txtProductID.Size = new Size(486, 48);
+            txtProductID.PlaceholderText = "";
+            txtProductID.Size = new Size(295, 48);
             txtProductID.TabIndex = 17;
             txtProductID.Texts = "";
             txtProductID.UnderlinedStyle = false;
@@ -593,13 +585,13 @@
             txtProductName.ForeColor = Color.FromArgb(38, 49, 64);
             txtProductName.Icon = null;
             txtProductName.IconSize = new Size(20, 20);
-            txtProductName.Location = new Point(900, 373);
+            txtProductName.Location = new Point(368, 33);
             txtProductName.Multiline = false;
             txtProductName.Name = "txtProductName";
             txtProductName.PasswordChar = false;
             txtProductName.PlaceholderColor = Color.Silver;
-            txtProductName.PlaceholderText = "Enter product name";
-            txtProductName.Size = new Size(486, 48);
+            txtProductName.PlaceholderText = "";
+            txtProductName.Size = new Size(295, 48);
             txtProductName.TabIndex = 17;
             txtProductName.Texts = "";
             txtProductName.UnderlinedStyle = false;
@@ -616,13 +608,13 @@
             txtQuantity.ForeColor = Color.FromArgb(38, 49, 64);
             txtQuantity.Icon = null;
             txtQuantity.IconSize = new Size(20, 20);
-            txtQuantity.Location = new Point(900, 469);
+            txtQuantity.Location = new Point(368, 113);
             txtQuantity.Multiline = false;
             txtQuantity.Name = "txtQuantity";
             txtQuantity.PasswordChar = false;
             txtQuantity.PlaceholderColor = Color.Silver;
-            txtQuantity.PlaceholderText = "Enter product quantity";
-            txtQuantity.Size = new Size(486, 48);
+            txtQuantity.PlaceholderText = "";
+            txtQuantity.Size = new Size(295, 48);
             txtQuantity.TabIndex = 17;
             txtQuantity.Texts = "";
             txtQuantity.UnderlinedStyle = false;
@@ -639,13 +631,13 @@
             txtAmount.ForeColor = Color.FromArgb(38, 49, 64);
             txtAmount.Icon = null;
             txtAmount.IconSize = new Size(20, 20);
-            txtAmount.Location = new Point(900, 564);
+            txtAmount.Location = new Point(693, 113);
             txtAmount.Multiline = false;
             txtAmount.Name = "txtAmount";
             txtAmount.PasswordChar = false;
             txtAmount.PlaceholderColor = Color.Silver;
-            txtAmount.PlaceholderText = "Enter product amount";
-            txtAmount.Size = new Size(486, 48);
+            txtAmount.PlaceholderText = "";
+            txtAmount.Size = new Size(295, 48);
             txtAmount.TabIndex = 17;
             txtAmount.Texts = "";
             txtAmount.UnderlinedStyle = false;
@@ -656,7 +648,7 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
             label1.ForeColor = Color.FromArgb(119, 78, 47);
-            label1.Location = new Point(895, 243);
+            label1.Location = new Point(40, 0);
             label1.Name = "label1";
             label1.Size = new Size(130, 32);
             label1.TabIndex = 2;
@@ -668,7 +660,7 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
             label3.ForeColor = Color.FromArgb(119, 78, 47);
-            label3.Location = new Point(894, 340);
+            label3.Location = new Point(362, 0);
             label3.Name = "label3";
             label3.Size = new Size(171, 32);
             label3.TabIndex = 2;
@@ -680,7 +672,7 @@
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
             label4.ForeColor = Color.FromArgb(119, 78, 47);
-            label4.Location = new Point(894, 436);
+            label4.Location = new Point(362, 80);
             label4.Name = "label4";
             label4.Size = new Size(201, 32);
             label4.TabIndex = 2;
@@ -692,7 +684,7 @@
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
             label5.ForeColor = Color.FromArgb(119, 78, 47);
-            label5.Location = new Point(896, 531);
+            label5.Location = new Point(689, 80);
             label5.Name = "label5";
             label5.Size = new Size(102, 32);
             label5.TabIndex = 2;
@@ -719,7 +711,7 @@
             btnRefresh.ImageTint = Color.White;
             btnRefresh.IsToggleButton = false;
             btnRefresh.IsToggled = false;
-            btnRefresh.Location = new Point(1149, 156);
+            btnRefresh.Location = new Point(875, 180);
             btnRefresh.Margin = new Padding(6, 4, 6, 4);
             btnRefresh.Name = "btnRefresh";
             btnRefresh.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -731,7 +723,7 @@
             btnRefresh.PressedImageTint = Color.White;
             btnRefresh.PressedOutline = Color.Empty;
             btnRefresh.Rounding = new Padding(5);
-            btnRefresh.Size = new Size(237, 47);
+            btnRefresh.Size = new Size(128, 47);
             btnRefresh.TabIndex = 19;
             btnRefresh.TextAutoCenter = true;
             btnRefresh.TextOffset = new Point(0, 0);
@@ -758,7 +750,7 @@
             btnSave.ImageTint = Color.White;
             btnSave.IsToggleButton = false;
             btnSave.IsToggled = false;
-            btnSave.Location = new Point(900, 653);
+            btnSave.Location = new Point(40, 180);
             btnSave.Margin = new Padding(6, 4, 6, 4);
             btnSave.Name = "btnSave";
             btnSave.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -770,7 +762,7 @@
             btnSave.PressedImageTint = Color.White;
             btnSave.PressedOutline = Color.Empty;
             btnSave.Rounding = new Padding(5);
-            btnSave.Size = new Size(237, 47);
+            btnSave.Size = new Size(128, 47);
             btnSave.TabIndex = 20;
             btnSave.TextAutoCenter = true;
             btnSave.TextOffset = new Point(0, 0);
@@ -797,7 +789,7 @@
             btnCancel.ImageTint = Color.White;
             btnCancel.IsToggleButton = false;
             btnCancel.IsToggled = false;
-            btnCancel.Location = new Point(1165, 653);
+            btnCancel.Location = new Point(207, 180);
             btnCancel.Margin = new Padding(6, 4, 6, 4);
             btnCancel.Name = "btnCancel";
             btnCancel.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -809,7 +801,7 @@
             btnCancel.PressedImageTint = Color.White;
             btnCancel.PressedOutline = Color.Empty;
             btnCancel.Rounding = new Padding(5);
-            btnCancel.Size = new Size(237, 47);
+            btnCancel.Size = new Size(128, 47);
             btnCancel.TabIndex = 21;
             btnCancel.TextAutoCenter = true;
             btnCancel.TextOffset = new Point(0, 0);
@@ -836,7 +828,7 @@
             sataButton7.ImageTint = Color.White;
             sataButton7.IsToggleButton = false;
             sataButton7.IsToggled = false;
-            sataButton7.Location = new Point(900, 155);
+            sataButton7.Location = new Point(851, 127);
             sataButton7.Margin = new Padding(6, 4, 6, 4);
             sataButton7.Name = "sataButton7";
             sataButton7.NormalBackground = Color.FromArgb(136, 88, 61);
@@ -848,33 +840,157 @@
             sataButton7.PressedImageTint = Color.White;
             sataButton7.PressedOutline = Color.Empty;
             sataButton7.Rounding = new Padding(5);
-            sataButton7.Size = new Size(237, 47);
+            sataButton7.Size = new Size(128, 47);
             sataButton7.TabIndex = 22;
             sataButton7.TextAutoCenter = true;
             sataButton7.TextOffset = new Point(0, 0);
             sataButton7.Click += sataButton7_Click;
+            // 
+            // txtSupplier
+            // 
+            txtSupplier.BackColor = Color.White;
+            txtSupplier.BackgroundImageLayout = ImageLayout.Zoom;
+            txtSupplier.BorderColor = Color.FromArgb(237, 224, 212);
+            txtSupplier.BorderFocusColor = Color.FromArgb(119, 71, 47);
+            txtSupplier.BorderRadius = 4;
+            txtSupplier.BorderSize = 1;
+            txtSupplier.Font = new Font("Segoe UI", 13F);
+            txtSupplier.ForeColor = Color.FromArgb(38, 49, 64);
+            txtSupplier.Icon = null;
+            txtSupplier.IconSize = new Size(20, 20);
+            txtSupplier.Location = new Point(40, 113);
+            txtSupplier.Multiline = false;
+            txtSupplier.Name = "txtSupplier";
+            txtSupplier.PasswordChar = false;
+            txtSupplier.PlaceholderColor = Color.Silver;
+            txtSupplier.PlaceholderText = "";
+            txtSupplier.Size = new Size(295, 48);
+            txtSupplier.TabIndex = 25;
+            txtSupplier.Texts = "";
+            txtSupplier.UnderlinedStyle = false;
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.BackColor = Color.Transparent;
+            label8.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
+            label8.ForeColor = Color.FromArgb(119, 78, 47);
+            label8.Location = new Point(36, 80);
+            label8.Name = "label8";
+            label8.Size = new Size(103, 32);
+            label8.TabIndex = 23;
+            label8.Text = "Supplier";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.BackColor = Color.Transparent;
+            label9.Font = new Font("Segoe UI Semibold", 14F, FontStyle.Bold);
+            label9.ForeColor = Color.FromArgb(119, 78, 47);
+            label9.Location = new Point(687, 0);
+            label9.Name = "label9";
+            label9.Size = new Size(114, 32);
+            label9.TabIndex = 24;
+            label9.Text = "Category";
+            label9.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // txtCategory
+            // 
+            txtCategory.BackColor = Color.White;
+            txtCategory.BackgroundImageLayout = ImageLayout.Zoom;
+            txtCategory.BorderColor = Color.FromArgb(237, 224, 212);
+            txtCategory.BorderFocusColor = Color.FromArgb(119, 71, 47);
+            txtCategory.BorderRadius = 4;
+            txtCategory.BorderSize = 1;
+            txtCategory.Font = new Font("Segoe UI", 13F);
+            txtCategory.ForeColor = Color.FromArgb(38, 49, 64);
+            txtCategory.Icon = null;
+            txtCategory.IconSize = new Size(20, 20);
+            txtCategory.Location = new Point(693, 33);
+            txtCategory.Multiline = false;
+            txtCategory.Name = "txtCategory";
+            txtCategory.PasswordChar = false;
+            txtCategory.PlaceholderColor = Color.Silver;
+            txtCategory.PlaceholderText = "";
+            txtCategory.Size = new Size(295, 48);
+            txtCategory.TabIndex = 26;
+            txtCategory.Texts = "";
+            txtCategory.UnderlinedStyle = false;
+            // 
+            // grpProduct
+            // 
+            grpProduct.Controls.Add(txtSupplier);
+            grpProduct.Controls.Add(label8);
+            grpProduct.Controls.Add(btnRefresh);
+            grpProduct.Controls.Add(label9);
+            grpProduct.Controls.Add(label1);
+            grpProduct.Controls.Add(txtCategory);
+            grpProduct.Controls.Add(btnCancel);
+            grpProduct.Controls.Add(btnSave);
+            grpProduct.Controls.Add(txtAmount);
+            grpProduct.Controls.Add(label5);
+            grpProduct.Controls.Add(label4);
+            grpProduct.Controls.Add(label3);
+            grpProduct.Controls.Add(txtQuantity);
+            grpProduct.Controls.Add(txtProductName);
+            grpProduct.Controls.Add(txtProductID);
+            grpProduct.Location = new Point(301, 206);
+            grpProduct.Name = "grpProduct";
+            grpProduct.Size = new Size(1101, 250);
+            grpProduct.TabIndex = 27;
+            grpProduct.TabStop = false;
+            // 
+            // btnSearch
+            // 
+            btnSearch.ButtonText = "Search";
+            btnSearch.CheckedBackground = Color.FromArgb(119, 71, 47);
+            btnSearch.CheckedForeColor = Color.White;
+            btnSearch.CheckedImageTint = Color.White;
+            btnSearch.CheckedOutline = Color.Transparent;
+            btnSearch.CustomDialogResult = DialogResult.None;
+            btnSearch.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSearch.HoverBackground = Color.FromArgb(119, 71, 47);
+            btnSearch.HoverForeColor = Color.White;
+            btnSearch.HoverImage = null;
+            btnSearch.HoverImageTint = Color.White;
+            btnSearch.HoverOutline = Color.Empty;
+            btnSearch.Image = null;
+            btnSearch.ImageAutoCenter = true;
+            btnSearch.ImageExpand = new Point(0, 0);
+            btnSearch.ImageOffset = new Point(0, 0);
+            btnSearch.ImageTint = Color.White;
+            btnSearch.IsToggleButton = false;
+            btnSearch.IsToggled = false;
+            btnSearch.Location = new Point(653, 128);
+            btnSearch.Margin = new Padding(6, 4, 6, 4);
+            btnSearch.Name = "btnSearch";
+            btnSearch.NormalBackground = Color.FromArgb(136, 88, 61);
+            btnSearch.NormalForeColor = Color.White;
+            btnSearch.NormalOutline = Color.Empty;
+            btnSearch.OutlineThickness = 2F;
+            btnSearch.PressedBackground = Color.FromArgb(119, 71, 47);
+            btnSearch.PressedForeColor = Color.White;
+            btnSearch.PressedImageTint = Color.White;
+            btnSearch.PressedOutline = Color.Empty;
+            btnSearch.Rounding = new Padding(5);
+            btnSearch.Size = new Size(128, 47);
+            btnSearch.TabIndex = 28;
+            btnSearch.TextAutoCenter = true;
+            btnSearch.TextOffset = new Point(0, 0);
+            btnSearch.Click += btnSearch_Click;
             // 
             // ProductMaintenance
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.FromArgb(237, 224, 212);
             ClientSize = new Size(1440, 796);
+            Controls.Add(btnSearch);
+            Controls.Add(grpProduct);
             Controls.Add(sataButton7);
-            Controls.Add(btnCancel);
-            Controls.Add(btnSave);
-            Controls.Add(btnRefresh);
-            Controls.Add(txtAmount);
-            Controls.Add(label5);
-            Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(label1);
-            Controls.Add(txtQuantity);
-            Controls.Add(txtProductName);
-            Controls.Add(txtProductID);
             Controls.Add(dgridProducts);
             Controls.Add(btnDelete);
             Controls.Add(btnUpdate);
-            Controls.Add(txtUsername);
+            Controls.Add(txtSearch);
             Controls.Add(panel2);
             Controls.Add(panel1);
             FormBorderStyle = FormBorderStyle.None;
@@ -889,8 +1005,9 @@
             panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             ((System.ComponentModel.ISupportInitialize)dgridProducts).EndInit();
+            grpProduct.ResumeLayout(false);
+            grpProduct.PerformLayout();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
@@ -901,8 +1018,6 @@
         private FrameworkTest.SATAButton sataButton5;
         private FrameworkTest.SATAButton sataButton4;
         private FrameworkTest.SATAButton sataButton3;
-        private FrameworkTest.SATAButton sataButton2;
-        private FrameworkTest.SATAButton sataButton1;
         private FrameworkTest.SATAButton btnLogin;
         private Label label6;
         private Label label7;
@@ -911,7 +1026,7 @@
         private Label label10;
         private Label label2;
         private PictureBox pictureBox5;
-        private SATATextBox txtUsername;
+        private SATATextBox txtSearch;
         private FrameworkTest.SATAButton btnUpdate;
         private FrameworkTest.SATAButton btnAdd;
         private FrameworkTest.SATAButton btnDelete;
@@ -929,5 +1044,12 @@
         private FrameworkTest.SATAButton btnCancel;
         private FrameworkTest.SATAButton btnSave;
         private FrameworkTest.SATAButton sataButton7;
+        private FrameworkTest.SATAButton sataButton1;
+        private SATATextBox txtSupplier;
+        private Label label8;
+        private Label label9;
+        private SATATextBox txtCategory;
+        private GroupBox grpProduct;
+        private FrameworkTest.SATAButton btnSearch;
     }
 }

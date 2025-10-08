@@ -1,6 +1,7 @@
 ﻿using EventDriven.Project.BusinessModel.Controller;
 using EventDriven.Project.Model;
 using POS_UI;
+using System.Windows.Forms;
 
 namespace EventDriven.Sales.App.Forms
 {
@@ -34,7 +35,10 @@ namespace EventDriven.Sales.App.Forms
                 DisplaySelectedProduct(0);
             }
         }
-
+        private string GenerateRandomProductId()
+        {
+            return Guid.NewGuid().ToString("N").Substring(0, 6).ToUpper();
+        }
         private void LoadData()
         {
             productList = productController.GetAllProducts();
@@ -65,11 +69,15 @@ namespace EventDriven.Sales.App.Forms
             sataButton7.Enabled = btnUpdate.Enabled = btnDelete.Enabled = btnRefresh.Enabled = !enabled;
             btnSave.Enabled = btnCancel.Enabled = enabled;
 
-            // FIX: Use actual group container, e.g., grpProduct
-            foreach (Control control in dgridProducts.Controls)
+            foreach (Control control in grpProduct.Controls)
             {
                 if (control is TextBox textBox)
-                    textBox.ReadOnly = !enabled;
+                {
+                    if (textBox.Name == "txtProductID")
+                        textBox.ReadOnly = true;
+                    else
+                        textBox.ReadOnly = !enabled;
+                }
                 else if (control is ComboBox comboBox)
                     comboBox.Enabled = enabled;
                 else if (control is DateTimePicker dtp)
@@ -77,12 +85,14 @@ namespace EventDriven.Sales.App.Forms
             }
         }
 
+
         private void ClearFields()
         {
-            txtProductID.Texts = "0";
             txtProductName.Texts = "";
+            txtCategory.Texts = "";
+            txtSupplier.Texts = "";
             txtQuantity.Texts = "";
-            txtAmount.Texts = "0.00";
+            txtAmount.Texts = "";
         }
 
         private void sataButton7_Click(object sender, EventArgs e)
@@ -91,6 +101,10 @@ namespace EventDriven.Sales.App.Forms
             dgridProducts.ClearSelection();
             EnableControls(true);
             isAdd = true;
+
+            string randomId = GenerateRandomProductId();
+            txtProductID.Texts = randomId;
+            txtProductName.Focus();
         }
 
         private void btnUpdate_Click(object sender, EventArgs e)
@@ -109,13 +123,15 @@ namespace EventDriven.Sales.App.Forms
         {
             try
             {
-                // Validate
                 string name = txtProductName.Texts.Trim();
                 if (string.IsNullOrEmpty(name))
                 {
                     MessageBox.Show("Product Name cannot be empty.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
+
+                string category = txtCategory.Texts.Trim();
+                string supplier = txtSupplier.Texts.Trim();
 
                 if (!int.TryParse(txtQuantity.Texts.Trim(), out int quantity) || quantity < 0)
                 {
@@ -132,6 +148,8 @@ namespace EventDriven.Sales.App.Forms
                 var product = new ProductDetailModel
                 {
                     ProductName = name,
+                    Category = category,
+                    Supplier = supplier,
                     Quantity = quantity,
                     Amount = amount
                 };
@@ -143,7 +161,7 @@ namespace EventDriven.Sales.App.Forms
                 }
                 else
                 {
-                    product.ProductId = Convert.ToInt32(txtProductID.Texts);
+                    product.ProductId = txtProductID.Texts;
                     productController.Update(product);
                     MessageBox.Show("Product updated successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
@@ -169,8 +187,9 @@ namespace EventDriven.Sales.App.Forms
 
             if (dr == DialogResult.Yes)
             {
-                int productId = Convert.ToInt32(txtProductID.Texts);
+                string productId = txtProductID.Texts.Trim();
                 productController.Delete(productId);
+
                 LoadData();
                 ClearFields();
                 MessageBox.Show("Product deleted successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -199,6 +218,8 @@ namespace EventDriven.Sales.App.Forms
                 var product = productList[index];
                 txtProductID.Texts = product.ProductId.ToString();
                 txtProductName.Texts = product.ProductName;
+                txtCategory.Texts = product.Category;
+                txtSupplier.Texts = product.Supplier;
                 txtQuantity.Texts = product.Quantity.ToString();
                 txtAmount.Texts = product.Amount.ToString("F2");
             }
@@ -209,7 +230,40 @@ namespace EventDriven.Sales.App.Forms
             Login login = new Login();
             login.Show();
             this.Hide();
+        }
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
+            Dashboard dashboard = new Dashboard();
+            dashboard.Show();
+            this.Hide();
+        }
 
+        private void btnSearch_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                string keyword = txtSearch.Texts.Trim(); 
+                productList = productController.SearchProducts(keyword);
+
+                dgridProducts.DataSource = null;
+                dgridProducts.DataSource = productList;
+                ExpandColumns(dgridProducts, true);
+
+                if (productList.Count > 0)
+                {
+                    dgridProducts.Rows[0].Selected = true;
+                    DisplaySelectedProduct(0);
+                }
+                else
+                {
+                    ClearFields();
+                    MessageBox.Show("No products found matching your search.", "Search Result", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error during search: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }
