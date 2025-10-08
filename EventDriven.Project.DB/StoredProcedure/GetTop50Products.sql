@@ -2,8 +2,8 @@
 AS
 BEGIN
     SET NOCOUNT ON;
-
-    SELECT TOP 50 ProductId, ProductName, Quantity, Amount
+    SELECT TOP 50 ProductId, ProductName, Category, Supplier, Quantity, Amount
     FROM [dbo].[Product]
     ORDER BY ProductId DESC;
 END;
+GO

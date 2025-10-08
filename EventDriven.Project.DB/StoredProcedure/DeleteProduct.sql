@@ -1,9 +1,8 @@
 ﻿CREATE PROCEDURE [dbo].[DeleteProduct]
-    @ProductId INT
+    @ProductId VARCHAR(20)
 AS
 BEGIN
     SET NOCOUNT ON;
-
-    DELETE FROM [dbo].[Product]
-    WHERE ProductId = @ProductId;
+    DELETE FROM [dbo].[Product] WHERE ProductId = @ProductId;
 END;
+GO
