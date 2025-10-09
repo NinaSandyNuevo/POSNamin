@@ -264,6 +264,8 @@ namespace EventDriven.Sales.App.Forms
             {
                 MessageBox.Show("Error during search: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+
+            txtSearch.Texts = "";
         }
     }
 }

@@ -30,6 +30,7 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             sataEllipseControl1 = new SATAUiFramework.Controls.SATAEllipseControl();
             panel1 = new Panel();
             sataButton6 = new FrameworkTest.SATAButton();
@@ -433,7 +434,7 @@
             txtSearch.Name = "txtSearch";
             txtSearch.PasswordChar = false;
             txtSearch.PlaceholderColor = Color.Silver;
-            txtSearch.PlaceholderText = "Search your product name";
+            txtSearch.PlaceholderText = "";
             txtSearch.Size = new Size(307, 48);
             txtSearch.TabIndex = 11;
             txtSearch.Texts = "";
@@ -541,13 +542,21 @@
             dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
             dgridProducts.DefaultCellStyle = dataGridViewCellStyle2;
-            dgridProducts.Location = new Point(341, 462);
+            dgridProducts.Location = new Point(480, 462);
             dgridProducts.Name = "dgridProducts";
             dgridProducts.ReadOnly = true;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.White;
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle3.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dgridProducts.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
             dgridProducts.RowHeadersVisible = false;
             dgridProducts.RowHeadersWidth = 51;
             dgridProducts.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgridProducts.Size = new Size(963, 390);
+            dgridProducts.Size = new Size(736, 390);
             dgridProducts.TabIndex = 16;
             // 
             // txtProductID
