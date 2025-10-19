@@ -7,7 +7,9 @@
 AS
 BEGIN
     SET NOCOUNT ON;
+    DECLARE @ProductId VARCHAR(6) = LEFT(NEWID(), 6);
+
     INSERT INTO [dbo].[Product] (ProductId, ProductName, Category, Supplier, Quantity, Amount)
-    VALUES (CONVERT(VARCHAR(20), NEWID()), @ProductName, @Category, @Supplier, @Quantity, @Amount);
+    VALUES (@ProductId, @ProductName, @Category, @Supplier, @Quantity, @Amount);
 END;
 GO

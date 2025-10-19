@@ -20,7 +20,6 @@ namespace EventDriven.Project.BusinessModel.Repository
                     CommandType = CommandType.StoredProcedure
                 };
 
-                cmd.Parameters.AddWithValue("@ProductId", product.ProductId);
                 cmd.Parameters.AddWithValue("@ProductName", product.ProductName);
                 cmd.Parameters.AddWithValue("@Category", product.Category);
                 cmd.Parameters.AddWithValue("@Supplier", product.Supplier);
@@ -111,7 +110,6 @@ namespace EventDriven.Project.BusinessModel.Repository
                 return (result != DBNull.Value) ? Convert.ToInt32(result) : 0;
             }
         }
-
         public List<ProductDetailModel> GetLowStockProducts(int threshold = 10)
         {
             var products = new List<ProductDetailModel>();
@@ -147,18 +145,19 @@ namespace EventDriven.Project.BusinessModel.Repository
 
             return products;
         }
+
         public List<ProductDetailModel> SearchProducts(string keyword)
         {
             var products = new List<ProductDetailModel>();
 
             using (SqlConnection conn = new SqlConnection(connectionString))
             using (SqlCommand cmd = new SqlCommand(@"
-        SELECT ProductId, ProductName, Category, Supplier, Quantity, Amount
-        FROM Product
-        WHERE ProductName LIKE @Keyword
-           OR Category LIKE @Keyword
-           OR Supplier LIKE @Keyword
-        ORDER BY ProductName ASC", conn))
+                SELECT ProductId, ProductName, Category, Supplier, Quantity, Amount
+                FROM Product
+                WHERE ProductName LIKE @Keyword
+                   OR Category LIKE @Keyword
+                   OR Supplier LIKE @Keyword
+                ORDER BY ProductName ASC", conn))
             {
                 cmd.Parameters.AddWithValue("@Keyword", "%" + keyword + "%");
                 conn.Open();
@@ -184,6 +183,5 @@ namespace EventDriven.Project.BusinessModel.Repository
 
             return products;
         }
-
     }
 }

@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(POS));
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             panel10 = new Panel();
             sataButton6 = new FrameworkTest.SATAButton();
             sataButton8 = new FrameworkTest.SATAButton();
@@ -45,7 +45,7 @@
             label1 = new Label();
             txtSearch = new SATATextBox();
             label2 = new Label();
-            panel1 = new Panel();
+            flowLayoutPanelProducts = new Panel();
             lblPrice = new Label();
             btnCancel = new FrameworkTest.SATAButton();
             btnSave = new FrameworkTest.SATAButton();
@@ -281,7 +281,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             panel11.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
-            panel1.SuspendLayout();
+            flowLayoutPanelProducts.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             pnlHamandCheese.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -653,23 +653,23 @@
             label2.TabIndex = 21;
             label2.Text = "Product ";
             // 
-            // panel1
+            // flowLayoutPanelProducts
             // 
-            panel1.Controls.Add(lblPrice);
-            panel1.Controls.Add(btnCancel);
-            panel1.Controls.Add(btnSave);
-            panel1.Controls.Add(lblTotal);
-            panel1.Controls.Add(txtQuantity);
-            panel1.Controls.Add(label5);
-            panel1.Controls.Add(label4);
-            panel1.Controls.Add(label3);
-            panel1.Controls.Add(flowLayoutPanel1);
-            panel1.Controls.Add(label2);
-            panel1.Controls.Add(txtSearch);
-            panel1.Location = new Point(287, 123);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(655, 718);
-            panel1.TabIndex = 22;
+            flowLayoutPanelProducts.Controls.Add(lblPrice);
+            flowLayoutPanelProducts.Controls.Add(btnCancel);
+            flowLayoutPanelProducts.Controls.Add(btnSave);
+            flowLayoutPanelProducts.Controls.Add(lblTotal);
+            flowLayoutPanelProducts.Controls.Add(txtQuantity);
+            flowLayoutPanelProducts.Controls.Add(label5);
+            flowLayoutPanelProducts.Controls.Add(label4);
+            flowLayoutPanelProducts.Controls.Add(label3);
+            flowLayoutPanelProducts.Controls.Add(flowLayoutPanel1);
+            flowLayoutPanelProducts.Controls.Add(label2);
+            flowLayoutPanelProducts.Controls.Add(txtSearch);
+            flowLayoutPanelProducts.Location = new Point(287, 123);
+            flowLayoutPanelProducts.Name = "flowLayoutPanelProducts";
+            flowLayoutPanelProducts.Size = new Size(655, 718);
+            flowLayoutPanelProducts.TabIndex = 22;
             // 
             // lblPrice
             // 
@@ -756,6 +756,7 @@
             btnSave.TabIndex = 29;
             btnSave.TextAutoCenter = true;
             btnSave.TextOffset = new Point(0, 0);
+            btnSave.Click += btnSave_Click;
             // 
             // lblTotal
             // 
@@ -888,7 +889,6 @@
             label18.Size = new Size(45, 20);
             label18.TabIndex = 2;
             label18.Text = "50.00";
-            label18.Click += label18_Click;
             // 
             // label6
             // 
@@ -1952,7 +1952,6 @@
             label62.Size = new Size(42, 20);
             label62.TabIndex = 3;
             label62.Text = "Latte";
-            label62.Click += label62_Click;
             // 
             // label63
             // 
@@ -2426,7 +2425,6 @@
             label84.Size = new Size(93, 20);
             label84.TabIndex = 4;
             label84.Text = "Thai Milktea";
-            label84.Click += label84_Click;
             // 
             // label85
             // 
@@ -3033,7 +3031,6 @@
             pnlReceipt.Name = "pnlReceipt";
             pnlReceipt.Size = new Size(488, 718);
             pnlReceipt.TabIndex = 23;
-            pnlReceipt.Paint += pnlReceipt_Paint;
             // 
             // txtPaid
             // 
@@ -3181,24 +3178,24 @@
             dataGridViewReceipt.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridViewReceipt.BackgroundColor = Color.White;
             dataGridViewReceipt.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle3.BackColor = SystemColors.Control;
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle3.ForeColor = SystemColors.WindowText;
-            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
-            dataGridViewReceipt.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.BackColor = SystemColors.Control;
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle1.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dataGridViewReceipt.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dataGridViewReceipt.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridViewReceipt.Columns.AddRange(new DataGridViewColumn[] { Item, Quantity, Price, Total });
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle4.BackColor = SystemColors.Window;
-            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle4.ForeColor = SystemColors.ControlText;
-            dataGridViewCellStyle4.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle4.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.False;
-            dataGridViewReceipt.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle2.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dataGridViewReceipt.DefaultCellStyle = dataGridViewCellStyle2;
             dataGridViewReceipt.Location = new Point(20, 182);
             dataGridViewReceipt.Name = "dataGridViewReceipt";
             dataGridViewReceipt.ReadOnly = true;
@@ -3320,21 +3317,22 @@
             BackColor = Color.FromArgb(237, 224, 212);
             ClientSize = new Size(1482, 853);
             Controls.Add(pnlReceipt);
-            Controls.Add(panel1);
+            Controls.Add(flowLayoutPanelProducts);
             Controls.Add(label1);
             Controls.Add(panel11);
             Controls.Add(panel10);
             Name = "POS";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "POS";
+            Load += POS_Load;
             panel10.ResumeLayout(false);
             panel10.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             panel11.ResumeLayout(false);
             panel11.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
+            flowLayoutPanelProducts.ResumeLayout(false);
+            flowLayoutPanelProducts.PerformLayout();
             flowLayoutPanel1.ResumeLayout(false);
             pnlHamandCheese.ResumeLayout(false);
             pnlHamandCheese.PerformLayout();
@@ -3509,7 +3507,7 @@
         private Label label1;
         private SATATextBox txtSearch;
         private Label label2;
-        private Panel panel1;
+        private Panel flowLayoutPanelProducts;
         private FrameworkTest.SATAButton sataButton6;
         private FlowLayoutPanel flowLayoutPanel1;
         private Panel pnlReceipt;
