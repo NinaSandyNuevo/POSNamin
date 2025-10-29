@@ -32,10 +32,10 @@ namespace EventDriven.Sales.App.Forms
 
         private void AdjustDataGridView()
         {
-            int topPosition = 460; 
-            int leftPosition = 340; 
-            int rightMargin = 30; 
-            int bottomMargin = 30; 
+            int topPosition = 460;
+            int leftPosition = 340;
+            int rightMargin = 30;
+            int bottomMargin = 30;
 
             dgridLowStock.Location = new Point(leftPosition, topPosition);
             dgridLowStock.Width = this.ClientSize.Width - leftPosition - rightMargin;
@@ -77,6 +77,20 @@ namespace EventDriven.Sales.App.Forms
             {
                 MessageBox.Show("Error loading dashboard: " + ex.Message);
             }
+        }
+
+        private void sataButton4_Click(object sender, EventArgs e)
+        {
+            SalesReport salesReport = new SalesReport();
+            salesReport.Show();
+            this.Hide();
+        }
+
+        private void sataButton5_Click(object sender, EventArgs e)
+        {
+            StockReport stockReport = new StockReport();
+            stockReport.Show();
+            this.Hide();
         }
     }
 }

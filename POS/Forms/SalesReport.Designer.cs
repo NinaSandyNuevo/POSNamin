@@ -58,7 +58,6 @@
             btnDelete = new FrameworkTest.SATAButton();
             btnUpdate = new FrameworkTest.SATAButton();
             sataButton8 = new FrameworkTest.SATAButton();
-            cuiButtonGroup1 = new CuoreUI.Controls.cuiButtonGroup();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             panel2.SuspendLayout();
@@ -123,6 +122,7 @@
             sataButton6.TabIndex = 15;
             sataButton6.TextAutoCenter = false;
             sataButton6.TextOffset = new Point(0, 0);
+            sataButton6.Click += sataButton6_Click;
             // 
             // sataButton5
             // 
@@ -162,6 +162,7 @@
             sataButton5.TabIndex = 15;
             sataButton5.TextAutoCenter = false;
             sataButton5.TextOffset = new Point(0, 0);
+            sataButton5.Click += sataButton5_Click;
             // 
             // sataButton4
             // 
@@ -279,6 +280,7 @@
             sataButton1.TabIndex = 15;
             sataButton1.TextAutoCenter = false;
             sataButton1.TextOffset = new Point(0, 0);
+            sataButton1.Click += sataButton1_Click;
             // 
             // btnLogin
             // 
@@ -318,6 +320,7 @@
             btnLogin.TabIndex = 15;
             btnLogin.TextAutoCenter = false;
             btnLogin.TextOffset = new Point(0, 0);
+            btnLogin.Click += btnLogin_Click;
             // 
             // label6
             // 
@@ -327,7 +330,7 @@
             label6.ForeColor = Color.WhiteSmoke;
             label6.Location = new Point(135, 34);
             label6.Name = "label6";
-            label6.Size = new Size(64, 32);
+            label6.Size = new Size(82, 41);
             label6.TabIndex = 5;
             label6.Text = "Pour\r\n";
             // 
@@ -339,7 +342,7 @@
             label7.ForeColor = Color.WhiteSmoke;
             label7.Location = new Point(135, 56);
             label7.Name = "label7";
-            label7.Size = new Size(71, 32);
+            label7.Size = new Size(89, 41);
             label7.TabIndex = 6;
             label7.Text = "Mate";
             // 
@@ -374,7 +377,7 @@
             label10.ForeColor = Color.WhiteSmoke;
             label10.Location = new Point(1065, 30);
             label10.Name = "label10";
-            label10.Size = new Size(69, 25);
+            label10.Size = new Size(85, 32);
             label10.TabIndex = 2;
             label10.Text = "Admin";
             // 
@@ -386,7 +389,7 @@
             label2.ForeColor = Color.WhiteSmoke;
             label2.Location = new Point(10, 23);
             label2.Name = "label2";
-            label2.Size = new Size(188, 41);
+            label2.Size = new Size(231, 50);
             label2.TabIndex = 2;
             label2.Text = "Sales Report";
             // 
@@ -407,6 +410,7 @@
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Location = new Point(298, 243);
             dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(715, 505);
             dataGridView1.TabIndex = 6;
             // 
@@ -463,7 +467,6 @@
             sataButton2.TabIndex = 15;
             sataButton2.TextAutoCenter = true;
             sataButton2.TextOffset = new Point(0, 0);
-            sataButton2.Click += sataButton2_Click;
             // 
             // label11
             // 
@@ -473,7 +476,7 @@
             label11.ForeColor = Color.FromArgb(119, 71, 47);
             label11.Location = new Point(188, 218);
             label11.Name = "label11";
-            label11.Size = new Size(142, 25);
+            label11.Size = new Size(179, 32);
             label11.TabIndex = 2;
             label11.Text = "<Receipt No.:>";
             // 
@@ -485,7 +488,7 @@
             label5.ForeColor = Color.FromArgb(119, 71, 47);
             label5.Location = new Point(28, 218);
             label5.Name = "label5";
-            label5.Size = new Size(116, 25);
+            label5.Size = new Size(145, 32);
             label5.TabIndex = 2;
             label5.Text = "Receipt No.:";
             // 
@@ -497,7 +500,7 @@
             label9.ForeColor = Color.FromArgb(119, 71, 47);
             label9.Location = new Point(188, 178);
             label9.Name = "label9";
-            label9.Size = new Size(79, 25);
+            label9.Size = new Size(100, 32);
             label9.TabIndex = 2;
             label9.Text = "<Date>";
             // 
@@ -509,7 +512,7 @@
             label4.ForeColor = Color.FromArgb(119, 71, 47);
             label4.Location = new Point(28, 178);
             label4.Name = "label4";
-            label4.Size = new Size(58, 25);
+            label4.Size = new Size(72, 32);
             label4.TabIndex = 2;
             label4.Text = "Date:";
             // 
@@ -521,7 +524,7 @@
             label8.ForeColor = Color.FromArgb(119, 71, 47);
             label8.Location = new Point(188, 137);
             label8.Name = "label8";
-            label8.Size = new Size(139, 25);
+            label8.Size = new Size(177, 32);
             label8.TabIndex = 2;
             label8.Text = "<Store Name>";
             // 
@@ -533,7 +536,7 @@
             label3.ForeColor = Color.FromArgb(119, 71, 47);
             label3.Location = new Point(28, 137);
             label3.Name = "label3";
-            label3.Size = new Size(118, 25);
+            label3.Size = new Size(149, 32);
             label3.TabIndex = 2;
             label3.Text = "Store Name:";
             // 
@@ -545,7 +548,7 @@
             label1.ForeColor = Color.FromArgb(119, 71, 47);
             label1.Location = new Point(113, 45);
             label1.Name = "label1";
-            label1.Size = new Size(119, 41);
+            label1.Size = new Size(146, 50);
             label1.TabIndex = 2;
             label1.Text = "Receipt";
             // 
@@ -605,7 +608,7 @@
             txtSearch.PasswordChar = false;
             txtSearch.PlaceholderColor = Color.Silver;
             txtSearch.PlaceholderText = "";
-            txtSearch.Size = new Size(307, 43);
+            txtSearch.Size = new Size(307, 48);
             txtSearch.TabIndex = 29;
             txtSearch.Texts = "";
             txtSearch.UnderlinedStyle = false;
@@ -762,48 +765,11 @@
             sataButton8.TextAutoCenter = true;
             sataButton8.TextOffset = new Point(0, 0);
             // 
-            // cuiButtonGroup1
-            // 
-            cuiButtonGroup1.Checked = false;
-            cuiButtonGroup1.CheckedBackground = Color.FromArgb(255, 106, 0);
-            cuiButtonGroup1.CheckedForeColor = Color.White;
-            cuiButtonGroup1.CheckedImageTint = Color.White;
-            cuiButtonGroup1.CheckedOutline = Color.FromArgb(255, 106, 0);
-            cuiButtonGroup1.Content = "Your text here!";
-            cuiButtonGroup1.Font = new Font("Microsoft Sans Serif", 9.75F);
-            cuiButtonGroup1.ForeColor = Color.Black;
-            cuiButtonGroup1.Group = 0;
-            cuiButtonGroup1.HoverBackground = Color.White;
-            cuiButtonGroup1.HoverForeColor = Color.Black;
-            cuiButtonGroup1.HoverImageTint = Color.White;
-            cuiButtonGroup1.HoverOutline = Color.FromArgb(32, 128, 128, 128);
-            cuiButtonGroup1.Image = null;
-            cuiButtonGroup1.ImageAutoCenter = true;
-            cuiButtonGroup1.ImageExpand = new Point(0, 0);
-            cuiButtonGroup1.ImageOffset = new Point(0, 0);
-            cuiButtonGroup1.Location = new Point(426, 213);
-            cuiButtonGroup1.Name = "cuiButtonGroup1";
-            cuiButtonGroup1.NormalBackground = Color.White;
-            cuiButtonGroup1.NormalForeColor = Color.Black;
-            cuiButtonGroup1.NormalImageTint = Color.White;
-            cuiButtonGroup1.NormalOutline = Color.FromArgb(64, 128, 128, 128);
-            cuiButtonGroup1.OutlineThickness = 1F;
-            cuiButtonGroup1.PressedBackground = Color.WhiteSmoke;
-            cuiButtonGroup1.PressedForeColor = Color.FromArgb(32, 32, 32);
-            cuiButtonGroup1.PressedImageTint = Color.White;
-            cuiButtonGroup1.PressedOutline = Color.FromArgb(64, 128, 128, 128);
-            cuiButtonGroup1.Rounding = new Padding(8);
-            cuiButtonGroup1.Size = new Size(153, 45);
-            cuiButtonGroup1.TabIndex = 34;
-            cuiButtonGroup1.TextAlignment = StringAlignment.Center;
-            cuiButtonGroup1.TextOffset = new Point(0, 0);
-            // 
             // SalesReport
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.FromArgb(237, 224, 212);
             ClientSize = new Size(1440, 796);
-            Controls.Add(cuiButtonGroup1);
             Controls.Add(sataButton8);
             Controls.Add(sataButton7);
             Controls.Add(btnDelete);
@@ -863,6 +829,5 @@
         private FrameworkTest.SATAButton btnDelete;
         private FrameworkTest.SATAButton btnUpdate;
         private FrameworkTest.SATAButton sataButton8;
-        private CuoreUI.Controls.cuiButtonGroup cuiButtonGroup1;
     }
 }
