@@ -1,7 +1,7 @@
 ﻿CREATE TABLE [dbo].[Product]
 (
     [ProductId] VARCHAR(20) NOT NULL PRIMARY KEY,
-    [ProductName] VARCHAR(30) NULL,
+    [ProductName] VARCHAR(100) NULL,
     [Category] VARCHAR(30) NULL,
     [Supplier] VARCHAR(50) NULL,
     [Quantity] INT NULL,
