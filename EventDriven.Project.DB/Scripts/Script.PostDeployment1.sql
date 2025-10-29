@@ -7,66 +7,69 @@ VALUES
 ('Jose', 'Mannuel', 'Cashier');
 GO
 
-    -- 50 Records --
+-- 50 Records --
 INSERT INTO [dbo].[Product] (ProductId, ProductName, Category, Supplier, Quantity, Amount)
 VALUES
--- COFFEE (20)
-('A83F1B', 'Kopi Arabica', 'Coffee', 'Brew & Beans Co.', 10, 150.00),
-('F2B9C3', 'Kopi Robusta', 'Coffee', 'Brew & Beans Co.', 20, 120.00),
-('1E7C5A', 'Espresso', 'Coffee', 'Brew & Beans Co.', 15, 200.00),
-('4A1C6E', 'Cappuccino', 'Coffee', 'Brew & Beans Co.', 25, 250.00),
-('8D2B3F', 'Latte', 'Coffee', 'Brew & Beans Co.', 30, 300.00),
-('2A7F8B', 'Macchiato', 'Coffee', 'Brew & Beans Co.', 10, 220.00),
-('5F8E9A', 'Mocha', 'Coffee', 'Brew & Beans Co.', 18, 280.00),
-('7B1C3D', 'Americano', 'Coffee', 'Brew & Beans Co.', 12, 180.00),
-('C2D4E6', 'Flat White', 'Coffee', 'Brew & Beans Co.', 14, 230.00),
-('6E4B2F', 'Cold Brew', 'Coffee', 'Brew & Beans Co.', 16, 260.00),
-('9A3F7B', 'Affogato', 'Coffee', 'Brew & Beans Co.', 9, 270.00),
-('3B8E1C', 'Café au Lait', 'Coffee', 'Brew & Beans Co.', 11, 240.00),
-('1D4C2A', 'Iced Latte', 'Coffee', 'Brew & Beans Co.', 22, 280.00),
-('8E2F3B', 'Iced Mocha', 'Coffee', 'Brew & Beans Co.', 19, 290.00),
-('2B9E4A', 'Iced Americano', 'Coffee', 'Brew & Beans Co.', 21, 260.00),
-('4F7D9C', 'Nitro Cold Brew', 'Coffee', 'Brew & Beans Co.', 6, 400.00),
-('7E6A3B', 'Vanilla Latte', 'Coffee', 'Brew & Beans Co.', 18, 300.00),
-('6C3B8E', 'Caramel Macchiato', 'Coffee', 'Brew & Beans Co.', 16, 320.00),
-('9F1A5B', 'Hazelnut Coffee', 'Coffee', 'Brew & Beans Co.', 12, 280.00),
-('5E2D7A', 'Decaf Coffee', 'Coffee', 'Brew & Beans Co.', 20, 250.00),
 
--- MILK TEA (15)
-('AB12C3', 'Classic Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 20, 120.00),
-('D4E5F6', 'Wintermelon Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 25, 130.00),
-('7C8B9A', 'Okinawa Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 22, 140.00),
-('6B7D8C', 'Hokkaido Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 18, 145.00),
-('8F9E0D', 'Taro Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 16, 150.00),
-('0A1B2C', 'Matcha Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 14, 155.00),
-('3D4E5F', 'Chocolate Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 19, 160.00),
-('1A2B3C', 'Brown Sugar Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 21, 165.00),
-('4C5D6E', 'Thai Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 17, 150.00),
-('9F8E7D', 'Strawberry Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 15, 155.00),
-('2E3F4G', 'Cheesecake Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 12, 170.00),
-('5H6I7J', 'Oreo Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 13, 175.00),
-('8K9L0M', 'Caramel Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 18, 160.00),
-('1N2O3P', 'Honey Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 20, 150.00),
-('4Q5R6S', 'Coffee Milk Tea', 'Milk Tea', 'Milky Swirl Corp.', 15, 170.00),
+-- CORE INTERNAL COMPONENTS (10)
+('C001', 'Central Processing Unit (CPU)', 'Core Internal Component', 'TechCore Supplies', 10, 15000.00),
+('C002', 'Motherboard', 'Core Internal Component', 'TechCore Supplies', 8, 12000.00),
+('C003', 'Random Access Memory (RAM)', 'Core Internal Component', 'TechCore Supplies', 15, 4500.00),
+('C004', 'Power Supply Unit (PSU)', 'Core Internal Component', 'TechCore Supplies', 12, 3500.00),
+('C005', 'Graphics Processing Unit (GPU)', 'Core Internal Component', 'TechCore Supplies', 6, 25000.00),
+('C006', 'Hard Disk Drive (HDD)', 'Core Internal Component', 'TechCore Supplies', 20, 3000.00),
+('C007', 'Solid State Drive (SSD)', 'Core Internal Component', 'TechCore Supplies', 25, 4500.00),
+('C008', 'Central Heat Sink', 'Core Internal Component', 'TechCore Supplies', 18, 1200.00),
+('C009', 'Cooling Fan', 'Core Internal Component', 'TechCore Supplies', 30, 800.00),
+('C010', 'CPU Socket', 'Core Internal Component', 'TechCore Supplies', 10, 700.00),
 
--- FOOD (15)
-('Z1X2C3', 'Ham and Cheese Sandwich', 'Food', 'SnackHub Foods', 25, 90.00),
-('V4B5N6', 'Tuna Sandwich', 'Food', 'SnackHub Foods', 20, 95.00),
-('M7J8K9', 'Clubhouse Sandwich', 'Food', 'SnackHub Foods', 15, 120.00),
-('L0P1O2', 'Chicken Burger', 'Food', 'SnackHub Foods', 30, 130.00),
-('Q3W4E5', 'Beef Burger', 'Food', 'SnackHub Foods', 28, 150.00),
-('R6T7Y8', 'Fries', 'Food', 'SnackHub Foods', 40, 80.00),
-('U9I0O1', 'Cheesy Fries', 'Food', 'SnackHub Foods', 35, 90.00),
-('P2A3S4', 'Onion Rings', 'Food', 'SnackHub Foods', 25, 85.00),
-('D5F6G7', 'Chicken Nuggets', 'Food', 'SnackHub Foods', 22, 110.00),
-('H8J9K0', 'Waffles', 'Food', 'SnackHub Foods', 20, 100.00),
-('L1Z2X3', 'Pancakes', 'Food', 'SnackHub Foods', 18, 105.00),
-('C4V5B6', 'Spaghetti', 'Food', 'SnackHub Foods', 15, 120.00),
-('N7M8Q9', 'Carbonara', 'Food', 'SnackHub Foods', 12, 130.00),
-('W0E1R2', 'Baked Mac', 'Food', 'SnackHub Foods', 10, 140.00),
-('T3Y4U5', 'Hotdog Sandwich', 'Food', 'SnackHub Foods', 30, 85.00);
-GO
+-- INPUT DEVICES (10)
+('I011', 'Keyboard', 'Input Device', 'InputX Electronics', 25, 800.00),
+('I012', 'Mouse', 'Input Device', 'InputX Electronics', 30, 600.00),
+('I013', 'Microphone', 'Input Device', 'InputX Electronics', 20, 1000.00),
+('I014', 'Scanner', 'Input Device', 'InputX Electronics', 10, 4500.00),
+('I015', 'Webcam', 'Input Device', 'InputX Electronics', 18, 1500.00),
+('I016', 'Joystick', 'Input Device', 'InputX Electronics', 8, 2000.00),
+('I017', 'Graphics Tablet', 'Input Device', 'InputX Electronics', 6, 7000.00),
+('I018', 'Barcode Reader', 'Input Device', 'InputX Electronics', 12, 1800.00),
+('I019', 'Touchscreen', 'Input Device', 'InputX Electronics', 7, 12000.00),
+('I020', 'Game Controller', 'Input Device', 'InputX Electronics', 10, 2500.00),
 
-INSERT INTO [dbo].[ProductDetails] (ProductId, Category, Supplier, Name)
-VALUES ('A83F1B', 'Coffee', 'Brew & Beans Co.', 'Kopi');
+-- OUTPUT DEVICES (5)
+('O021', 'Monitor', 'Output Device', 'OutputPro Tech', 15, 8000.00),
+('O022', 'Printer', 'Output Device', 'OutputPro Tech', 10, 6000.00),
+('O023', 'Speaker', 'Output Device', 'OutputPro Tech', 25, 2000.00),
+('O024', 'Headphones', 'Output Device', 'OutputPro Tech', 20, 1500.00),
+('O025', 'Projector', 'Output Device', 'OutputPro Tech', 5, 15000.00),
+
+-- STORAGE AND EXPANSION COMPONENTS (10)
+('S026', 'Optical Drive (CD/DVD/Blu-ray)', 'Storage & Expansion', 'CompParts Hub', 10, 2500.00),
+('S027', 'Memory Card Reader', 'Storage & Expansion', 'CompParts Hub', 15, 1200.00),
+('S028', 'USB Flash Drive', 'Storage & Expansion', 'CompParts Hub', 30, 600.00),
+('S029', 'Network Interface Card (NIC)', 'Storage & Expansion', 'CompParts Hub', 12, 1800.00),
+('S030', 'Sound Card', 'Storage & Expansion', 'CompParts Hub', 8, 2500.00),
+('S031', 'Expansion Slot (PCI/PCIe)', 'Storage & Expansion', 'CompParts Hub', 10, 900.00),
+('S032', 'CMOS Battery', 'Storage & Expansion', 'CompParts Hub', 20, 300.00),
+('S033', 'BIOS/UEFI Chip', 'Storage & Expansion', 'CompParts Hub', 6, 1200.00),
+('S034', 'SATA Cable', 'Storage & Expansion', 'CompParts Hub', 25, 250.00),
+('S035', 'NVMe Connector', 'Storage & Expansion', 'CompParts Hub', 15, 800.00),
+
+-- PERIPHERAL AND CONNECTIVITY COMPONENTS (10)
+('P036', 'USB Port', 'Peripheral & Connectivity', 'LinkWare Tech', 20, 500.00),
+('P037', 'HDMI Port', 'Peripheral & Connectivity', 'LinkWare Tech', 15, 800.00),
+('P038', 'Ethernet Port', 'Peripheral & Connectivity', 'LinkWare Tech', 12, 700.00),
+('P039', 'VGA Port', 'Peripheral & Connectivity', 'LinkWare Tech', 10, 600.00),
+('P040', 'Audio Jack', 'Peripheral & Connectivity', 'LinkWare Tech', 25, 300.00),
+('P041', 'Power Connector', 'Peripheral & Connectivity', 'LinkWare Tech', 18, 400.00),
+('P042', 'Bluetooth Adapter', 'Peripheral & Connectivity', 'LinkWare Tech', 14, 900.00),
+('P043', 'Wi-Fi Adapter', 'Peripheral & Connectivity', 'LinkWare Tech', 16, 1200.00),
+('P044', 'Docking Station', 'Peripheral & Connectivity', 'LinkWare Tech', 8, 3500.00),
+('P045', 'External Hard Drive', 'Peripheral & Connectivity', 'LinkWare Tech', 10, 6000.00),
+
+-- CASING AND STRUCTURAL COMPONENTS (5)
+('C046', 'Computer Case / Chassis', 'Casing & Structural', 'BuildPro Hardware', 10, 5000.00),
+('C047', 'Side Panel', 'Casing & Structural', 'BuildPro Hardware', 12, 1200.00),
+('C048', 'Dust Filter', 'Casing & Structural', 'BuildPro Hardware', 20, 400.00),
+('C049', 'Front Panel (Power button, LEDs, ports)', 'Casing & Structural', 'BuildPro Hardware', 10, 800.00),
+('C050', 'Motherboard Standoffs', 'Casing & Structural', 'BuildPro Hardware', 25, 200.00);
 GO

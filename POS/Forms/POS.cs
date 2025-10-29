@@ -21,9 +21,9 @@ namespace EventDriven.Sales.App.Forms
         }
         private void POS_Load(object sender, EventArgs e)
         {
-           
+
         }
-       
+
         private void sataButton11_Click(object sender, EventArgs e)
         {
             Cashier cash = new Cashier();
@@ -39,7 +39,22 @@ namespace EventDriven.Sales.App.Forms
 
         private void btnSave_Click(object sender, EventArgs e)
         {
-            
+
+        }
+
+        private void pictureBox34_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel16_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
