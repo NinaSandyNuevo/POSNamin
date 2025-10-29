@@ -30,6 +30,7 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             sataEllipseControl1 = new SATAUiFramework.Controls.SATAEllipseControl();
             panel1 = new Panel();
             sataButton6 = new FrameworkTest.SATAButton();
@@ -46,7 +47,6 @@
             label10 = new Label();
             label2 = new Label();
             pictureBox6 = new PictureBox();
-            pictureBox5 = new PictureBox();
             panel4 = new Panel();
             lblTotalIventory = new Label();
             panel7 = new Panel();
@@ -68,7 +68,6 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             panel4.SuspendLayout();
             panel7.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -385,7 +384,6 @@
             panel2.Controls.Add(label10);
             panel2.Controls.Add(label2);
             panel2.Controls.Add(pictureBox6);
-            panel2.Controls.Add(pictureBox5);
             panel2.Dock = DockStyle.Top;
             panel2.Location = new Point(252, 0);
             panel2.Margin = new Padding(3, 4, 3, 4);
@@ -439,18 +437,6 @@
             pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox6.TabIndex = 10;
             pictureBox6.TabStop = false;
-            // 
-            // pictureBox5
-            // 
-            pictureBox5.BackColor = Color.FromArgb(119, 78, 47);
-            pictureBox5.Image = Properties.Resources.person_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24;
-            pictureBox5.Location = new Point(1159, 31);
-            pictureBox5.Margin = new Padding(3, 4, 3, 4);
-            pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(66, 55);
-            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox5.TabIndex = 7;
-            pictureBox5.TabStop = false;
             // 
             // panel4
             // 
@@ -649,7 +635,6 @@
             // dgridLowStock
             // 
             dgridLowStock.AllowUserToAddRows = false;
-            dgridLowStock.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgridLowStock.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgridLowStock.BackgroundColor = Color.FromArgb(237, 224, 212);
             dgridLowStock.BorderStyle = BorderStyle.None;
@@ -670,13 +655,22 @@
             dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
             dgridLowStock.DefaultCellStyle = dataGridViewCellStyle2;
-            dgridLowStock.Location = new Point(531, 532);
+            dgridLowStock.Dock = DockStyle.Bottom;
+            dgridLowStock.Location = new Point(252, 536);
             dgridLowStock.Name = "dgridLowStock";
             dgridLowStock.ReadOnly = true;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.White;
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle3.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dgridLowStock.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
             dgridLowStock.RowHeadersVisible = false;
             dgridLowStock.RowHeadersWidth = 51;
             dgridLowStock.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgridLowStock.Size = new Size(668, 252);
+            dgridLowStock.Size = new Size(1188, 260);
             dgridLowStock.TabIndex = 17;
             // 
             // Dashboard
@@ -700,7 +694,6 @@
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             panel4.ResumeLayout(false);
             panel4.PerformLayout();
             panel7.ResumeLayout(false);
@@ -739,7 +732,6 @@
         private DataGridViewTextBoxColumn dataGridViewTextBoxColumn4;
         private DataGridViewTextBoxColumn dataGridViewTextBoxColumn1;
         private DataGridViewTextBoxColumn dataGridViewTextBoxColumn2;
-        private PictureBox pictureBox5;
         private Label label10;
         public Panel panel3;
         private Panel panel6;

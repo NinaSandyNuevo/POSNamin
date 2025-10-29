@@ -14,6 +14,39 @@ namespace EventDriven.Sales.App.Forms
             InitializeComponent();
             productController = new ProductController();
             LoadDashboardData();
+
+            this.Load += AdjustDataGridViewOnLoad;
+            this.Resize += AdjustDataGridViewOnResize;
+
+        }
+
+        private void AdjustDataGridViewOnLoad(object sender, EventArgs e)
+        {
+            AdjustDataGridView();
+        }
+
+        private void AdjustDataGridViewOnResize(object sender, EventArgs e)
+        {
+            AdjustDataGridView();
+        }
+
+        private void AdjustDataGridView()
+        {
+            int topPosition = 460; 
+            int leftPosition = 340; 
+            int rightMargin = 30; 
+            int bottomMargin = 30; 
+
+            dgridLowStock.Location = new Point(leftPosition, topPosition);
+            dgridLowStock.Width = this.ClientSize.Width - leftPosition - rightMargin;
+            dgridLowStock.Height = this.ClientSize.Height - topPosition - bottomMargin;
+        }
+        public void ExpandColumns(DataGridView source, bool sizable = true)
+        {
+            foreach (DataGridViewColumn col in source.Columns)
+            {
+                col.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            }
         }
 
         private void sataButton1_Click(object sender, EventArgs e)
@@ -38,7 +71,6 @@ namespace EventDriven.Sales.App.Forms
 
                 var lowStock = productController.GetLowStockProducts(10);
                 dgridLowStock.DataSource = lowStock;
-
                 lblLowStock.Text = lowStock.Count.ToString();
             }
             catch (Exception ex)

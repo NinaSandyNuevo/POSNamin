@@ -15,6 +15,31 @@ namespace EventDriven.Sales.App.Forms
         {
             InitializeComponent();
             productController = new ProductController();
+
+            this.Load += AdjustDataGridViewOnLoad;
+            this.Resize += AdjustDataGridViewOnResize;
+        }
+
+        private void AdjustDataGridViewOnLoad(object sender, EventArgs e)
+        {
+            AdjustDataGridView();
+        }
+
+        private void AdjustDataGridViewOnResize(object sender, EventArgs e)
+        {
+            AdjustDataGridView();
+        }
+
+        private void AdjustDataGridView()
+        {
+            int topPosition = 440; 
+            int leftPosition = 385;
+            int rightMargin = 20; 
+            int bottomMargin = 40; 
+
+            dgridProducts.Location = new Point(leftPosition, topPosition);
+            dgridProducts.Width = this.ClientSize.Width - leftPosition - rightMargin;
+            dgridProducts.Height = this.ClientSize.Height - topPosition - bottomMargin;
         }
 
         private void ProductMaintenance_Load_1(object sender, EventArgs e)
@@ -49,18 +74,10 @@ namespace EventDriven.Sales.App.Forms
 
         public void ExpandColumns(DataGridView source, bool sizable = true)
         {
+            // Set all columns to Fill mode to use full width
             foreach (DataGridViewColumn col in source.Columns)
             {
-                col.AutoSizeMode = DataGridViewAutoSizeColumnMode.AllCells;
-            }
-
-            if (!sizable) return;
-
-            for (int i = 0; i < source.Columns.Count; i++)
-            {
-                int colWidth = source.Columns[i].Width;
-                source.Columns[i].AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-                source.Columns[i].Width = colWidth;
+                col.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
             }
         }
 
