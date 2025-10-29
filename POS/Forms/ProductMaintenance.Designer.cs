@@ -343,7 +343,7 @@
             label6.ForeColor = Color.WhiteSmoke;
             label6.Location = new Point(135, 34);
             label6.Name = "label6";
-            label6.Size = new Size(82, 41);
+            label6.Size = new Size(64, 32);
             label6.TabIndex = 5;
             label6.Text = "Pour\r\n";
             // 
@@ -355,7 +355,7 @@
             label7.ForeColor = Color.WhiteSmoke;
             label7.Location = new Point(135, 56);
             label7.Name = "label7";
-            label7.Size = new Size(89, 41);
+            label7.Size = new Size(71, 32);
             label7.TabIndex = 6;
             label7.Text = "Mate";
             // 
@@ -390,7 +390,7 @@
             label10.ForeColor = Color.WhiteSmoke;
             label10.Location = new Point(1065, 30);
             label10.Name = "label10";
-            label10.Size = new Size(85, 32);
+            label10.Size = new Size(69, 25);
             label10.TabIndex = 2;
             label10.Text = "Admin";
             // 
@@ -402,7 +402,7 @@
             label2.ForeColor = Color.WhiteSmoke;
             label2.Location = new Point(10, 23);
             label2.Name = "label2";
-            label2.Size = new Size(382, 50);
+            label2.Size = new Size(313, 41);
             label2.TabIndex = 2;
             label2.Text = "Product Maintenance";
             // 
@@ -435,7 +435,7 @@
             txtSearch.PasswordChar = false;
             txtSearch.PlaceholderColor = Color.Silver;
             txtSearch.PlaceholderText = "";
-            txtSearch.Size = new Size(307, 48);
+            txtSearch.Size = new Size(307, 43);
             txtSearch.TabIndex = 11;
             txtSearch.Texts = "";
             txtSearch.UnderlinedStyle = false;
@@ -521,7 +521,6 @@
             // dgridProducts
             // 
             dgridProducts.AllowUserToAddRows = false;
-            dgridProducts.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgridProducts.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgridProducts.BackgroundColor = Color.FromArgb(237, 224, 212);
             dgridProducts.BorderStyle = BorderStyle.None;
@@ -542,7 +541,8 @@
             dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
             dgridProducts.DefaultCellStyle = dataGridViewCellStyle2;
-            dgridProducts.Location = new Point(480, 462);
+            dgridProducts.Dock = DockStyle.Bottom;
+            dgridProducts.Location = new Point(252, 497);
             dgridProducts.Name = "dgridProducts";
             dgridProducts.ReadOnly = true;
             dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
@@ -556,7 +556,7 @@
             dgridProducts.RowHeadersVisible = false;
             dgridProducts.RowHeadersWidth = 51;
             dgridProducts.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgridProducts.Size = new Size(736, 390);
+            dgridProducts.Size = new Size(1188, 299);
             dgridProducts.TabIndex = 16;
             // 
             // txtProductID
@@ -577,7 +577,7 @@
             txtProductID.PasswordChar = false;
             txtProductID.PlaceholderColor = Color.Silver;
             txtProductID.PlaceholderText = "";
-            txtProductID.Size = new Size(295, 48);
+            txtProductID.Size = new Size(295, 43);
             txtProductID.TabIndex = 17;
             txtProductID.Texts = "";
             txtProductID.UnderlinedStyle = false;
@@ -600,7 +600,7 @@
             txtProductName.PasswordChar = false;
             txtProductName.PlaceholderColor = Color.Silver;
             txtProductName.PlaceholderText = "";
-            txtProductName.Size = new Size(295, 48);
+            txtProductName.Size = new Size(295, 43);
             txtProductName.TabIndex = 17;
             txtProductName.Texts = "";
             txtProductName.UnderlinedStyle = false;
@@ -623,7 +623,7 @@
             txtQuantity.PasswordChar = false;
             txtQuantity.PlaceholderColor = Color.Silver;
             txtQuantity.PlaceholderText = "";
-            txtQuantity.Size = new Size(295, 48);
+            txtQuantity.Size = new Size(295, 43);
             txtQuantity.TabIndex = 17;
             txtQuantity.Texts = "";
             txtQuantity.UnderlinedStyle = false;
@@ -646,7 +646,7 @@
             txtAmount.PasswordChar = false;
             txtAmount.PlaceholderColor = Color.Silver;
             txtAmount.PlaceholderText = "";
-            txtAmount.Size = new Size(295, 48);
+            txtAmount.Size = new Size(295, 43);
             txtAmount.TabIndex = 17;
             txtAmount.Texts = "";
             txtAmount.UnderlinedStyle = false;
@@ -659,7 +659,7 @@
             label1.ForeColor = Color.FromArgb(119, 78, 47);
             label1.Location = new Point(40, 0);
             label1.Name = "label1";
-            label1.Size = new Size(130, 32);
+            label1.Size = new Size(104, 25);
             label1.TabIndex = 2;
             label1.Text = "Product ID";
             // 
@@ -671,7 +671,7 @@
             label3.ForeColor = Color.FromArgb(119, 78, 47);
             label3.Location = new Point(362, 0);
             label3.Name = "label3";
-            label3.Size = new Size(171, 32);
+            label3.Size = new Size(136, 25);
             label3.TabIndex = 2;
             label3.Text = "Product Name";
             // 
@@ -683,7 +683,7 @@
             label4.ForeColor = Color.FromArgb(119, 78, 47);
             label4.Location = new Point(362, 80);
             label4.Name = "label4";
-            label4.Size = new Size(201, 32);
+            label4.Size = new Size(159, 25);
             label4.TabIndex = 2;
             label4.Text = "Product Quantity";
             // 
@@ -695,7 +695,7 @@
             label5.ForeColor = Color.FromArgb(119, 78, 47);
             label5.Location = new Point(689, 80);
             label5.Name = "label5";
-            label5.Size = new Size(102, 32);
+            label5.Size = new Size(82, 25);
             label5.TabIndex = 2;
             label5.Text = "Amount";
             // 
@@ -873,7 +873,7 @@
             txtSupplier.PasswordChar = false;
             txtSupplier.PlaceholderColor = Color.Silver;
             txtSupplier.PlaceholderText = "";
-            txtSupplier.Size = new Size(295, 48);
+            txtSupplier.Size = new Size(295, 43);
             txtSupplier.TabIndex = 25;
             txtSupplier.Texts = "";
             txtSupplier.UnderlinedStyle = false;
@@ -886,7 +886,7 @@
             label8.ForeColor = Color.FromArgb(119, 78, 47);
             label8.Location = new Point(36, 80);
             label8.Name = "label8";
-            label8.Size = new Size(103, 32);
+            label8.Size = new Size(82, 25);
             label8.TabIndex = 23;
             label8.Text = "Supplier";
             // 
@@ -898,7 +898,7 @@
             label9.ForeColor = Color.FromArgb(119, 78, 47);
             label9.Location = new Point(687, 0);
             label9.Name = "label9";
-            label9.Size = new Size(114, 32);
+            label9.Size = new Size(91, 25);
             label9.TabIndex = 24;
             label9.Text = "Category";
             label9.TextAlign = ContentAlignment.MiddleCenter;
@@ -921,7 +921,7 @@
             txtCategory.PasswordChar = false;
             txtCategory.PlaceholderColor = Color.Silver;
             txtCategory.PlaceholderText = "";
-            txtCategory.Size = new Size(295, 48);
+            txtCategory.Size = new Size(295, 43);
             txtCategory.TabIndex = 26;
             txtCategory.Texts = "";
             txtCategory.UnderlinedStyle = false;

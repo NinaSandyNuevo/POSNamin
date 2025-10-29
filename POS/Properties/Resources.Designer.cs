@@ -83,6 +83,26 @@ namespace EventDriven.Sales.App.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap add_80dp_B08968_FILL0_wght600_GRAD0_opsz48 {
+            get {
+                object obj = ResourceManager.GetObject("add_80dp_B08968_FILL0_wght600_GRAD0_opsz48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap add_80dp_F3F3F3_FILL0_wght600_GRAD0_opsz48 {
+            get {
+                object obj = ResourceManager.GetObject("add_80dp_F3F3F3_FILL0_wght600_GRAD0_opsz48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap arrow_cool_down_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24 {
             get {
                 object obj = ResourceManager.GetObject("arrow_cool_down_30dp_F6F8FA_FILL0_wght300_GRAD200_opsz24", resourceCulture);
