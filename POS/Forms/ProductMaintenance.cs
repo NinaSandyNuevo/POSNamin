@@ -32,10 +32,10 @@ namespace EventDriven.Sales.App.Forms
 
         private void AdjustDataGridView()
         {
-            int topPosition = 440; 
+            int topPosition = 440;
             int leftPosition = 385;
-            int rightMargin = 20; 
-            int bottomMargin = 40; 
+            int rightMargin = 20;
+            int bottomMargin = 40;
 
             dgridProducts.Location = new Point(leftPosition, topPosition);
             dgridProducts.Width = this.ClientSize.Width - leftPosition - rightMargin;
@@ -74,7 +74,6 @@ namespace EventDriven.Sales.App.Forms
 
         public void ExpandColumns(DataGridView source, bool sizable = true)
         {
-            // Set all columns to Fill mode to use full width
             foreach (DataGridViewColumn col in source.Columns)
             {
                 col.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
@@ -259,7 +258,7 @@ namespace EventDriven.Sales.App.Forms
         {
             try
             {
-                string keyword = txtSearch.Texts.Trim(); 
+                string keyword = txtSearch.Texts.Trim();
                 productList = productController.SearchProducts(keyword);
 
                 dgridProducts.DataSource = null;
@@ -283,6 +282,20 @@ namespace EventDriven.Sales.App.Forms
             }
 
             txtSearch.Texts = "";
+        }
+
+        private void sataButton4_Click(object sender, EventArgs e)
+        {
+            SalesReport salesReport = new SalesReport();
+            salesReport.Show();
+            this.Hide();
+        }
+
+        private void sataButton5_Click(object sender, EventArgs e)
+        {
+            StockReport stockReport = new StockReport();
+            stockReport.Show();
+            this.Hide();
         }
     }
 }

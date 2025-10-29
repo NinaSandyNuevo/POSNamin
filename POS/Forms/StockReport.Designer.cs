@@ -29,6 +29,9 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(StockReport));
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             panel1 = new Panel();
             sataButton6 = new FrameworkTest.SATAButton();
             sataButton5 = new FrameworkTest.SATAButton();
@@ -49,20 +52,20 @@
             pictureBox1 = new PictureBox();
             label1 = new Label();
             panel3 = new Panel();
-            label3 = new Label();
+            lblTotalSales = new Label();
             panel5 = new Panel();
             pictureBox3 = new PictureBox();
             label4 = new Label();
             panel6 = new Panel();
-            label5 = new Label();
+            lblLowStock = new Label();
             panel8 = new Panel();
             pictureBox4 = new PictureBox();
             label8 = new Label();
-            cuiCalendarDatePicker1 = new CuoreUI.Controls.cuiCalendarDatePicker();
-            cuiCalendarDatePicker2 = new CuoreUI.Controls.cuiCalendarDatePicker();
+            dtpStartDate = new CuoreUI.Controls.cuiCalendarDatePicker();
+            dtpEndDate = new CuoreUI.Controls.cuiCalendarDatePicker();
             label9 = new Label();
-            sataButton7 = new FrameworkTest.SATAButton();
-            dataGridView1 = new DataGridView();
+            btnExport = new FrameworkTest.SATAButton();
+            dGridStock = new DataGridView();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             panel2.SuspendLayout();
@@ -76,7 +79,7 @@
             panel6.SuspendLayout();
             panel8.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dGridStock).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -213,6 +216,7 @@
             sataButton4.TabIndex = 15;
             sataButton4.TextAutoCenter = false;
             sataButton4.TextOffset = new Point(0, 0);
+            sataButton4.Click += sataButton4_Click;
             // 
             // sataButton3
             // 
@@ -291,6 +295,7 @@
             sataButton1.TabIndex = 15;
             sataButton1.TextAutoCenter = false;
             sataButton1.TextOffset = new Point(0, 0);
+            sataButton1.Click += sataButton1_Click;
             // 
             // btnLogin
             // 
@@ -330,6 +335,7 @@
             btnLogin.TabIndex = 15;
             btnLogin.TextAutoCenter = false;
             btnLogin.TextOffset = new Point(0, 0);
+            btnLogin.Click += btnLogin_Click;
             // 
             // label6
             // 
@@ -339,7 +345,7 @@
             label6.ForeColor = Color.WhiteSmoke;
             label6.Location = new Point(135, 34);
             label6.Name = "label6";
-            label6.Size = new Size(64, 32);
+            label6.Size = new Size(82, 41);
             label6.TabIndex = 5;
             label6.Text = "Pour\r\n";
             // 
@@ -351,7 +357,7 @@
             label7.ForeColor = Color.WhiteSmoke;
             label7.Location = new Point(135, 56);
             label7.Name = "label7";
-            label7.Size = new Size(71, 32);
+            label7.Size = new Size(89, 41);
             label7.TabIndex = 6;
             label7.Text = "Mate";
             // 
@@ -386,7 +392,7 @@
             label10.ForeColor = Color.WhiteSmoke;
             label10.Location = new Point(1065, 30);
             label10.Name = "label10";
-            label10.Size = new Size(69, 25);
+            label10.Size = new Size(85, 32);
             label10.TabIndex = 2;
             label10.Text = "Admin";
             // 
@@ -398,7 +404,7 @@
             label2.ForeColor = Color.WhiteSmoke;
             label2.Location = new Point(10, 23);
             label2.Name = "label2";
-            label2.Size = new Size(193, 41);
+            label2.Size = new Size(236, 50);
             label2.TabIndex = 2;
             label2.Text = "Stock Report";
             // 
@@ -433,7 +439,7 @@
             lblTotalIventory.ForeColor = Color.FromArgb(119, 71, 47);
             lblTotalIventory.Location = new Point(76, 52);
             lblTotalIventory.Name = "lblTotalIventory";
-            lblTotalIventory.Size = new Size(45, 54);
+            lblTotalIventory.Size = new Size(57, 67);
             lblTotalIventory.TabIndex = 2;
             lblTotalIventory.Text = "0";
             lblTotalIventory.TextAlign = ContentAlignment.MiddleCenter;
@@ -467,7 +473,7 @@
             label1.ForeColor = Color.FromArgb(119, 71, 47);
             label1.Location = new Point(59, 19);
             label1.Name = "label1";
-            label1.Size = new Size(83, 32);
+            label1.Size = new Size(105, 41);
             label1.TabIndex = 2;
             label1.Text = "Stocks";
             // 
@@ -475,7 +481,7 @@
             // 
             panel3.BackColor = Color.WhiteSmoke;
             panel3.BorderStyle = BorderStyle.Fixed3D;
-            panel3.Controls.Add(label3);
+            panel3.Controls.Add(lblTotalSales);
             panel3.Controls.Add(panel5);
             panel3.Controls.Add(label4);
             panel3.Location = new Point(654, 126);
@@ -483,18 +489,18 @@
             panel3.Size = new Size(386, 135);
             panel3.TabIndex = 6;
             // 
-            // label3
+            // lblTotalSales
             // 
-            label3.AutoSize = true;
-            label3.BackColor = Color.Transparent;
-            label3.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
-            label3.ForeColor = Color.FromArgb(119, 71, 47);
-            label3.Location = new Point(76, 52);
-            label3.Name = "label3";
-            label3.Size = new Size(45, 54);
-            label3.TabIndex = 2;
-            label3.Text = "0";
-            label3.TextAlign = ContentAlignment.MiddleCenter;
+            lblTotalSales.AutoSize = true;
+            lblTotalSales.BackColor = Color.Transparent;
+            lblTotalSales.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
+            lblTotalSales.ForeColor = Color.FromArgb(119, 71, 47);
+            lblTotalSales.Location = new Point(76, 52);
+            lblTotalSales.Name = "lblTotalSales";
+            lblTotalSales.Size = new Size(57, 67);
+            lblTotalSales.TabIndex = 2;
+            lblTotalSales.Text = "0";
+            lblTotalSales.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // panel5
             // 
@@ -525,7 +531,7 @@
             label4.ForeColor = Color.FromArgb(119, 71, 47);
             label4.Location = new Point(38, 21);
             label4.Name = "label4";
-            label4.Size = new Size(129, 32);
+            label4.Size = new Size(162, 41);
             label4.TabIndex = 2;
             label4.Text = "Total Sales";
             // 
@@ -533,7 +539,7 @@
             // 
             panel6.BackColor = Color.WhiteSmoke;
             panel6.BorderStyle = BorderStyle.Fixed3D;
-            panel6.Controls.Add(label5);
+            panel6.Controls.Add(lblLowStock);
             panel6.Controls.Add(panel8);
             panel6.Controls.Add(label8);
             panel6.Location = new Point(1045, 128);
@@ -541,18 +547,18 @@
             panel6.Size = new Size(386, 135);
             panel6.TabIndex = 6;
             // 
-            // label5
+            // lblLowStock
             // 
-            label5.AutoSize = true;
-            label5.BackColor = Color.Transparent;
-            label5.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
-            label5.ForeColor = Color.FromArgb(119, 71, 47);
-            label5.Location = new Point(76, 52);
-            label5.Name = "label5";
-            label5.Size = new Size(45, 54);
-            label5.TabIndex = 2;
-            label5.Text = "0";
-            label5.TextAlign = ContentAlignment.MiddleCenter;
+            lblLowStock.AutoSize = true;
+            lblLowStock.BackColor = Color.Transparent;
+            lblLowStock.Font = new Font("Segoe UI Semibold", 30F, FontStyle.Bold);
+            lblLowStock.ForeColor = Color.FromArgb(119, 71, 47);
+            lblLowStock.Location = new Point(76, 52);
+            lblLowStock.Name = "lblLowStock";
+            lblLowStock.Size = new Size(57, 67);
+            lblLowStock.TabIndex = 2;
+            lblLowStock.Text = "0";
+            lblLowStock.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // panel8
             // 
@@ -583,59 +589,59 @@
             label8.ForeColor = Color.FromArgb(119, 71, 47);
             label8.Location = new Point(38, 21);
             label8.Name = "label8";
-            label8.Size = new Size(124, 32);
+            label8.Size = new Size(156, 41);
             label8.TabIndex = 2;
             label8.Text = "Low Stock";
             // 
-            // cuiCalendarDatePicker1
+            // dtpStartDate
             // 
-            cuiCalendarDatePicker1.Content = new DateTime(2025, 10, 29, 0, 0, 0, 0);
-            cuiCalendarDatePicker1.EnableThemeChangeButton = true;
-            cuiCalendarDatePicker1.Font = new Font("Segoe UI", 9.75F);
-            cuiCalendarDatePicker1.ForeColor = Color.Gray;
-            cuiCalendarDatePicker1.HoverBackground = Color.FromArgb(50, 128, 128, 128);
-            cuiCalendarDatePicker1.HoverOutline = Color.FromArgb(180, 128, 128, 128);
-            cuiCalendarDatePicker1.Icon = (Image)resources.GetObject("cuiCalendarDatePicker1.Icon");
-            cuiCalendarDatePicker1.IconTint = Color.Gray;
-            cuiCalendarDatePicker1.Location = new Point(263, 315);
-            cuiCalendarDatePicker1.Margin = new Padding(4, 3, 4, 3);
-            cuiCalendarDatePicker1.Name = "cuiCalendarDatePicker1";
-            cuiCalendarDatePicker1.NormalBackground = Color.FromArgb(237, 224, 212);
-            cuiCalendarDatePicker1.NormalOutline = Color.FromArgb(150, 128, 128, 128);
-            cuiCalendarDatePicker1.OutlineThickness = 1.5F;
-            cuiCalendarDatePicker1.PickerPosition = CuoreUI.Controls.cuiCalendarDatePicker.Position.Bottom;
-            cuiCalendarDatePicker1.PressedBackground = Color.FromArgb(80, 128, 128, 128);
-            cuiCalendarDatePicker1.PressedOutline = Color.FromArgb(210, 128, 128, 128);
-            cuiCalendarDatePicker1.Rounding = 8;
-            cuiCalendarDatePicker1.ShowIcon = true;
-            cuiCalendarDatePicker1.Size = new Size(153, 45);
-            cuiCalendarDatePicker1.TabIndex = 7;
-            cuiCalendarDatePicker1.Theme = CuoreUI.Controls.Forms.DatePicker.Themes.Light;
+            dtpStartDate.Content = new DateTime(2025, 10, 29, 0, 0, 0, 0);
+            dtpStartDate.EnableThemeChangeButton = true;
+            dtpStartDate.Font = new Font("Segoe UI", 9.75F);
+            dtpStartDate.ForeColor = Color.Gray;
+            dtpStartDate.HoverBackground = Color.FromArgb(50, 128, 128, 128);
+            dtpStartDate.HoverOutline = Color.FromArgb(180, 128, 128, 128);
+            dtpStartDate.Icon = (Image)resources.GetObject("dtpStartDate.Icon");
+            dtpStartDate.IconTint = Color.Gray;
+            dtpStartDate.Location = new Point(263, 315);
+            dtpStartDate.Margin = new Padding(4, 3, 4, 3);
+            dtpStartDate.Name = "dtpStartDate";
+            dtpStartDate.NormalBackground = Color.FromArgb(237, 224, 212);
+            dtpStartDate.NormalOutline = Color.FromArgb(150, 128, 128, 128);
+            dtpStartDate.OutlineThickness = 1.5F;
+            dtpStartDate.PickerPosition = CuoreUI.Controls.cuiCalendarDatePicker.Position.Bottom;
+            dtpStartDate.PressedBackground = Color.FromArgb(80, 128, 128, 128);
+            dtpStartDate.PressedOutline = Color.FromArgb(210, 128, 128, 128);
+            dtpStartDate.Rounding = 8;
+            dtpStartDate.ShowIcon = true;
+            dtpStartDate.Size = new Size(153, 45);
+            dtpStartDate.TabIndex = 7;
+            dtpStartDate.Theme = CuoreUI.Controls.Forms.DatePicker.Themes.Light;
             // 
-            // cuiCalendarDatePicker2
+            // dtpEndDate
             // 
-            cuiCalendarDatePicker2.Content = new DateTime(2025, 10, 29, 0, 0, 0, 0);
-            cuiCalendarDatePicker2.EnableThemeChangeButton = true;
-            cuiCalendarDatePicker2.Font = new Font("Segoe UI", 9.75F);
-            cuiCalendarDatePicker2.ForeColor = Color.Gray;
-            cuiCalendarDatePicker2.HoverBackground = Color.FromArgb(50, 128, 128, 128);
-            cuiCalendarDatePicker2.HoverOutline = Color.FromArgb(180, 128, 128, 128);
-            cuiCalendarDatePicker2.Icon = (Image)resources.GetObject("cuiCalendarDatePicker2.Icon");
-            cuiCalendarDatePicker2.IconTint = Color.Gray;
-            cuiCalendarDatePicker2.Location = new Point(461, 315);
-            cuiCalendarDatePicker2.Margin = new Padding(4, 3, 4, 3);
-            cuiCalendarDatePicker2.Name = "cuiCalendarDatePicker2";
-            cuiCalendarDatePicker2.NormalBackground = Color.FromArgb(237, 224, 212);
-            cuiCalendarDatePicker2.NormalOutline = Color.FromArgb(150, 128, 128, 128);
-            cuiCalendarDatePicker2.OutlineThickness = 1.5F;
-            cuiCalendarDatePicker2.PickerPosition = CuoreUI.Controls.cuiCalendarDatePicker.Position.Bottom;
-            cuiCalendarDatePicker2.PressedBackground = Color.FromArgb(80, 128, 128, 128);
-            cuiCalendarDatePicker2.PressedOutline = Color.FromArgb(210, 128, 128, 128);
-            cuiCalendarDatePicker2.Rounding = 8;
-            cuiCalendarDatePicker2.ShowIcon = true;
-            cuiCalendarDatePicker2.Size = new Size(153, 45);
-            cuiCalendarDatePicker2.TabIndex = 7;
-            cuiCalendarDatePicker2.Theme = CuoreUI.Controls.Forms.DatePicker.Themes.Light;
+            dtpEndDate.Content = new DateTime(2025, 10, 29, 0, 0, 0, 0);
+            dtpEndDate.EnableThemeChangeButton = true;
+            dtpEndDate.Font = new Font("Segoe UI", 9.75F);
+            dtpEndDate.ForeColor = Color.Gray;
+            dtpEndDate.HoverBackground = Color.FromArgb(50, 128, 128, 128);
+            dtpEndDate.HoverOutline = Color.FromArgb(180, 128, 128, 128);
+            dtpEndDate.Icon = (Image)resources.GetObject("dtpEndDate.Icon");
+            dtpEndDate.IconTint = Color.Gray;
+            dtpEndDate.Location = new Point(461, 315);
+            dtpEndDate.Margin = new Padding(4, 3, 4, 3);
+            dtpEndDate.Name = "dtpEndDate";
+            dtpEndDate.NormalBackground = Color.FromArgb(237, 224, 212);
+            dtpEndDate.NormalOutline = Color.FromArgb(150, 128, 128, 128);
+            dtpEndDate.OutlineThickness = 1.5F;
+            dtpEndDate.PickerPosition = CuoreUI.Controls.cuiCalendarDatePicker.Position.Bottom;
+            dtpEndDate.PressedBackground = Color.FromArgb(80, 128, 128, 128);
+            dtpEndDate.PressedOutline = Color.FromArgb(210, 128, 128, 128);
+            dtpEndDate.Rounding = 8;
+            dtpEndDate.ShowIcon = true;
+            dtpEndDate.Size = new Size(153, 45);
+            dtpEndDate.TabIndex = 7;
+            dtpEndDate.Theme = CuoreUI.Controls.Forms.DatePicker.Themes.Light;
             // 
             // label9
             // 
@@ -645,68 +651,100 @@
             label9.ForeColor = Color.FromArgb(119, 78, 47);
             label9.Location = new Point(425, 309);
             label9.Name = "label9";
-            label9.Size = new Size(30, 41);
+            label9.Size = new Size(37, 50);
             label9.TabIndex = 2;
             label9.Text = "-";
             // 
-            // sataButton7
+            // btnExport
             // 
-            sataButton7.ButtonText = "Export";
-            sataButton7.CheckedBackground = Color.FromArgb(119, 71, 47);
-            sataButton7.CheckedForeColor = Color.White;
-            sataButton7.CheckedImageTint = Color.White;
-            sataButton7.CheckedOutline = Color.Transparent;
-            sataButton7.CustomDialogResult = DialogResult.None;
-            sataButton7.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            sataButton7.HoverBackground = Color.FromArgb(119, 71, 47);
-            sataButton7.HoverForeColor = Color.White;
-            sataButton7.HoverImage = null;
-            sataButton7.HoverImageTint = Color.White;
-            sataButton7.HoverOutline = Color.Empty;
-            sataButton7.Image = null;
-            sataButton7.ImageAutoCenter = true;
-            sataButton7.ImageExpand = new Point(0, 0);
-            sataButton7.ImageOffset = new Point(0, 0);
-            sataButton7.ImageTint = Color.White;
-            sataButton7.IsToggleButton = false;
-            sataButton7.IsToggled = false;
-            sataButton7.Location = new Point(1280, 315);
-            sataButton7.Margin = new Padding(6, 4, 6, 4);
-            sataButton7.Name = "sataButton7";
-            sataButton7.NormalBackground = Color.FromArgb(136, 88, 61);
-            sataButton7.NormalForeColor = Color.White;
-            sataButton7.NormalOutline = Color.Empty;
-            sataButton7.OutlineThickness = 2F;
-            sataButton7.PressedBackground = Color.FromArgb(119, 71, 47);
-            sataButton7.PressedForeColor = Color.White;
-            sataButton7.PressedImageTint = Color.White;
-            sataButton7.PressedOutline = Color.Empty;
-            sataButton7.Rounding = new Padding(5);
-            sataButton7.Size = new Size(145, 45);
-            sataButton7.TabIndex = 23;
-            sataButton7.TextAutoCenter = true;
-            sataButton7.TextOffset = new Point(0, 0);
+            btnExport.ButtonText = "Export";
+            btnExport.CheckedBackground = Color.FromArgb(119, 71, 47);
+            btnExport.CheckedForeColor = Color.White;
+            btnExport.CheckedImageTint = Color.White;
+            btnExport.CheckedOutline = Color.Transparent;
+            btnExport.CustomDialogResult = DialogResult.None;
+            btnExport.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnExport.HoverBackground = Color.FromArgb(119, 71, 47);
+            btnExport.HoverForeColor = Color.White;
+            btnExport.HoverImage = null;
+            btnExport.HoverImageTint = Color.White;
+            btnExport.HoverOutline = Color.Empty;
+            btnExport.Image = null;
+            btnExport.ImageAutoCenter = true;
+            btnExport.ImageExpand = new Point(0, 0);
+            btnExport.ImageOffset = new Point(0, 0);
+            btnExport.ImageTint = Color.White;
+            btnExport.IsToggleButton = false;
+            btnExport.IsToggled = false;
+            btnExport.Location = new Point(1280, 315);
+            btnExport.Margin = new Padding(6, 4, 6, 4);
+            btnExport.Name = "btnExport";
+            btnExport.NormalBackground = Color.FromArgb(136, 88, 61);
+            btnExport.NormalForeColor = Color.White;
+            btnExport.NormalOutline = Color.Empty;
+            btnExport.OutlineThickness = 2F;
+            btnExport.PressedBackground = Color.FromArgb(119, 71, 47);
+            btnExport.PressedForeColor = Color.White;
+            btnExport.PressedImageTint = Color.White;
+            btnExport.PressedOutline = Color.Empty;
+            btnExport.Rounding = new Padding(5);
+            btnExport.Size = new Size(145, 45);
+            btnExport.TabIndex = 23;
+            btnExport.TextAutoCenter = true;
+            btnExport.TextOffset = new Point(0, 0);
+            btnExport.Click += btnExport_Click;
             // 
-            // dataGridView1
+            // dGridStock
             // 
-            dataGridView1.BackgroundColor = Color.FromArgb(237, 224, 212);
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Dock = DockStyle.Bottom;
-            dataGridView1.Location = new Point(252, 387);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.Size = new Size(1188, 409);
-            dataGridView1.TabIndex = 24;
+            dGridStock.AllowUserToAddRows = false;
+            dGridStock.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dGridStock.BackgroundColor = Color.FromArgb(237, 224, 212);
+            dGridStock.BorderStyle = BorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.BackColor = SystemColors.Control;
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle1.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dGridStock.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dGridStock.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle2.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dGridStock.DefaultCellStyle = dataGridViewCellStyle2;
+            dGridStock.Dock = DockStyle.Bottom;
+            dGridStock.Location = new Point(252, 497);
+            dGridStock.Name = "dGridStock";
+            dGridStock.ReadOnly = true;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.White;
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle3.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dGridStock.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dGridStock.RowHeadersVisible = false;
+            dGridStock.RowHeadersWidth = 51;
+            dGridStock.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dGridStock.Size = new Size(1188, 299);
+            dGridStock.TabIndex = 24;
             // 
             // StockReport
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.FromArgb(237, 224, 212);
             ClientSize = new Size(1440, 796);
-            Controls.Add(dataGridView1);
-            Controls.Add(sataButton7);
-            Controls.Add(cuiCalendarDatePicker2);
+            Controls.Add(dGridStock);
+            Controls.Add(btnExport);
+            Controls.Add(dtpEndDate);
             Controls.Add(label9);
-            Controls.Add(cuiCalendarDatePicker1);
+            Controls.Add(dtpStartDate);
             Controls.Add(panel6);
             Controls.Add(panel3);
             Controls.Add(panel4);
@@ -716,6 +754,7 @@
             Name = "StockReport";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "StockReport";
+            Load += StockReport_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
@@ -734,7 +773,7 @@
             panel6.PerformLayout();
             panel8.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dGridStock).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -761,19 +800,19 @@
         private PictureBox pictureBox1;
         private Label label1;
         private Panel panel3;
-        private Label label3;
+        private Label lblTotalSales;
         private Panel panel5;
         private PictureBox pictureBox3;
         private Label label4;
         private Panel panel6;
-        private Label label5;
+        private Label lblLowStock;
         private Panel panel8;
         private PictureBox pictureBox4;
         private Label label8;
-        private CuoreUI.Controls.cuiCalendarDatePicker cuiCalendarDatePicker1;
-        private CuoreUI.Controls.cuiCalendarDatePicker cuiCalendarDatePicker2;
+        private CuoreUI.Controls.cuiCalendarDatePicker dtpStartDate;
+        private CuoreUI.Controls.cuiCalendarDatePicker dtpEndDate;
         private Label label9;
-        private FrameworkTest.SATAButton sataButton7;
-        private DataGridView dataGridView1;
+        private FrameworkTest.SATAButton btnExport;
+        private DataGridView dGridStock;
     }
 }
