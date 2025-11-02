@@ -9,7 +9,7 @@ namespace EventDriven.Project.BusinessModel.Repository
     public class ProductRepository
     {
         private readonly string connectionString =
-            "Server=DESKTOP-VKRMBR2\\SQLEXPRESS;Initial Catalog=SalesDatabase;Trusted_Connection=True;TrustServerCertificate=True;";
+            "Server=DESKTOP-CBB37JM\\SQLEXPRESS;Initial Catalog=POS101;Trusted_Connection=True;TrustServerCertificate=True;";
 
         public void AddProduct(ProductDetailModel product)
         {

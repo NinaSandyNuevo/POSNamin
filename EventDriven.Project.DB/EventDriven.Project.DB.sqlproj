@@ -73,6 +73,7 @@
     <Build Include="Tables\Sales.sql" />
     <Build Include="Tables\SalesDetail.sql" />
     <Build Include="StoredProcedure\GetSalesByDate.sql" />
+    <Build Include="Tables\OrderProduct.sql" />
   </ItemGroup>
   <ItemGroup>
     <PostDeploy Include="Scripts\Script.PostDeployment1.sql" />
